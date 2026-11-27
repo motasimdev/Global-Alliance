@@ -1,579 +1,554 @@
- {
-    "id": 4,
-    "slug": "uk",
-    "name": "United Kingdom",
-    "region": "Europe",
-    "flag": "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_800/v1794148266/irelandflag.jpg",
-    "image": "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_800/v1794125485/ireland.jpg",
-    "banner": "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_800/v1794148413/irelandbanner.jpg",
-    "shortDescription": "One-year masters, Russell Group brands and the two-year Graduate Route.",
-    "intakeOverview": "September, January, and select May intakes",
-    "tuitionFeesOverview": "£14,000–32,000 / year for master’s programmes.",
-    "workRightOverview": "20 hours/week during term at degree level. Graduate Route: 2 years unsponsored work (3 for PhD). Skilled Worker visa thereafter.",
-    "postStudyOverview": "Graduate Route: 2 years unsponsored work (3 for PhD); Skilled Worker visa thereafter.",
-    "overview": "The UK’s one-year master’s format keeps total cost competitive despite higher tuition, and the Graduate Route still grants two years (three for PhD) of unsponsored work. The 2025 restriction of dependant visas to research programmes changed family-planning advice, but demand from Indian students remains strong for business, data and engineering masters.",
-    "featured": true,
+{
+  "id": 4,
+  "slug": "uk",
+  "name": "United Kingdom",
+  "region": "Europe",
+  "flag": "",
+  "image": "",
+  "banner": "",
+  "shortDescription": "One-year masters, Russell Group brands and the two-year Graduate Route.",
+  "intakeOverview": "September, January, and select May intakes",
+  "tuitionFeesOverview": "£14,000–32,000 / year for master’s programmes.",
+  "workRightOverview": "20 hours/week during term at degree level. Graduate Route: 2 years unsponsored work (3 for PhD). Skilled Worker visa thereafter.",
+  "postStudyOverview": "Graduate Route: 2 years unsponsored work (3 for PhD); Skilled Worker visa thereafter.",
+  "overview": "The UK’s one-year master’s format keeps total cost competitive despite higher tuition, and the Graduate Route still grants two years (three for PhD) of unsponsored work. The 2025 restriction of dependant visas to research programmes changed family-planning advice, but demand from Bangladeshi students remains strong for business, data and engineering masters.",
+  "featured": true,
 
-    "tuitionFees": {
-      "public": {
-        "low": 10000,
-        "typical": 14000,
-        "high": 18000,
-        "currency": "EUR",
-        "period": "year",
-        "notes": "Dummy estimates. Actual fees depend on the university, region, degree and student status."
-      },
-      "private": {
-        "low": 18000,
-        "typical": 22000,
-        "high": 25000,
-        "currency": "EUR",
-        "period": "year",
-        "notes": "Dummy estimates. Verify fees for each institution and program."
-      }
+  "tuitionFees": {
+    "public": {
+      "low": 10000,
+      "typical": 14000,
+      "high": 18000,
+      "currency": "GBP",
+      "period": "year",
+      "notes": "Dummy estimates. Actual fees depend on the university, region, degree and student status."
     },
+    "private": {
+      "low": 18000,
+      "typical": 22000,
+      "high": 25000,
+      "currency": "GBP",
+      "period": "year",
+      "notes": "Dummy estimates. Verify fees for each institution and programme."
+    }
+  },
 
-    "costOfLivingBreakdown": {
-      "description": "£1,023–1,334 / month maintenance requirement (London higher). Real-world £1,100–1,600 / month.",
-      "underDescription": "Use the figure above as a planning baseline; actual spend varies by city and lifestyle."
-    },
+  "costOfLivingBreakdown": {
+    "description": "£906–1,136 / month maintenance requirement (London higher). Real-world £1,100–1,600 / month.",
+    "underDescription": "Use the figure above as a planning baseline; actual spend varies by city and lifestyle."
+  },
 
-    "workRightsDuringAndAfterStudy": {
-      "duringStudy": {
-        "headline": "Work Rights During Study (Stamp 2)",
-        "opportunity": "20 hours/week during term time; 40 hours/week during designated holidays.",
-        "summary": "International students on Stamp 2 are legally authorized to work part-time during academic terms and full-time during official holiday periods.",
-        "rules": [
-          "Limited to 20 hours/week during academic terms and 40 hours/week during summer and winter breaks.",
-          "National Minimum Wage is €14.15/hour (2026), making monthly part-time earnings of €1,000–€1,300 realistic.",
-          "On-campus roles and graduate teaching assistantships typically pay €14–€18/hour.",
-          "Tech internships offer €2,000–€3,500/month and frequently transition into full-time graduate roles.",
-          "A Personal Public Service (PPS) number must be obtained upon arrival before starting any paid employment."
-        ]
-      },
-      "afterStudy": {
-        "headline": "Post-Study Work Visa (Stamp 1G / Third Level Graduate Scheme)",
-        "opportunity": "12-month (Bachelor's Level 8) or 24-month (Master's Level 9 / PhD Level 10) post-study work authorization.",
-        "summary": "Eligible non-EU graduates can obtain Stamp 1G permission to work full-time (up to 40 hours/week) while seeking skilled employment in Ireland.",
-        "rules": [
-          "Must graduate from an eligible program listed on the Interim List of Eligible Programmes (ILEP).",
-          "Stamp 1G allows full-time job search and employment without requiring employer sponsorship initially.",
-          "Graduates can transition from Stamp 1G to a Critical Skills Employment Permit (CSEP) or General Employment Permit (GEP) upon securing a qualifying job offer."
-        ]
-      }
-    },
-
-    "intakesAndDeadlines": [
-      {
-        "intake": "Autumn (Primary)",
-        "starts": "September",
-        "applicationWindow": "October–May (rolling)",
-        "notes": "Full programme catalogue"
-      },
-      {
-        "intake": "Spring (secondary)",
-        "starts": "January",
-        "applicationWindow": "August-October",
-        "notes": "Limited programmes; genuine second chance"
-      }
-    ],
-
-    "admissionRequirementsAndEligibility": {
-      "academic": [
-        "Relevant previous academic qualification.",
-        "60%+ for most universities, 65%+ for Trinity and UCD; backlogs assessed case by case.",
-        "Three-year and four-year bachelor's accepted for master's.",
-        "Equivalence/recognition of degree required; formal Homologation may be needed for regulated professions."
-      ],
-      "language": [
-        "English: IELTS 6.5 (no band below 6.0) or TOEFL 88–90; some programmes ask for 7.0.",
-        "Medium of Instruction (MOI) certificate may be accepted by select private institutions."
-      ],
-      "financial": [
-        "Proof of sufficient financial means (e.g., bank statement) to cover tuition fees and living expenses as required for university admission and visa application."
-      ],
-      "other": [
-        "GMAT: required for some MBA and finance programmes; GRE rarely required.",
-        "SOP, CV, two LORs and proof of funds.",
-        "Work experience: 0–2 years for most master's; 3+ for MBA.",
-        "RCSI medicine: separate entrance requirements and higher English threshold."
-      ],
-      "notes": "Requirements vary by institution, degree level, program and applicant circumstances."
-    },
-
-    "applicationProcessStepByStep": [
-      {
-        "step": 1,
-        "title": "Program Shortlisting",
-        "description": "Shortlist 5–8 programmes across reach, match and safe categories."
-      },
-      {
-        "step": 2,
-        "title": "Direct Application Submission",
-        "description": "Apply directly on each university's portal (no centralised system)."
-      },
-      {
-        "step": 3,
-        "title": "Document Submission & Fee Payment",
-        "description": "Submit transcripts, IELTS, SOP, CV and LORs; pay application fee where applicable."
-      },
-      {
-        "step": 4,
-        "title": "Receive Admission Decision",
-        "description": "Receive offer (conditional or unconditional) within 2–6 weeks."
-      },
-      {
-        "step": 5,
-        "title": "Offer Acceptance & Deposit",
-        "description": "Accept and pay the tuition deposit to secure the place."
-      },
-      {
-        "step": 6,
-        "title": "Prepare Visa Documentation",
-        "description": "Build the visa file: AVATS application, €10,000 proof of funds, insurance."
-      },
-      {
-        "step": 7,
-        "title": "Biometrics & Visa Processing",
-        "description": "Biometrics at VFS; decision in 4–8 weeks."
-      },
-      {
-        "step": 8,
-        "title": "IRP Registration on Arrival",
-        "description": "IRP registration within 90 days of arrival."
-      }
-    ],
-
-    "popularCourses": [
-      "MSc Data Analytics & AI",
-      "MBA & MSc Management",
-      "MSc Cybersecurity",
-      "MSc Public Health",
-      "MSc Financial Engineering"
-    ],
-
-    "scholarshipsAndFunding": {
-      "description": "Map eligibility at the shortlisting stage, not after the offer. The same student who looks expensive at headline tuition frequently becomes viable once one of these awards is secured.",
-      "overview": "Chevening, Commonwealth, GREAT scholarships, university international awards £2,000–10,000.",
-      "fundingOptions": [
-        {
-          "name": "UCD Ad Astra / merit awards",
-          "fundingAmount": "€2,000–6,000",
-          "details": "Top-ranked applicants; varies by programme.",
-          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
-        },
-        {
-          "name": "Maynooth University / UL awards",
-          "fundingAmount": "€1,000–3,000",
-          "details": "Programme-specific merit awards for international students.",
-          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
-        },
-        {
-          "name": "Trinity College Global Excellence",
-          "fundingAmount": "€2,000–5,000",
-          "details": "Postgraduate applicants with strong academics; automatic consideration.",
-          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
-        },
-        {
-          "name": "University of Galway merit scholarships",
-          "fundingAmount": "€1,500–4,000",
-          "details": "Bangladesh and international postgraduate applicants.",
-          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
-        },
-        {
-          "name": "Research Ireland funding",
-          "fundingAmount": "Full stipend + fees",
-          "details": "Research master's/PhD in SFI-funded centres; via supervisor.",
-          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
-        }
-      ]
-    },
-
-    "postStudyWorkAndPRPathway": {
-      "summary": "Eligible graduates may receive post-study permission under the Third Level Graduate Scheme. With a qualifying job offer, they may be eligible for a Critical Skills Employment Permit or General Employment Permit, subject to current salary thresholds and permit conditions. Critical Skills permit holders may become eligible for Stamp 4 permission after 21 months of qualifying employment. Long-term residence and citizenship have separate eligibility and reckonable-residence requirements.",
-      "pathways": [
-        {
-          "name": "Third Level Graduate Scheme",
-          "description": " 24 months stay-back (Stamp 1G) for master's graduates.",
-          "eligibility": ""
-        },
-        {
-          "name": "Critical Skills Permit",
-          "description": "shortage occupations, €40,900–68,900 salary; no labour-market test.",
-          "eligibility": ""
-        },
-        {
-          "name": "General Employment Permit",
-          "description": "Requires a qualifying job offer and compliance with the applicable salary threshold, occupation rules and labour-market test requirements, where applicable.",
-          "eligibility": ""
-        },
-        {
-          "name": "Long-term residence",
-          "description": "Generally requires five years of qualifying residence based on eligible employment-permit conditions; student and graduate permissions do not automatically count.",
-          "eligibility": ""
-        },
-        {
-          "name": "Citizenship",
-          "description": "Generally requires five years of reckonable residence, subject to immigration-status and other eligibility requirements.",
-          "eligibility": ""
-        }
-      ],
-      "prNotes": ""
-    },
-
-    "challengesAndHowWeHelp": [
-      {
-        "challenge": "Choosing the right university",
-        "howWeHelp": "Help compare programs, entry requirements and study options."
-      },
-      {
-        "challenge": "Preparing application documents",
-        "howWeHelp": "Provide document checklists and application coordination."
-      },
-      {
-        "challenge": "Understanding visa requirements",
-        "howWeHelp": "Share current official guidance and help organize the required documents."
-      },
-      {
-        "challenge": "Planning the budget",
-        "howWeHelp": "Help students estimate tuition and living costs using institution-specific information."
-      }
-    ],
-
-    "whoThisDestinationSuitsBest": [
-      "The UK suits brand-conscious families who value a one-year master’s, Russell Group reputation and the two-year Graduate Route — especially for business, data and engineering — provided they can manage higher tuition, the IHS surcharge and the new dependant-visa restrictions."
-    ],
-
-    "currentTrendsAndB2BOpportunities": {
-      "description": "Ireland’s tech and pharma sectors continue hiring international graduates. The Critical Skills Employment Permit list expands for STEM and healthcare. English-taught, EU-based, and PR-achievable — a strong UK alternative.",
-      "trends": [
-        "Interest in international study options across different degree levels.",
-        "Demand for clear guidance on tuition, admission and visa processes."
-      ],
-      "b2bOpportunities": [
-        "Develop relationships with eligible education institutions.",
-        "Provide accurate program information to recruitment partners.",
-        "Improve application coordination and student support."
-      ],
-      "notes": "These are illustrative ideas, not verified market-trend findings."
-    },
-
-    "faqs": [
-      {
-        "question": "Is there a blocked account for Ireland?",
-        "answer": "No. Ireland requires proof of funds rather than a blocked account, plus private medical insurance. This makes the financial setup simpler than Germany’s."
-      },
-      {
-        "question": "Is accommodation really that hard in Dublin?",
-        "answer": "Dublin student housing is scarce and expensive — we set realistic expectations early and help arrange confirmed accommodation before travel where possible."
-      },
-      {
-        "question": "How long can I work after graduating in Ireland?",
-        "answer": "Eligible graduates may qualify for 12 months of post-study permission at Level 8 or up to 24 months at Level 9 or higher, subject to the Third Level Graduate Scheme conditions."
-      },
-      {
-        "question": "Is Ireland cheaper than the UK?",
-        "answer": "Tuition is comparable (€10,000–25,000 vs £14,000–32,000),but costs vary by city and programme. Ireland is an EU member but is not part of the Schengen Area, and student dependants are generally not permitted under the standard student permission. Dublin living costs rival London, so consider Cork, Galway or Limerick for better value."
-      },
-      {
-        "question": "What is the Critical Skills Employment Permit?",
-        "answer": "The Critical Skills Employment Permit is available for eligible occupations and qualifying job offers that meet the applicable salary and permit conditions. It does not require a labour-market needs test. Eligible permit holders may qualify for Stamp 4 permission after 21 months of qualifying employment."
-      },
-      {
-        "question": "Do I need to show proof of funds for the visa?",
-        "answer": "Yes — €10,000 per year of study plus tuition, held in accessible funds. The source of funds is scrutinised, so keep a clean 3–6 month trail before applying."
-      },
-      {
-        "question": "Can my spouse join me in Ireland?",
-        "answer": "Yes — Critical Skills permit holders can bring dependants with work rights. On the student visa, dependants are generally not permitted, so plan the family timeline around the post-study permit."
-      },
-      {
-        "question": "Are there January intakes in Ireland?",
-        "answer": "Yes — many universities offer a January intake with a limited programme set. It is a genuine second chance for students who miss the September deadlines."
-      }
-    ],
-
-    "completeBrief": [
-      "Ireland is the clearest English-language alternative inside the European Union. It hosts the European headquarters of Google, Meta, Apple, Intel, Pfizer and a dense pharmaceutical cluster, and its Third Level Graduate Scheme gives master's graduates 24 months to find work without sponsorship. For students who want a UK-style education while staying inside the EU, Ireland is usually the strongest fit.",
-      "The constraint is cost, particularly housing. Dublin rents are among the highest in Europe and supply is genuinely tight, so accommodation must be secured before departure rather than on arrival. Universities outside Dublin — Cork, Galway, Limerick — offer materially better value with comparable programme quality and strong regional employer links.",
-      "Ireland's Critical Skills Employment Permit is the fastest work-permit route for graduates in shortage occupations (IT, engineering, healthcare, finance), and it does not require a labour-market test. Eligible Critical Skills Employment Permit holders may qualify for Stamp 4 permission after 21 months of qualifying employment. Long-term residence and citizenship follow separate eligibility rules.",
-      "For partners, Ireland converts best when financial documentation is impeccable and accommodation is treated as a pipeline stage rather than an afterthought. Refusals here trace to funds-source questions more often than academic weakness, so verify the source of funds before the visa file is built."
-    ],
-
-    "fullCostBreakdown": [
-      {
-        "costItem": "Tuition (master)",
-        "low": 10000,
-        "typical": 18000,
-        "high": 25000,
-        "currency": "EUR",
-        "period": "year",
-        "notes": "public"
-      },
-      {
-        "costItem": "Rent (shared, outside Dublin)",
-        "low": 500,
-        "typical": 750,
-        "high": 1300,
-        "currency": "EUR",
-        "period": "month",
-        "notes": "in Dublin"
-      },
-      {
-        "costItem": "Phone, internet, leisure",
-        "low": 100,
-        "typical": 150,
-        "high": 220,
-        "currency": "EUR",
-        "period": "month",
-        "notes": ""
-      },
-      {
-        "costItem": "Food and groceries",
-        "low": 250,
-        "typical": 320,
-        "high": 420,
-        "currency": "EUR",
-        "period": "month",
-        "notes": ""
-      },
-      {
-        "costItem": "Transport (student pass)",
-        "low": 40,
-        "typical": 65,
-        "high": 100,
-        "currency": "EUR",
-        "period": "month",
-        "notes": "local transport plans vary."
-      },
-      {
-        "costItem": "Health insurance",
-        "low": 40,
-        "typical": 60,
-        "high": 80,
-        "currency": "EUR",
-        "period": "month",
-        "notes": ""
-      },
-      {
-        "costItem": "Monthly total (excl. tuition)",
-        "low": 930,
-        "typical": 1345,
-        "high": 2120,
-        "currency": "EUR",
-        "period": "month",
-        "notes": ""
-      }
-    ],
-
-    "prosAndCons": {
-      "advantages": [
-        "Fully English-taught with EU membership.",
-        "24-month post-study stay-back under the Third Level Graduate Scheme.",
-        "Critical Skills Employment Permit provides a fast route to long-term residence.",
-        "Dense employer base in technology, pharmaceuticals, medtech and financial services.",
-        "Two intakes (September and January) give a genuine second chance.",
-        "Spouse reunion available for Critical Skills permit holders."
-      ],
-      "tradeOffsToDisclose": [
-        "Tuition of €10,000–25,000 plus high living costs makes it a mid-to-premium option.",
-        "Dublin housing shortage is severe; late applicants struggle.",
-        "Proof of funds of €10,000 per year must be demonstrated before the visa decision.",
-        "Competition for graduate roles is high in Dublin's concentrated market.",
-        "Stamp 2 work limit of 20 hours/week term-time is strictly enforced."
-      ]
-    },
-
-    "applicationAndVisaProcess": [
-      {
-        "step": 1,
-        "title": "Application and offer",
-        "description": "Apply directly to the university, typically between October and May for a September start."
-      },
-      {
-        "step": 2,
-        "title": "Deposit payment",
-        "description": "Pay the tuition deposit or full fee; the receipt is required for the visa application."
-      },
-      {
-        "step": 3,
-        "title": "Accommodation",
-        "description": "Secure housing before applying for the visa where possible — Dublin supply disappears by July."
-      },
-      {
-        "step": 4,
-        "title": "AVATS online application",
-        "description": "Complete the D-study visa application, upload financials showing €10,000 available, insurance and academic records."
-      },
-      {
-        "step": 5,
-        "title": "Biometrics and submission",
-        "description": "Submit at VFS with the summary form, passport and supporting documents. Processing runs 4–8 weeks."
-      },
-      {
-        "step": 6,
-        "title": "IRP registration",
-        "description": "Register with immigration within 90 days of arrival and receive the Irish Residence Permit."
-      }
-    ],
-
-    "documentChecklist": [
-      "Unconditional offer letter from an Irish institution",
-      "Tuition payment or deposit receipt",
-      "Evidence of €10,000 in accessible funds (plus tuition)",
-      "Private medical insurance covering the study period",
-      "Academic transcripts and English proficiency certificate",
-      "Statement of purpose explaining study and career plan",
-      "Passport and AVATS application summary",
-      "Accommodation confirmation where available"
-    ],
-
-    "partnerOperatingNotes": [
-      "Financial documentation quality drives refusals here more than academics — verify the source of funds.",
-      "Book accommodation as a pipeline stage, not an afterthought; it affects arrival and enrolment.",
-      "January intakes are a genuine second chance for students who miss September.",
-      "Position Ireland as the English-speaking EU alternative to the UK without the dependant restrictions."
-    ],
-
-    "practicalTips": [
-      "Look beyond Dublin: Cork, Galway and Limerick cut living costs by 30% with strong employers nearby.",
-      "Apply for on-campus accommodation the day you accept the offer.",
-      "Use the 20-hour term-time work allowance from the first month; hourly rates are among the EU's highest.",
-      "Target Critical Skills list occupations to shorten the route to long-term residence.",
-      "Hold the €10,000 proof-of-funds in a single account for 3–6 months before applying.",
-      "Register for the IRP within 90 days of arrival or your legal status lapses."
-    ],
-
-    "accommodation": {
-      "options": [
-        {
-          "type": "On-campus residence",
-          "costRange": {
-            "low": 500,
-            "high": 900,
-            "currency": "EUR",
-            "period": "month"
-          },
-          "details": "Apply the day you accept the offer — waitlists are long.",
-          "bestFor": "Students wanting cheapest option."
-        },
-        {
-          "type": "Shared apartment",
-          "costRange": {
-            "low": 600,
-            "high": 1100,
-            "currency": "EUR",
-            "period": "month"
-          },
-          "details": "In Dublin, €450–750 elsewhere.",
-          "bestFor": "Budget-conscious students looking to share living expenses."
-        },
-        {
-          "type": "Private studio",
-          "costRange": {
-            "low": 900,
-            "high": 1500,
-            "currency": "EUR",
-            "period": "month"
-          },
-          "details": "In Dublin; scarce.",
-          "bestFor": "Students preferring complete privacy."
-        },
-        {
-          "type": "Homestay",
-          "costRange": {
-            "low": 600,
-            "high": 800,
-            "currency": "EUR",
-            "period": "month"
-          },
-          "details": "Good for the first semester.",
-          "bestFor": "Great for language learning and cultural immersion."
-        }
-      ],
-      "generalTips": [
-        "Dublin is the tightest market in Europe — secure housing before the visa appointment where possible.",
-        "Cork, Galway, Limerick offer 30% lower rents with comparable employer access."
-      ]
-    },
-
-    "partTimeWorkRulesOpportunitiesAndEarnings": {
-      "description": "Eligible international students with Stamp 2 permission may generally work up to 20 hours per week during term time and up to 40 hours during designated holiday periods, subject to current immigration conditions.. Ireland's minimum wage is €14.15/hour (2026), among the EU's highest, so part-time earnings of €1,000–1,300/month are realistic. On-campus roles, retail, hospitality and tech internships are the common options.",
+  "workRightsDuringAndAfterStudy": {
+    "duringStudy": {
+      "headline": "Work Rights During Study",
+      "opportunity": "20 hours/week during term at degree level; full-time during official holidays.",
+      "summary": "Student visa holders can work part-time during academic terms and full-time during official university holidays, subject to their visa conditions.",
       "rules": [
-        "Term-time: generally up to 20 hours/week; designated holiday periods: up to 40 hours/week, subject to Stamp 2 conditions.",
-        "Minimum wage: €14.15/hour (2026); €1,000–1,300/month typical.",
-        "On-campus and graduate teaching assistant roles pay €14–18/hour.",
-        "Tech internships: €2,000–3,500/month, often converting to graduate offers.",
-        "PPS number required before starting any paid work — apply on arrival."
+        "Term-time: Maximum 20 hours/week at degree level.",
+        "Official university holidays: Full-time work permitted."
       ]
     },
+    "afterStudy": {
+      "headline": "Post-Study Work Rights",
+      "opportunity": "Graduate Route: 2 years of unsponsored work after eligible degrees (3 years for PhD). Skilled Worker visa thereafter.",
+      "summary": "Eligible graduates can stay and work in the UK through the Graduate Route without employer sponsorship initially. Those wishing to stay longer may transition to an eligible sponsored work route.",
+      "rules": [
+        "Graduate Route: 2 years for eligible graduates; 3 years for PhD graduates.",
+        "No employer sponsorship required during the Graduate Route.",
+        "A Skilled Worker visa may be pursued afterward with an eligible sponsored job."
+      ]
+    }
+  },
 
-    "careerOpportunitiesAndSalaryRanges": [
+  "intakesAndDeadlines": [
+    {
+      "intake": "Autumn (Primary)",
+      "starts": "September",
+      "applicationWindow": "October–June (rolling)",
+      "notes": "Full catalogue; main graduate-scheme cycle"
+    },
+    {
+      "intake": "Spring (secondary)",
+      "starts": "January",
+      "applicationWindow": "August-October",
+      "notes": "Limited programmes; genuine second chance"
+    }
+  ],
+
+  "admissionRequirementsAndEligibility": {
+    "academic": [
+      "Relevant previous academic qualification.",
+      "60–65%+ for Russell Group; upper second-class (2:1) equivalent is the common bar.",
+      "Three-year and four-year bachelor's accepted for Master's.",
+      "Equivalence/recognition of degree required; formal Homologation may be needed for regulated professions."
+    ],
+    "language": [
+      "English: IELTS UKVI 6.5 (no band below 6.0); some programmes ask for 7.0."
+    ],
+    "financial": [
+      "Proof of sufficient financial means (e.g., bank statement) to cover tuition fees and living expenses as required for university admission and visa application."
+    ],
+    "other": [
+      "GMAT: required for some MBA and finance programmes; GRE rarely required.",
+      "SOP, CV, two LORs; some programmes require a portfolio or written work.",
+      "Work experience: 0–2 years for most Master's; 3+ for MBA.",
+      "ATAS certificate required for certain sensitive research programmes."
+    ],
+    "notes": "Requirements vary by institution, degree level, program and applicant circumstances."
+  },
+
+  "applicationProcessStepByStep": [
+    {
+      "step": 1,
+      "title": "Programme Shortlisting",
+      "description": "Shortlist 5–8 programmes; check January vs September intake and placement-year options."
+    },
+    {
+      "step": 2,
+      "title": "Direct Application Submission",
+      "description": "Apply directly on each university's portal (postgraduate; UCAS for undergraduate)."
+    },
+    {
+      "step": 3,
+      "title": "Document Submission & Fee Payment",
+      "description": "Submit transcripts, IELTS UKVI, SOP, CV and LORs."
+    },
+    {
+      "step": 4,
+      "title": "Receive Admission Decision",
+      "description": "Receive conditional or unconditional offer (2–6 weeks)."
+    },
+    {
+      "step": 5,
+      "title": "Offer Acceptance & Deposit",
+      "description": "Meet conditions, accept and pay the deposit to trigger the CAS."
+    },
+    {
+      "step": 6,
+      "title": "Apply for Visa",
+      "description": "Hold maintenance funds for 28 consecutive days; apply for the Student visa online."
+    },
+    {
+      "step": 7,
+      "title": "Biometrics & Visa Processing",
+      "description": "Pay the £490 visa fee and £776/year IHS; book biometrics; prepare for credibility interview."
+    },
+    {
+      "step": 8,
+      "title": "BRP Registration on Arrival",
+      "description": "Decision (3 weeks standard); collect BRP or activate eVisa on arrival."
+    }
+  ],
+
+  "popularCourses": [
+    "MSc Computer Science, AI and Data Science — Edinburgh, UCL, Manchester, Warwick",
+    "MSc Business Analytics and Finance — WBS, Manchester, Edinburgh.",
+    "MSc Engineering (Mechanical, Electrical, Materials) — Manchester, Leeds, Sheffield.",
+    "MSc Cybersecurity and Software Engineering — growing across Russell Group.",
+    "MSc Public Health and Healthcare Management — King's, UCL, Edinburgh.",
+    "MBA — one-year format at WBS, Manchester, Cranfield; 3+ years experience.",
+    "MSc Renewable Energy and Sustainability — Leeds, Edinburgh, Exeter."
+  ],
+
+  "scholarshipsAndFunding": {
+    "description": "Map eligibility at the shortlisting stage, not after the offer. The same student who looks expensive at headline tuition frequently becomes viable once one of these awards is secured.",
+    "overview": "Chevening, Commonwealth, GREAT scholarships, university international awards £2,000–10,000.",
+    "fundingOptions": [
       {
-        "field": "Software / Cloud / DevOps",
-        "typicalStartingSalary": {
-          "low": 42000,
-          "high": 58000,
-          "currency": "EUR",
-          "period": "year"
-        },
-        "demandLevel": "Very high",
-        "notes": "Dublin tech cluster; English-only roles"
+        "name": "Chevening Scholarship",
+        "fundingAmount": "Full tuition + £18,000+ living + travel",
+        "details": "Master's, 2 years work experience, leadership; November deadline; highly competitive.",
+        "eligibility": "Depends on the university, programme, academic results and scholarship rules."
       },
       {
-        "field": "Data / AI / Analytics",
-        "typicalStartingSalary": {
-          "low": 40000,
-          "high": 55000,
-          "currency": "EUR",
-          "period": "year"
-        },
-        "demandLevel": "Very high",
-        "notes": "Pharma, finance and tech employers"
+        "name": "Commonwealth Scholarships",
+        "fundingAmount": "Full tuition + living + travel",
+        "details": "Master's/PhD for Commonwealth citizens; via nominating agency in Bangladesh.",
+        "eligibility": "Depends on the university, programme, academic results and scholarship rules."
       },
       {
-        "field": "Pharma / Biotech",
-        "typicalStartingSalary": {
-          "low": 38000,
-          "high": 50000,
-          "currency": "EUR",
-          "period": "year"
-        },
-        "demandLevel": "High",
-        "notes": "Dublin and Galway clusters"
+        "name": "GREAT Scholarships",
+        "fundingAmount": "£10,000+ toward tuition",
+        "details": "Bangladeshi students at participating universities; varies by institution",
+        "eligibility": "Depends on the university, programme, academic results and scholarship rules."
       },
       {
-        "field": "Medtech / Engineering",
-        "typicalStartingSalary": {
-          "low": 38000,
-          "high": 48000,
-          "currency": "EUR",
-          "period": "year"
-        },
-        "demandLevel": "High",
-        "notes": "Galway medtech hub"
+        "name": "Russell Group international awards",
+        "fundingAmount": "£2,000–10,000",
+        "details": "Merit-based; automatic or separate application depending on university",
+        "eligibility": "Depends on the university, programme, academic results and scholarship rules."
       },
       {
-        "field": "Finance / Accounting",
-        "typicalStartingSalary": {
-          "low": 40000,
-          "high": 52000,
-          "currency": "EUR",
-          "period": "year"
-        },
-        "demandLevel": "Medium-high",
-        "notes": "IFSC and global funds"
+        "name": "University-specific full awards",
+        "fundingAmount": "Full tuition + stipend",
+        "details": "Elite programmes (Oxford Rhodes-adjacent, Gates Cambridge, Clarendon); very competitive.",
+        "eligibility": "Depends on the university, programme, academic results and scholarship rules."
       },
       {
-        "field": "Cybersecurity",
-        "typicalStartingSalary": {
-          "low": 45000,
-          "high": 60000,
-          "currency": "EUR",
-          "period": "year"
-        },
-        "demandLevel": "High",
-        "notes": "Growing across all sectors"
+        "name": "British Council Women in STEM",
+        "fundingAmount": "Full tuition + living",
+        "details": "Women in STEM from Bangladesh and South Asia; annual cohort.",
+        "eligibility": "Depends on the university, programme, academic results and scholarship rules."
       }
     ]
-  }
+  },
+
+  "postStudyWorkAndPRPathway": {
+    "summary": "The Graduate Route grants two years of unsponsored work (three for PhD) after completing an eligible degree. To stay longer, the graduate must secure a Skilled Worker visa sponsored by an employer at a salary of at least £38,700 (general) or the new-entrant rate. Indefinite Leave to Remain (ILR) follows after five years on a Skilled Worker visa.",
+    "pathways": [
+      {
+        "name": "Graduate Route",
+        "description": "2 years unsponsored (3 for PhD); no salary threshold.",
+        "eligibility": ""
+      },
+      {
+        "name": "Skilled Worker visa",
+        "description": "£38,700 general threshold; new-entrant discount available.",
+        "eligibility": ""
+      },
+      {
+        "name": "ILR",
+        "description": "5 years on Skilled Worker visa; citizenship 1 year after ILR.",
+        "eligibility": ""
+      },
+      {
+        "name": "Global Talent route",
+        "description": "for exceptional researchers and tech talent; no sponsorship needed.",
+        "eligibility": ""
+      },
+      {
+        "name": "Dependants",
+        "description": "permitted on Skilled Worker and PhD routes; restricted on taught Master's.",
+        "eligibility": ""
+      }
+    ],
+    "prNotes": ""
+  },
+
+  "challengesAndHowWeHelp": [
+    {
+      "challenge": "Choosing the right university",
+      "howWeHelp": "Help compare programs, entry requirements and study options."
+    },
+    {
+      "challenge": "Preparing application documents",
+      "howWeHelp": "Provide document checklists and application coordination."
+    },
+    {
+      "challenge": "Understanding visa requirements",
+      "howWeHelp": "Share current official guidance and help organize the required documents."
+    },
+    {
+      "challenge": "Planning the budget",
+      "howWeHelp": "Help students estimate tuition and living costs using institution-specific information."
+    }
+  ],
+
+  "whoThisDestinationSuitsBest": [
+    "The UK suits brand-conscious families who value a one-year master’s, Russell Group reputation and the two-year Graduate Route — especially for business, data and engineering — provided they can manage higher tuition, the IHS surcharge and the new dependant-visa restrictions."
+  ],
+
+  "currentTrendsAndB2BOpportunities": {
+    "description": "Russell Group universities remain the strongest brand signal for employers. Two-year master’s with placement programmes are growing. The Skilled Worker salary threshold (£38,700 general, £30,960 new entrant) shapes post-study planning.",
+    "trends": [
+      "Interest in international study options across different degree levels.",
+      "Demand for clear guidance on tuition, admission and visa processes."
+    ],
+    "b2bOpportunities": [
+      "Develop relationships with eligible education institutions.",
+      "Provide accurate program information to recruitment partners.",
+      "Improve application coordination and student support."
+    ],
+    "notes": "These are illustrative ideas, not verified market-trend findings."
+  },
+
+  "faqs": [
+    {
+      "question": "Can my family accompany me to the UK?",
+      "answer": "Only if you are on a research-based postgraduate programme (typically a PhD). Taught master’s students can no longer bring dependants under the 2024 rule — a key family-planning point we flag early."
+    },
+    {
+      "question": "What is the IHS surcharge?",
+      "answer": "The Immigration Health Surcharge is £776/year for students and gives access to the NHS. It is paid upfront with the visa application and is a material part of the budget."
+    },
+    {
+      "question": "How does the Graduate Route work?",
+      "answer": "It grants two years (three for PhD) of unsponsored work after graduation. To stay longer you need a Skilled Worker visa with a qualifying job offer above the salary threshold."
+    },
+    {
+      "question": "How long is the UK Graduate Route visa?",
+      "answer": "Two years for Master's graduates (three for PhD), with full work rights and no employer sponsorship required. It is the key window to convert a degree into a sponsored Skilled Worker role."
+    },
+    {
+      "question": "Can my spouse join me on a UK student visa?",
+      "answer": "Only if you are studying a research-based postgraduate (PhD or research Master's). Taught Master's dependants are restricted. Plan the family timeline accordingly, or consider Ireland/Germany where dependants are permitted."
+    },
+    {
+      "question": "What is the Skilled Worker salary threshold?",
+      "answer": "£38,700 general (2025), with a new-entrant discount for recent graduates. Many graduate starting salaries sit below this, so the Graduate Route window is critical for securing a qualifying sponsor."
+    },
+    {
+      "question": "How much money must I show for the visa?",
+      "answer": "Maintenance funds of £1,136/month (London) or £906/month (elsewhere) for up to 9 months, held for 28 consecutive days, plus tuition. A single dip in the balance invalidates the statement."
+    },
+    {
+      "question": "Is IELTS UKVI mandatory?",
+      "answer": "Most universities require IELTS UKVI (Academic) at 6.5 with no band below 6.0 for the Student visa. Some accept alternative English tests; check per programme."
+    },
+    {
+      "question": "Are UK one-year Master's recognised in Bangladesh?",
+      "answer": "Yes — UK Master's degrees are recognised by the AIU and accepted for employment and further study in Bangladesh. The one-year format is a recognised advantage for time-to-market."
+    }
+  ],
+
+  "completeBrief": [
+    "The United Kingdom sells brand and speed. A one-year taught Master's reduces total time out of the labour market, Russell Group names carry weight with employers worldwide, and the Graduate Route grants two years of unsponsored post-study work (three for doctoral graduates). For students who intend to return to Bangladesh or move into global roles, this combination remains powerful.",
+    "The cost is real and should be presented plainly: tuition of £14,000–32,000, living costs of £1,100–1,600 per month, the Immigration Health Surcharge at £776 per year and a £490 visa fee. Dependant visas are restricted to research postgraduates, which changes planning for married applicants.",
+    "The Skilled Worker visa threshold of £38,700 is above many graduate starting salaries, so the post-study Graduate Route is often the decisive window for converting a degree into sponsored employment. Students who begin graduate-scheme applications in their first term — not after graduation — convert at materially higher rates.",
+    "For partners, the UK is positioned on brand, speed and English employability, never on cost. Financial evidence quality and credibility-interview coaching are the two levers that move approval rates; weak preparation causes refusals on otherwise strong profiles."
+  ],
+
+  "fullCostBreakdown": [
+    {
+      "costItem": "Tuition (master, 1yr)",
+      "low": 14000,
+      "typical": 22000,
+      "high": 32000,
+      "currency": "GBP",
+      "period": "year",
+      "notes": "public"
+    },
+    {
+      "costItem": "Rent (shared, outside London)",
+      "low": 500,
+      "typical": 750,
+      "high": 1400,
+      "currency": "GBP",
+      "period": "month",
+      "notes": "high expense in London"
+    },
+    {
+      "costItem": "Phone, internet, leisure",
+      "low": 80,
+      "typical": 130,
+      "high": 200,
+      "currency": "GBP",
+      "period": "month",
+      "notes": ""
+    },
+    {
+      "costItem": "Food and household",
+      "low": 200,
+      "typical": 280,
+      "high": 380,
+      "currency": "GBP",
+      "period": "month",
+      "notes": ""
+    },
+    {
+      "costItem": "Transport (student pass)",
+      "low": 50,
+      "typical": 90,
+      "high": 180,
+      "currency": "GBP",
+      "period": "month",
+      "notes": "high expense in London"
+    },
+    {
+      "costItem": "Immigration Health Surcharge",
+      "low": 776,
+      "typical": 776,
+      "high": 776,
+      "currency": "GBP",
+      "period": "year",
+      "notes": ""
+    },
+    {
+      "costItem": "Monthly total (excl. tuition)",
+      "low": 900,
+      "typical": 1320,
+      "high": 2200,
+      "currency": "GBP",
+      "period": "month",
+      "notes": ""
+    }
+  ],
+
+  "prosAndCons": {
+    "advantages": [
+      "One-year Master's shortens total cost of time away from work.",
+      "Two-year Graduate Route with no employer sponsorship required (three for PhD).",
+      "Globally recognised institutions and a large alumni network.",
+      "Fully English-taught with no language-integration barrier.",
+      "Strong graduate-scheme culture with structured early-career programmes.",
+      "January intakes available at many universities with placement years."
+    ],
+    "tradeOffsToDisclose": [
+      "Highest overall cost among our destinations after Switzerland.",
+      "Dependant visas limited to research postgraduate programmes.",
+      "Skilled Worker threshold of £38,700 is above many graduate starting salaries.",
+      "Credibility interviews are strict; weak preparation causes refusals on strong profiles.",
+      "London and South-East living costs are among the highest in Europe."
+    ]
+  },
+
+  "documentChecklist": [
+    "CAS number from the sponsoring university",
+    "28-day bank statement meeting the maintenance requirement",
+    "Tuition deposit receipt",
+    "IELTS UKVI or accepted English evidence",
+    "Academic transcripts and degree certificate",
+    "ATAS clearance where the programme requires it",
+    "TB test certificate from an approved clinic",
+    "Passport and IHS payment reference"
+  ],
+
+  "partnerOperatingNotes": [
+    "Financial evidence and interview coaching are the two levers that move UK approval rates.",
+    "Set expectations on the £38,700 Skilled Worker threshold before the family commits.",
+    "Position the UK on brand, speed and English employability, never on cost.",
+    "Flag dependant restrictions early for married applicants; redirect to Ireland or Germany where relevant."
+  ],
+
+  "practicalTips": [
+    "Hold maintenance funds untouched for the full 28 days — a single dip invalidates the statement.",
+    "Prepare for the credibility interview: course modules, fees, city, career plan and funding source.",
+    "Consider January intakes at universities with strong industrial placement options.",
+    "Start graduate-scheme applications in the first term; UK recruitment cycles close early.",
+    "Open a UK bank account within the first weeks; required for part-time work and salary.",
+    "Apply for the National Insurance number early — required before starting any paid work."
+  ],
+
+  "accommodation": {
+    "options": [
+      {
+        "type": "On-campus residence",
+        "costRange": {
+          "low": 500,
+          "high": 1000,
+          "currency": "GBP",
+          "period": "month"
+        },
+        "details": "Guaranteed for first-year postgraduates at many universities",
+        "bestFor": "Students wanting cheapest option."
+      },
+      {
+        "type": "Shared apartment",
+        "costRange": {
+          "low": 600,
+          "high": 1200,
+          "currency": "GBP",
+          "period": "month"
+        },
+        "details": "Outside London. £900–1,600 in London.",
+        "bestFor": "Budget-conscious students looking to share living expenses."
+      },
+      {
+        "type": "Private studio",
+        "costRange": {
+          "low": 900,
+          "high": 1800,
+          "currency": "GBP",
+          "period": "month"
+        },
+        "details": "Scarce in London",
+        "bestFor": "Students preferring complete privacy."
+      },
+      {
+        "type": "Homestay",
+        "costRange": {
+          "low": 600,
+          "high": 900,
+          "currency": "GBP",
+          "period": "month"
+        },
+        "details": "Good for the first months.",
+        "bestFor": "Great for language learning and cultural immersion."
+      }
+    ],
+    "generalTips": [
+      "London and the South-East are the most expensive; consider northern cities for 30–40% lower rents.",
+      "Apply for university halls the day you accept the offer; private market via SpareRoom and Rightmove."
+    ]
+  },
+
+  "partTimeWorkRulesOpportunitiesAndEarnings": {
+    "description": "Student visa holders may work 20 hours/week during term and full-time during holidays. The UK National Living Wage is £11.44/hour (2025), so part-time earnings of £900–1,200/month are realistic. On-campus roles, retail, hospitality and graduate teaching assistantships are common; structured internships and placement years are the stronger career pipeline.",
+    "rules": [
+      "Term-time: 20 hours/week; holidays: full-time",
+      "National Living Wage: £11.44/hour (2025); £900–1,200/month typical.",
+      "Placement year / sandwich year: A paid year in industry embedded in some programmes.",
+      "On-campus and graduate teaching assistant roles pay £15–20/hour on campus.",
+      "National Insurance number required before starting any paid work."
+    ]
+  },
+
+  "careerOpportunitiesAndSalaryRanges": [
+    {
+      "field": "Software / Data / AI",
+      "typicalStartingSalary": {
+        "low": 35000,
+        "high": 50000,
+        "currency": "GBP",
+        "period": "year"
+      },
+      "demandLevel": "Very high",
+      "notes": "London and regional tech hubs"
+    },
+    {
+      "field": "Finance / Accounting",
+      "typicalStartingSalary": {
+        "low": 32000,
+        "high": 48000,
+        "currency": "GBP",
+        "period": "year"
+      },
+      "demandLevel": "High",
+      "notes": "London financial services"
+    },
+    {
+      "field": "Engineering",
+      "typicalStartingSalary": {
+        "low": 30000,
+        "high": 42000,
+        "currency": "GBP",
+        "period": "year"
+      },
+      "demandLevel": "Medium-high",
+      "notes": "Manufacturing and energy"
+    },
+    {
+      "field": "Consulting / Business",
+      "typicalStartingSalary": {
+        "low": 35000,
+        "high": 50000,
+        "currency": "GBP",
+        "period": "year"
+      },
+      "demandLevel": "Medium-high",
+      "notes": "Graduate schemes competitive"
+    },
+    {
+      "field": "Healthcare / NHS",
+      "typicalStartingSalary": {
+        "low": 28000,
+        "high": 40000,
+        "currency": "GBP",
+        "period": "year"
+      },
+      "demandLevel": "High",
+      "notes": "Shortage occupation"
+    },
+    {
+      "field": "Cybersecurity",
+      "typicalStartingSalary": {
+        "low": 38000,
+        "high": 55000,
+        "currency": "GBP",
+        "period": "year"
+      },
+      "demandLevel": "High",
+      "notes": "Growing across all sectors"
+    }
+  ]
+}

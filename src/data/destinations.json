@@ -384,34 +384,6 @@
       ]
     },
 
-    "applicationAndVisaProcess": [
-      {
-        "step": 1,
-        "title": "Application and admission",
-        "description": "Apply directly to the university; most master's programmes admit between January and June for September."
-      },
-      {
-        "step": 2,
-        "title": "Tuition and enrolment",
-        "description": "Pay the enrolment fee and obtain the official acceptance document."
-      },
-      {
-        "step": 3,
-        "title": "Student visa application",
-        "description": "Submit at the Spanish consulate with proof of funds (about €600/month), insurance, medical certificate and police clearance."
-      },
-      {
-        "step": 4,
-        "title": "TIE card",
-        "description": "After arrival, check the applicable deadline and book an appointment to apply for the TIE card, if required."
-      },
-      {
-        "step": 5,
-        "title": "Job-search residence",
-        "description": "Before the student permit expires, apply for the 24-month job-search residence from inside Spain."
-      }
-    ],
-
     "documentChecklist": [
       "University acceptance letter and enrolment proof",
       "Proof of financial means (IPREM-based, about €7,200/year)",
@@ -959,39 +931,6 @@
         "Administrative paperwork (carte de séjour) can be slow for first-time residents. "
       ]
     },
-
-    "applicationAndVisaProcess": [
-      {
-        "step": 1,
-        "title": "Campus France registration",
-        "description": "Create the Études en France account, complete the dossier and pay the fee. Start 8–9 months before September."
-      },
-      {
-        "step": 2,
-        "title": "University applications",
-        "description": "Apply to public universities or grandes écoles through the platform; many programmes close between January and March."
-      },
-      {
-        "step": 3,
-        "title": "Campus France interview",
-        "description": "A motivation interview covering programme fit, funding and career plan. It is a genuine gate, not a formality."
-      },
-      {
-        "step": 4,
-        "title": "Admission and NOC",
-        "description": "Accept the offer and obtain the Campus France no-objection certificate that unlocks the visa appointment."
-      },
-      {
-        "step": 5,
-        "title": "VFS visa appointment",
-        "description": "Submit the long-stay VLS-TS student visa with proof of funds (about €615/month), accommodation and insurance."
-      },
-      {
-        "step": 6,
-        "title": "Arrival validation",
-        "description": "Validate the VLS-TS online within three months, apply for CAF housing aid and register with social security."
-      }
-    ],
 
     "documentChecklist": [
       "Campus France Études en France dossier and NOC",
@@ -1551,39 +1490,6 @@
       ]
     },
 
-    "applicationAndVisaProcess": [
-      {
-        "step": 1,
-        "title": "Application and offer",
-        "description": "Apply directly to the university, typically between October and May for a September start."
-      },
-      {
-        "step": 2,
-        "title": "Deposit payment",
-        "description": "Pay the tuition deposit or full fee; the receipt is required for the visa application."
-      },
-      {
-        "step": 3,
-        "title": "Accommodation",
-        "description": "Secure housing before applying for the visa where possible — Dublin supply disappears by July."
-      },
-      {
-        "step": 4,
-        "title": "AVATS online application",
-        "description": "Complete the D-study visa application, upload financials showing €10,000 available, insurance and academic records."
-      },
-      {
-        "step": 5,
-        "title": "Biometrics and submission",
-        "description": "Submit at VFS with the summary form, passport and supporting documents. Processing runs 4–8 weeks."
-      },
-      {
-        "step": 6,
-        "title": "IRP registration",
-        "description": "Register with immigration within 90 days of arrival and receive the Irish Residence Permit."
-      }
-    ],
-
     "documentChecklist": [
       "Unconditional offer letter from an Irish institution",
       "Tuition payment or deposit receipt",
@@ -1743,6 +1649,555 @@
         "notes": "Growing across all sectors"
       }
     ]
+  },
+  {
+    "id": 4,
+    "slug": "uk",
+    "name": "United Kingdom",
+    "region": "Europe",
+    "flag": "",
+    "image": "",
+    "banner": "",
+    "shortDescription": "One-year masters, Russell Group brands and the two-year Graduate Route.",
+    "intakeOverview": "September, January, and select May intakes",
+    "tuitionFeesOverview": "£14,000–32,000 / year for master’s programmes.",
+    "workRightOverview": "20 hours/week during term at degree level. Graduate Route: 2 years unsponsored work (3 for PhD). Skilled Worker visa thereafter.",
+    "postStudyOverview": "Graduate Route: 2 years unsponsored work (3 for PhD); Skilled Worker visa thereafter.",
+    "overview": "The UK’s one-year master’s format keeps total cost competitive despite higher tuition, and the Graduate Route still grants two years (three for PhD) of unsponsored work. The 2025 restriction of dependant visas to research programmes changed family-planning advice, but demand from Bangladeshi students remains strong for business, data and engineering masters.",
+    "featured": true,
+
+    "tuitionFees": {
+      "public": {
+        "low": 10000,
+        "typical": 14000,
+        "high": 18000,
+        "currency": "GBP",
+        "period": "year",
+        "notes": "Dummy estimates. Actual fees depend on the university, region, degree and student status."
+      },
+      "private": {
+        "low": 18000,
+        "typical": 22000,
+        "high": 25000,
+        "currency": "GBP",
+        "period": "year",
+        "notes": "Dummy estimates. Verify fees for each institution and programme."
+      }
+    },
+
+    "costOfLivingBreakdown": {
+      "description": "£906–1,136 / month maintenance requirement (London higher). Real-world £1,100–1,600 / month.",
+      "underDescription": "Use the figure above as a planning baseline; actual spend varies by city and lifestyle."
+    },
+
+    "workRightsDuringAndAfterStudy": {
+      "duringStudy": {
+        "headline": "Work Rights During Study",
+        "opportunity": "20 hours/week during term at degree level; full-time during official holidays.",
+        "summary": "Student visa holders can work part-time during academic terms and full-time during official university holidays, subject to their visa conditions.",
+        "rules": [
+          "Term-time: Maximum 20 hours/week at degree level.",
+          "Official university holidays: Full-time work permitted."
+        ]
+      },
+      "afterStudy": {
+        "headline": "Post-Study Work Rights",
+        "opportunity": "Graduate Route: 2 years of unsponsored work after eligible degrees (3 years for PhD). Skilled Worker visa thereafter.",
+        "summary": "Eligible graduates can stay and work in the UK through the Graduate Route without employer sponsorship initially. Those wishing to stay longer may transition to an eligible sponsored work route.",
+        "rules": [
+          "Graduate Route: 2 years for eligible graduates; 3 years for PhD graduates.",
+          "No employer sponsorship required during the Graduate Route.",
+          "A Skilled Worker visa may be pursued afterward with an eligible sponsored job."
+        ]
+      }
+    },
+
+    "intakesAndDeadlines": [
+      {
+        "intake": "Autumn (Primary)",
+        "starts": "September",
+        "applicationWindow": "October–June (rolling)",
+        "notes": "Full catalogue; main graduate-scheme cycle"
+      },
+      {
+        "intake": "Spring (secondary)",
+        "starts": "January",
+        "applicationWindow": "August-October",
+        "notes": "Limited programmes; genuine second chance"
+      }
+    ],
+
+    "admissionRequirementsAndEligibility": {
+      "academic": [
+        "Relevant previous academic qualification.",
+        "60–65%+ for Russell Group; upper second-class (2:1) equivalent is the common bar.",
+        "Three-year and four-year bachelor's accepted for Master's.",
+        "Equivalence/recognition of degree required; formal Homologation may be needed for regulated professions."
+      ],
+      "language": [
+        "English: IELTS UKVI 6.5 (no band below 6.0); some programmes ask for 7.0."
+      ],
+      "financial": [
+        "Proof of sufficient financial means (e.g., bank statement) to cover tuition fees and living expenses as required for university admission and visa application."
+      ],
+      "other": [
+        "GMAT: required for some MBA and finance programmes; GRE rarely required.",
+        "SOP, CV, two LORs; some programmes require a portfolio or written work.",
+        "Work experience: 0–2 years for most Master's; 3+ for MBA.",
+        "ATAS certificate required for certain sensitive research programmes."
+      ],
+      "notes": "Requirements vary by institution, degree level, program and applicant circumstances."
+    },
+
+    "applicationProcessStepByStep": [
+      {
+        "step": 1,
+        "title": "Programme Shortlisting",
+        "description": "Shortlist 5–8 programmes; check January vs September intake and placement-year options."
+      },
+      {
+        "step": 2,
+        "title": "Direct Application Submission",
+        "description": "Apply directly on each university's portal (postgraduate; UCAS for undergraduate)."
+      },
+      {
+        "step": 3,
+        "title": "Document Submission & Fee Payment",
+        "description": "Submit transcripts, IELTS UKVI, SOP, CV and LORs."
+      },
+      {
+        "step": 4,
+        "title": "Receive Admission Decision",
+        "description": "Receive conditional or unconditional offer (2–6 weeks)."
+      },
+      {
+        "step": 5,
+        "title": "Offer Acceptance & Deposit",
+        "description": "Meet conditions, accept and pay the deposit to trigger the CAS."
+      },
+      {
+        "step": 6,
+        "title": "Apply for Visa",
+        "description": "Hold maintenance funds for 28 consecutive days; apply for the Student visa online."
+      },
+      {
+        "step": 7,
+        "title": "Biometrics & Visa Processing",
+        "description": "Pay the £490 visa fee and £776/year IHS; book biometrics; prepare for credibility interview."
+      },
+      {
+        "step": 8,
+        "title": "BRP Registration on Arrival",
+        "description": "Decision (3 weeks standard); collect BRP or activate eVisa on arrival."
+      }
+    ],
+
+    "popularCourses": [
+      "MSc Computer Science, AI and Data Science — Edinburgh, UCL, Manchester, Warwick",
+      "MSc Business Analytics and Finance — WBS, Manchester, Edinburgh.",
+      "MSc Engineering (Mechanical, Electrical, Materials) — Manchester, Leeds, Sheffield.",
+      "MSc Cybersecurity and Software Engineering — growing across Russell Group.",
+      "MSc Public Health and Healthcare Management — King's, UCL, Edinburgh.",
+      "MBA — one-year format at WBS, Manchester, Cranfield; 3+ years experience.",
+      "MSc Renewable Energy and Sustainability — Leeds, Edinburgh, Exeter."
+    ],
+
+    "scholarshipsAndFunding": {
+      "description": "Map eligibility at the shortlisting stage, not after the offer. The same student who looks expensive at headline tuition frequently becomes viable once one of these awards is secured.",
+      "overview": "Chevening, Commonwealth, GREAT scholarships, university international awards £2,000–10,000.",
+      "fundingOptions": [
+        {
+          "name": "Chevening Scholarship",
+          "fundingAmount": "Full tuition + £18,000+ living + travel",
+          "details": "Master's, 2 years work experience, leadership; November deadline; highly competitive.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "Commonwealth Scholarships",
+          "fundingAmount": "Full tuition + living + travel",
+          "details": "Master's/PhD for Commonwealth citizens; via nominating agency in Bangladesh.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "GREAT Scholarships",
+          "fundingAmount": "£10,000+ toward tuition",
+          "details": "Bangladeshi students at participating universities; varies by institution",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "Russell Group international awards",
+          "fundingAmount": "£2,000–10,000",
+          "details": "Merit-based; automatic or separate application depending on university",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "University-specific full awards",
+          "fundingAmount": "Full tuition + stipend",
+          "details": "Elite programmes (Oxford Rhodes-adjacent, Gates Cambridge, Clarendon); very competitive.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "British Council Women in STEM",
+          "fundingAmount": "Full tuition + living",
+          "details": "Women in STEM from Bangladesh and South Asia; annual cohort.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        }
+      ]
+    },
+
+    "postStudyWorkAndPRPathway": {
+      "summary": "The Graduate Route grants two years of unsponsored work (three for PhD) after completing an eligible degree. To stay longer, the graduate must secure a Skilled Worker visa sponsored by an employer at a salary of at least £38,700 (general) or the new-entrant rate. Indefinite Leave to Remain (ILR) follows after five years on a Skilled Worker visa.",
+      "pathways": [
+        {
+          "name": "Graduate Route",
+          "description": "2 years unsponsored (3 for PhD); no salary threshold.",
+          "eligibility": ""
+        },
+        {
+          "name": "Skilled Worker visa",
+          "description": "£38,700 general threshold; new-entrant discount available.",
+          "eligibility": ""
+        },
+        {
+          "name": "ILR",
+          "description": "5 years on Skilled Worker visa; citizenship 1 year after ILR.",
+          "eligibility": ""
+        },
+        {
+          "name": "Global Talent route",
+          "description": "for exceptional researchers and tech talent; no sponsorship needed.",
+          "eligibility": ""
+        },
+        {
+          "name": "Dependants",
+          "description": "permitted on Skilled Worker and PhD routes; restricted on taught Master's.",
+          "eligibility": ""
+        }
+      ],
+      "prNotes": ""
+    },
+
+    "challengesAndHowWeHelp": [
+      {
+        "challenge": "Choosing the right university",
+        "howWeHelp": "Help compare programs, entry requirements and study options."
+      },
+      {
+        "challenge": "Preparing application documents",
+        "howWeHelp": "Provide document checklists and application coordination."
+      },
+      {
+        "challenge": "Understanding visa requirements",
+        "howWeHelp": "Share current official guidance and help organize the required documents."
+      },
+      {
+        "challenge": "Planning the budget",
+        "howWeHelp": "Help students estimate tuition and living costs using institution-specific information."
+      }
+    ],
+
+    "whoThisDestinationSuitsBest": [
+      "The UK suits brand-conscious families who value a one-year master’s, Russell Group reputation and the two-year Graduate Route — especially for business, data and engineering — provided they can manage higher tuition, the IHS surcharge and the new dependant-visa restrictions."
+    ],
+
+    "currentTrendsAndB2BOpportunities": {
+      "description": "Russell Group universities remain the strongest brand signal for employers. Two-year master’s with placement programmes are growing. The Skilled Worker salary threshold (£38,700 general, £30,960 new entrant) shapes post-study planning.",
+      "trends": [
+        "Interest in international study options across different degree levels.",
+        "Demand for clear guidance on tuition, admission and visa processes."
+      ],
+      "b2bOpportunities": [
+        "Develop relationships with eligible education institutions.",
+        "Provide accurate program information to recruitment partners.",
+        "Improve application coordination and student support."
+      ],
+      "notes": "These are illustrative ideas, not verified market-trend findings."
+    },
+
+    "faqs": [
+      {
+        "question": "What is the IHS surcharge?",
+        "answer": "The Immigration Health Surcharge is £776/year for students and gives access to the NHS. It is paid upfront with the visa application and is a material part of the budget."
+      },
+      {
+        "question": "How does the Graduate Route work?",
+        "answer": "It grants two years (three for PhD) of unsponsored work after graduation. To stay longer you need a Skilled Worker visa with a qualifying job offer above the salary threshold."
+      },
+      {
+        "question": "How long is the UK Graduate Route visa?",
+        "answer": "Two years for Master's graduates (three for PhD), with full work rights and no employer sponsorship required. It is the key window to convert a degree into a sponsored Skilled Worker role."
+      },
+      {
+        "question": "Can my spouse join me on a UK student visa?",
+        "answer": "Only if you are studying a research-based postgraduate (PhD or research Master's). Taught Master's dependants are restricted. Plan the family timeline accordingly, or consider Ireland/Germany where dependants are permitted."
+      },
+      {
+        "question": "What is the Skilled Worker salary threshold?",
+        "answer": "£38,700 general (2025), with a new-entrant discount for recent graduates. Many graduate starting salaries sit below this, so the Graduate Route window is critical for securing a qualifying sponsor."
+      },
+      {
+        "question": "How much money must I show for the visa?",
+        "answer": "Maintenance funds of £1,136/month (London) or £906/month (elsewhere) for up to 9 months, held for 28 consecutive days, plus tuition. A single dip in the balance invalidates the statement."
+      },
+      {
+        "question": "Is IELTS UKVI mandatory?",
+        "answer": "Most universities require IELTS UKVI (Academic) at 6.5 with no band below 6.0 for the Student visa. Some accept alternative English tests; check per programme."
+      },
+      {
+        "question": "Are UK one-year Master's recognised in Bangladesh?",
+        "answer": "Yes — UK Master's degrees are recognised by the AIU and accepted for employment and further study in Bangladesh. The one-year format is a recognised advantage for time-to-market."
+      }
+    ],
+
+    "completeBrief": [
+      "The United Kingdom sells brand and speed. A one-year taught Master's reduces total time out of the labour market, Russell Group names carry weight with employers worldwide, and the Graduate Route grants two years of unsponsored post-study work (three for doctoral graduates). For students who intend to return to Bangladesh or move into global roles, this combination remains powerful.",
+      "The cost is real and should be presented plainly: tuition of £14,000–32,000, living costs of £1,100–1,600 per month, the Immigration Health Surcharge at £776 per year and a £490 visa fee. Dependant visas are restricted to research postgraduates, which changes planning for married applicants.",
+      "The Skilled Worker visa threshold of £38,700 is above many graduate starting salaries, so the post-study Graduate Route is often the decisive window for converting a degree into sponsored employment. Students who begin graduate-scheme applications in their first term — not after graduation — convert at materially higher rates.",
+      "For partners, the UK is positioned on brand, speed and English employability, never on cost. Financial evidence quality and credibility-interview coaching are the two levers that move approval rates; weak preparation causes refusals on otherwise strong profiles."
+    ],
+
+    "fullCostBreakdown": [
+      {
+        "costItem": "Tuition (master, 1yr)",
+        "low": 14000,
+        "typical": 22000,
+        "high": 32000,
+        "currency": "GBP",
+        "period": "year",
+        "notes": "public"
+      },
+      {
+        "costItem": "Rent (shared, outside London)",
+        "low": 500,
+        "typical": 750,
+        "high": 1400,
+        "currency": "GBP",
+        "period": "month",
+        "notes": "high expense in London"
+      },
+      {
+        "costItem": "Phone, internet, leisure",
+        "low": 80,
+        "typical": 130,
+        "high": 200,
+        "currency": "GBP",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Food and household",
+        "low": 200,
+        "typical": 280,
+        "high": 380,
+        "currency": "GBP",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Transport (student pass)",
+        "low": 50,
+        "typical": 90,
+        "high": 180,
+        "currency": "GBP",
+        "period": "month",
+        "notes": "high expense in London"
+      },
+      {
+        "costItem": "Immigration Health Surcharge",
+        "low": 776,
+        "typical": 776,
+        "high": 776,
+        "currency": "GBP",
+        "period": "year",
+        "notes": ""
+      },
+      {
+        "costItem": "Monthly total (excl. tuition)",
+        "low": 900,
+        "typical": 1320,
+        "high": 2200,
+        "currency": "GBP",
+        "period": "month",
+        "notes": ""
+      }
+    ],
+
+    "prosAndCons": {
+      "advantages": [
+        "One-year Master's shortens total cost of time away from work.",
+        "Two-year Graduate Route with no employer sponsorship required (three for PhD).",
+        "Globally recognised institutions and a large alumni network.",
+        "Fully English-taught with no language-integration barrier.",
+        "Strong graduate-scheme culture with structured early-career programmes.",
+        "January intakes available at many universities with placement years."
+      ],
+      "tradeOffsToDisclose": [
+        "Highest overall cost among our destinations after Switzerland.",
+        "Dependant visas limited to research postgraduate programmes.",
+        "Skilled Worker threshold of £38,700 is above many graduate starting salaries.",
+        "Credibility interviews are strict; weak preparation causes refusals on strong profiles.",
+        "London and South-East living costs are among the highest in Europe."
+      ]
+    },
+
+    "documentChecklist": [
+      "CAS number from the sponsoring university",
+      "28-day bank statement meeting the maintenance requirement",
+      "Tuition deposit receipt",
+      "IELTS UKVI or accepted English evidence",
+      "Academic transcripts and degree certificate",
+      "ATAS clearance where the programme requires it",
+      "TB test certificate from an approved clinic",
+      "Passport and IHS payment reference"
+    ],
+
+    "partnerOperatingNotes": [
+      "Financial evidence and interview coaching are the two levers that move UK approval rates.",
+      "Set expectations on the £38,700 Skilled Worker threshold before the family commits.",
+      "Position the UK on brand, speed and English employability, never on cost.",
+      "Flag dependant restrictions early for married applicants; redirect to Ireland or Germany where relevant."
+    ],
+
+    "practicalTips": [
+      "Hold maintenance funds untouched for the full 28 days — a single dip invalidates the statement.",
+      "Prepare for the credibility interview: course modules, fees, city, career plan and funding source.",
+      "Consider January intakes at universities with strong industrial placement options.",
+      "Start graduate-scheme applications in the first term; UK recruitment cycles close early.",
+      "Open a UK bank account within the first weeks; required for part-time work and salary.",
+      "Apply for the National Insurance number early — required before starting any paid work."
+    ],
+
+    "accommodation": {
+      "options": [
+        {
+          "type": "On-campus residence",
+          "costRange": {
+            "low": 500,
+            "high": 1000,
+            "currency": "GBP",
+            "period": "month"
+          },
+          "details": "Guaranteed for first-year postgraduates at many universities",
+          "bestFor": "Students wanting cheapest option."
+        },
+        {
+          "type": "Shared apartment",
+          "costRange": {
+            "low": 600,
+            "high": 1200,
+            "currency": "GBP",
+            "period": "month"
+          },
+          "details": "Outside London. £900–1,600 in London.",
+          "bestFor": "Budget-conscious students looking to share living expenses."
+        },
+        {
+          "type": "Private studio",
+          "costRange": {
+            "low": 900,
+            "high": 1800,
+            "currency": "GBP",
+            "period": "month"
+          },
+          "details": "Scarce in London",
+          "bestFor": "Students preferring complete privacy."
+        },
+        {
+          "type": "Homestay",
+          "costRange": {
+            "low": 600,
+            "high": 900,
+            "currency": "GBP",
+            "period": "month"
+          },
+          "details": "Good for the first months.",
+          "bestFor": "Great for language learning and cultural immersion."
+        }
+      ],
+      "generalTips": [
+        "London and the South-East are the most expensive; consider northern cities for 30–40% lower rents.",
+        "Apply for university halls the day you accept the offer; private market via SpareRoom and Rightmove."
+      ]
+    },
+
+    "partTimeWorkRulesOpportunitiesAndEarnings": {
+      "description": "Student visa holders may work 20 hours/week during term and full-time during holidays. The UK National Living Wage is £11.44/hour (2025), so part-time earnings of £900–1,200/month are realistic. On-campus roles, retail, hospitality and graduate teaching assistantships are common; structured internships and placement years are the stronger career pipeline.",
+      "rules": [
+        "Term-time: 20 hours/week; holidays: full-time",
+        "National Living Wage: £11.44/hour (2025); £900–1,200/month typical.",
+        "Placement year / sandwich year: A paid year in industry embedded in some programmes.",
+        "On-campus and graduate teaching assistant roles pay £15–20/hour on campus.",
+        "National Insurance number required before starting any paid work."
+      ]
+    },
+
+    "careerOpportunitiesAndSalaryRanges": [
+      {
+        "field": "Software / Data / AI",
+        "typicalStartingSalary": {
+          "low": 35000,
+          "high": 50000,
+          "currency": "GBP",
+          "period": "year"
+        },
+        "demandLevel": "Very high",
+        "notes": "London and regional tech hubs"
+      },
+      {
+        "field": "Finance / Accounting",
+        "typicalStartingSalary": {
+          "low": 32000,
+          "high": 48000,
+          "currency": "GBP",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "London financial services"
+      },
+      {
+        "field": "Engineering",
+        "typicalStartingSalary": {
+          "low": 30000,
+          "high": 42000,
+          "currency": "GBP",
+          "period": "year"
+        },
+        "demandLevel": "Medium-high",
+        "notes": "Manufacturing and energy"
+      },
+      {
+        "field": "Consulting / Business",
+        "typicalStartingSalary": {
+          "low": 35000,
+          "high": 50000,
+          "currency": "GBP",
+          "period": "year"
+        },
+        "demandLevel": "Medium-high",
+        "notes": "Graduate schemes competitive"
+      },
+      {
+        "field": "Healthcare / NHS",
+        "typicalStartingSalary": {
+          "low": 28000,
+          "high": 40000,
+          "currency": "GBP",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "Shortage occupation"
+      },
+      {
+        "field": "Cybersecurity",
+        "typicalStartingSalary": {
+          "low": 38000,
+          "high": 55000,
+          "currency": "GBP",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "Growing across all sectors"
+      }
+    ]
   }
- 
 ]
