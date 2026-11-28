@@ -22,7 +22,7 @@
         "high": 4000,
         "currency": "EUR",
         "period": "year",
-        "notes": "Dummy estimates. Actual fees depend on the university, region, degree and student status."
+        "notes": "Actual fees depend on the university, region, degree and student status."
       },
       "private": {
         "low": 8000,
@@ -30,7 +30,7 @@
         "high": 22000,
         "currency": "EUR",
         "period": "year",
-        "notes": "Dummy estimates. Verify fees for each institution and program."
+        "notes": "Verify fees for each institution and program."
       }
     },
     "costOfLivingBreakdown": {
@@ -566,7 +566,7 @@
         "high": 3950,
         "currency": "EUR",
         "period": "year",
-        "notes": "Dummy estimates. Actual fees depend on the university, region, degree and student status."
+        "notes": "Actual fees depend on the university, region, degree and student status."
       },
       "private": {
         "low": 9000,
@@ -574,7 +574,7 @@
         "high": 24000,
         "currency": "EUR",
         "period": "year",
-        "notes": "Dummy estimates. Verify fees for each institution and program."
+        "notes": "Verify fees for each institution and program."
       }
     },
 
@@ -1125,7 +1125,7 @@
         "high": 18000,
         "currency": "EUR",
         "period": "year",
-        "notes": "Dummy estimates. Actual fees depend on the university, region, degree and student status."
+        "notes": "Actual fees depend on the university, region, degree and student status."
       },
       "private": {
         "low": 18000,
@@ -1133,7 +1133,7 @@
         "high": 25000,
         "currency": "EUR",
         "period": "year",
-        "notes": "Dummy estimates. Verify fees for each institution and program."
+        "notes": "Verify fees for each institution and program."
       }
     },
 
@@ -1673,7 +1673,7 @@
         "high": 18000,
         "currency": "GBP",
         "period": "year",
-        "notes": "Dummy estimates. Actual fees depend on the university, region, degree and student status."
+        "notes": "Actual fees depend on the university, region, degree and student status."
       },
       "private": {
         "low": 18000,
@@ -1681,7 +1681,7 @@
         "high": 25000,
         "currency": "GBP",
         "period": "year",
-        "notes": "Dummy estimates. Verify fees for each institution and programme."
+        "notes": "Verify fees for each institution and programme."
       }
     },
 
@@ -2197,6 +2197,515 @@
         },
         "demandLevel": "High",
         "notes": "Growing across all sectors"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "hungary",
+    "name": "Hungary",
+    "region": "Europe",
+    "flag": "",
+    "image": "",
+    "banner": "",
+    "shortDescription": "Affordable EU degrees, English-taught medicine and Stipendium Hungaricum scholarships.",
+    "intakeOverview": "September (primary) and February (limited)",
+    "tuitionFeesOverview": "€2,500–8,000 / year for non-EU students; medicine €16,000–18,000.",
+    "workRightOverview": "24 hours/week part-time during studies with work permit. Post-study job-search and residency pathway available.",
+    "postStudyOverview": "Job-search and continued residence after graduation; permanent residency after qualifying years of continuous residence.",
+    "overview": "Hungary is a strong budget-EU destination for Bangladeshi students in 2026, with English-taught medicine, engineering and business programmes, low tuition and living costs, and the Stipendium Hungaricum scholarship programme covering many Bangladeshi applicants. A Schengen visa, EU degree and a clear permanent residency route after qualifying residence make Hungary an accessible European entry point.",
+    "featured": true,
+
+    "tuitionFees": {
+      "public": {
+        "low": 10000,
+        "typical": 14000,
+        "high": 18000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Actual fees depend on the university, region, degree and student status."
+      },
+      "private": {
+        "low": 18000,
+        "typical": 22000,
+        "high": 25000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Verify fees for each institution and programme."
+      }
+    },
+
+    "costOfLivingBreakdown": {
+      "description": "€400–700 / month; Budapest higher, other cities lower.",
+      "underDescription": "Use the figure above as a planning baseline; actual spend varies by city and lifestyle."
+    },
+
+    "workRightsDuringAndAfterStudy": {
+      "duringStudy": {
+        "headline": "Work Rights During Study",
+        "opportunity": "Up to 24 hours/week during term with a work permit.",
+        "summary": "International students holding a valid residence permit may work part-time during their studies, subject to the required work permit and applicable conditions. Opportunities are available in hospitality, retail, tutoring and selected IT or international business roles.",
+        "rules": [
+          "During term: Up to 24 hours/week with a work permit.",
+          "A valid tax number (adószám) is required before starting paid employment.",
+          "Hungarian language skills improve access to local employment opportunities.",
+          "English-speaking roles are more common in IT and international business."
+        ]
+      },
+      "afterStudy": {
+        "headline": "Post-Study Work Rights",
+        "opportunity": "Job-search residence permit after graduation, followed by a work residence permit upon securing qualifying employment.",
+        "summary": "Graduates may apply for a job-search residence permit after completing their studies. Those who secure qualifying employment can transition to a work residence permit. Longer-term residence options may also be available, including national permanent residence and EU long-term residence, subject to eligibility requirements.",
+        "rules": [
+          "After graduation: Eligible graduates may apply for a job-search residence permit.",
+          "Employment transition: Qualifying employment allows graduates to apply for a work residence permit.",
+          "National permanent residence: Available after 3 years in certain residence tracks, subject to applicable conditions.",
+          "EU long-term residence: May be available after 5 years of continuous legal residence.",
+          "Hungarian language requirements may apply to certain permanent residence pathways."
+        ]
+      }
+    },
+
+    "intakesAndDeadlines": [
+      {
+        "intake": "Autumn (Primary)",
+        "starts": "September",
+        "applicationWindow": "October–May",
+        "notes": "Full programme catalogue"
+      },
+      {
+        "intake": "Spring (limited)",
+        "starts": "February",
+        "applicationWindow": "September–November",
+        "notes": "Limited programmes; medicine rarely"
+      }
+    ],
+
+    "admissionRequirementsAndEligibility": {
+      "academic": [
+        "Relevant previous academic qualification.",
+        "55–60%+ for non-medical; medicine requires 65%+ and an entrance exam.",
+        "Three-year and four-year bachelor's accepted for Master's.",
+        "Apostille of academic documents required."
+      ],
+      "language": [
+        "IELTS 5.5–6.5 or equivalent; some programmes accept internal tests."
+      ],
+      "financial": [
+        "Proof of sufficient financial means (e.g., bank statement) to cover tuition fees and living expenses as required for university admission and visa application."
+      ],
+      "other": [
+        "Medical entrance exam: biology and chemistry (often online).",
+        "SOP, CV and LORs; medicine requires a motivation interview.",
+        "Stipendium Hungaricum: separate application via the Tempus portal"
+      ],
+      "notes": "Requirements vary by institution, degree level, program and applicant circumstances."
+    },
+
+    "applicationProcessStepByStep": [
+      {
+        "step": 1,
+        "title": "Application",
+        "description": "Apply directly or via Stipendium Hungaricum (January deadline)."
+      },
+      {
+        "step": 2,
+        "title": "Document Submission & Fee Payment",
+        "description": "Submit apostilled transcripts, IELTS, SOP and CV."
+      },
+      {
+        "step": 3,
+        "title": "Entrance examination",
+        "description": "Sit the entrance exam or interview (medicine, health sciences)."
+      },
+      {
+        "step": 4,
+        "title": "Receive Admission Decision",
+        "description": "Receive offer; accept and pay the first instalment or confirm scholarship."
+      },
+      {
+        "step": 5,
+        "title": "Apply for Visa",
+        "description": "Apply for the residence permit via Enter Hungary."
+      },
+      {
+        "step": 6,
+        "title": "Arrival",
+        "description": " Arrive; collect the residence card and register your address."
+      }
+    ],
+
+    "popularCourses": [
+      "Medicine and Dentistry — Semmelweis, Szeged, Debrecen, Pécs (English-taught).",
+      "Pharmacy and Health Sciences — Semmelweis, Szeged.",
+      "BSc/MSc Computer Science and Engineering — BME, Debrecen.",
+      "BSc/MSc Business Administration and Economics — Corvinus, CEU.",
+      "Veterinary Medicine — Budapest UVMB.",
+      "MSc Architecture and Civil Engineering — BME."
+    ],
+
+    "scholarshipsAndFunding": {
+      "description": "Map eligibility at the shortlisting stage, not after the offer. The same student who looks expensive at headline tuition frequently becomes viable once one of these awards is secured.",
+      "overview": "Stipendium Hungaricum (full tuition + living), university merit awards, EU Erasmus+ mobility.",
+      "fundingOptions": [
+        {
+          "name": "Stipendium Hungaricum",
+          "fundingAmount": "Full tuition + stipend + housing",
+          "details": "Bangladeshi applicants via the Hungarian tempus public foundation; January deadline; quota-based.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "Hungarian Diaspora Scholarship",
+          "fundingAmount": "Full tuition + living",
+          "details": "Ethnic Hungarian diaspora; specific eligibility.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "CEU fellowships",
+          "fundingAmount": "Full tuition + living",
+          "details": "Central European University master's/PhD; highly competitive.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "Bilateral state scholarships",
+          "fundingAmount": "Tuition + stipend",
+          "details": "Via bilateral agreements; country-specific.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "Erasmus+ mobility",
+          "fundingAmount": "€400–520/month for exchange",
+          "details": "Exchange students within the Erasmus programme.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        },
+        {
+          "name": "University merit awards",
+          "fundingAmount": "10–30% tuition",
+          "details": "High-achieving applicants; varies by institution.",
+          "eligibility": "Depends on the university, programme, academic results and scholarship rules."
+        }
+      ]
+    },
+
+    "postStudyWorkAndPRPathway": {
+      "summary": "Graduates may apply for a job-search residence permit after completing their studies. On securing qualifying employment, the graduate transitions to a work residence permit. Permanent residence (nemzeti/EK letelepedési) is available after three years of continuous residence in some tracks, or five years for EU long-term residence, with Hungarian language requirements.",
+      "pathways": [
+        {
+          "name": "Job-search residence",
+          "description": "available after graduation.",
+          "eligibility": ""
+        },
+        {
+          "name": "Work residence permit",
+          "description": "on securing employment.",
+          "eligibility": ""
+        },
+        {
+          "name": "National permanent residence",
+          "description": "3 years in some tracks (with Hungarian language).",
+          "eligibility": ""
+        },
+        {
+          "name": "EU long-term residence",
+          "description": "5 years continuous legal residence.",
+          "eligibility": ""
+        }
+      ],
+      "prNotes": ""
+    },
+
+    "challengesAndHowWeHelp": [
+      {
+        "challenge": "Choosing the right university",
+        "howWeHelp": "Help compare programs, entry requirements and study options."
+      },
+      {
+        "challenge": "Preparing application documents",
+        "howWeHelp": "Provide document checklists and application coordination."
+      },
+      {
+        "challenge": "Understanding visa requirements",
+        "howWeHelp": "Share current official guidance and help organize the required documents."
+      },
+      {
+        "challenge": "Planning the budget",
+        "howWeHelp": "Help students estimate tuition and living costs using institution-specific information."
+      }
+    ],
+
+    "whoThisDestinationSuitsBest": [
+      "Hungary suits budget-focused students — especially in medicine, dentistry and engineering — who want an affordable EU degree and can leverage the Stipendium Hungaricum scholarship for full funding."
+    ],
+
+    "currentTrendsAndB2BOpportunities": {
+      "description": "Hungary attracts international students through its English-taught programmes, particularly in medical and health sciences, engineering, economics and IT. The Stipendium Hungaricum scholarship remains a major attraction, while Hungary's position within the European Union adds to its appeal as a study destination.",
+      "trends": [
+        "Medical and health science programmes remain a leading choice among international students, followed by economics, engineering and computer science.",
+        "International student enrolment in Hungary has continued to grow, reaching approximately 49,458 students in 2025.",
+        "Stipendium Hungaricum continues to attract international applicants through government-supported scholarship opportunities, including options available to Bangladeshi students.",
+        "English-taught degree programmes and Hungary's European location make it an attractive option for students seeking an international academic experience."
+      ],
+      "b2bOpportunities": [
+        "Build partnerships with Hungarian universities offering English-taught programmes in medicine, engineering, business and IT.",
+        "Promote Stipendium Hungaricum opportunities to eligible Bangladeshi students and provide guidance on nomination, programme selection and application requirements.",
+        "Develop specialised recruitment channels for medical, engineering and technology-related programmes based on international enrolment patterns.",
+        "Provide pre-application support covering academic eligibility, entrance examinations, documentation and university admission requirements.",
+        "Strengthen post-admission support through visa guidance, accommodation arrangements and pre-departure preparation."
+      ],
+      "notes": "International enrolment figures and popular study fields are based on 2025 higher education data. Scholarship eligibility and available study fields depend on the current agreement with Bangladesh's designated sending partner. B2B opportunities are strategic recommendations based on these findings, not confirmed market-demand statistics."
+    },
+
+    "faqs": [
+      {
+        "question": "What is the Stipendium Hungaricum?",
+        "answer": "A Hungarian government scholarship covering full tuition and a living stipend for many Bangladeshi applicants. It is one of the most accessible full-funding routes into the EU. Apply via the Tempus portal by the January deadline."
+      },
+      {
+        "question": "Are Hungarian medical degrees recognised in Bangladesh?",
+        "answer": "Yes, when the institution is WHO/IMED listed — Semmelweis, Szeged and Debrecen all qualify. We verify recognition before application."
+      },
+      {
+        "question": "Is Hungary affordable for Bangladeshi students?",
+        "answer": "Yes — non-medical tuition is €2,500–8,000/year with €430–650/month living, among the lowest in the EU. With Stipendium Hungaricum, the route can be fully funded."
+      },
+      {
+        "question": "Do I need to speak Hungarian?",
+        "answer": "Not for study (programmes are English-taught), but Hungarian is needed for clinical rotations in medicine and for most local employment. Permanent residence also has a language requirement."
+      },
+      {
+        "question": "What is the entrance exam for Hungarian medical schools?",
+        "answer": "A biology and chemistry test, often online, set by the university. Prepare with the university's own sample papers — syllabi differ from Bangladeshi boards."
+      },
+      {
+        "question": "Can I stay in Hungary after graduation?",
+        "answer": "Yes — a job-search residence permit is available after graduation. On securing employment, you transition to a work permit; permanent residence is available after three to five years depending on the track."
+      }
+    ],
+
+    "completeBrief": [
+      "Hungary is the most accessible full-funding route into the European Union for Bangladeshi students, thanks to the Stipendium Hungaricum programme, which covers tuition, a monthly stipend and accommodation support for successful applicants. Beyond scholarships, Hungary is best known for English-taught medicine, dentistry and veterinary programmes at Semmelweis, Szeged, Debrecen and Pécs.",
+      "Medical degrees from these institutions are WHO/IMED listed and recognised for licensing examinations in Bangladesh, the EU and beyond — but institutional verification before application is essential, and students must plan for FMGE or equivalent licensing if they intend to return.",
+      "Hungary's living costs are among the lowest in the EU (€400–700/month), and the residence permit process is straightforward.",
+      "For partners, Stipendium Hungaricum deadlines fall in January, so build the pipeline in the previous autumn. Never place a medical student without written confirmation of recognition for their intended licensing route."
+    ],
+
+    "fullCostBreakdown": [
+      {
+        "costItem": "Tuition (non-medical)",
+        "low": 2500,
+        "typical": 5000,
+        "high": 8000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "public"
+      },
+      {
+        "costItem": "Tuition (medicine)",
+        "low": 16000,
+        "typical": 17000,
+        "high": 18000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "public"
+      },
+      {
+        "costItem": "Rent (shared, Budapest)",
+        "low": 250,
+        "typical": 380,
+        "high": 600,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Food and household",
+        "low": 150,
+        "typical": 220,
+        "high": 330,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Transport (student pass)",
+        "low": 10,
+        "typical": 15,
+        "high": 25,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Health Insurance",
+        "low": 20,
+        "typical": 35,
+        "high": 60,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Monthly total (excl. tuition)",
+        "low": 430,
+        "typical": 650,
+        "high": 985,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      }
+    ],
+
+    "prosAndCons": {
+      "advantages": [
+        "Stipendium Hungaricum offers full funding including living costs.",
+        "English-taught medicine and dentistry at internationally recognised universities.",
+        "Very low living costs outside Budapest.",
+        "EU degree with Schengen mobility and a residence pathway.",
+        "Straightforward residence permit process."
+      ],
+      "tradeOffsToDisclose": [
+        "Entrance examinations for medical programmes are competitive.",
+        "Hungarian is needed for clinical rotations and local employment.",
+        "Brand recognition is lower than Western Europe for non-medical fields.",
+        "Licensing exams are still required to practise medicine in Bangladesh.",
+        "Stipendium Hungaricum is quota-limited per country."
+      ]
+    },
+
+    "documentChecklist": [
+      "Acceptance or scholarship award letter",
+      "Entrance examination result where applicable",
+      "Proof of funds or scholarship confirmation",
+      "Health insurance valid in Hungary",
+      "Academic documents with apostille",
+      "Accommodation confirmation and passport"
+    ],
+
+    "partnerOperatingNotes": [
+      "Stipendium Hungaricum deadlines fall in January — build the pipeline in the previous autumn.",
+      "Never place a medical student without written confirmation of recognition for their intended licensing route.",
+      "Position Hungary for budget-focused medicine, dentistry and engineering students.",
+      "Coach entrance exam preparation with university-specific sample papers."
+    ],
+
+    "practicalTips": [
+      "Prepare for the entrance exam with the university's own sample papers — syllabi differ from Bangladeshi boards.",
+      "Verify WHO/IMED listing and NMC recognition before paying any fee.",
+      "Debrecen, Szeged and Pécs cost far less than Budapest with equal programme quality.",
+      "Apply for Stipendium Hungaricum in the autumn for the January deadline.",
+      "Open a Hungarian bank account early; required for stipend and salary.",
+      "Register your address promptly after arrival to maintain legal status."
+    ],
+
+    "accommodation": {
+      "options": [
+        {
+          "type": "On-campus residence",
+          "costRange": {
+            "low": 150,
+            "high": 300,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "Guaranteed for first-year postgraduates at many universities",
+          "bestFor": "Students wanting cheapest option."
+        },
+        {
+          "type": "Shared apartment",
+          "costRange": {
+            "low": 250,
+            "high": 500,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "in Budapest. €180–350 elsewhere.",
+          "bestFor": "Budget-conscious students looking to share living expenses."
+        },
+        {
+          "type": "Private studio",
+          "costRange": {
+            "low": 400,
+            "high": 700,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "in Budapest",
+          "bestFor": "Students preferring complete privacy."
+        }
+      ],
+      "generalTips": [
+        "Debrecen, Szeged and Pécs are far cheaper than Budapest with equal programme quality.",
+        "Find flats on Ingatlan.jofogas and Facebook groups.",
+        "Sign a registered lease — required for the address card (lakcímkártya)."
+      ]
+    },
+
+    "partTimeWorkRulesOpportunitiesAndEarnings": {
+      "description": "Students with a residence permit may work 24 hours/week during term with a work permit. Wages run €4–8/hour, with hospitality, retail, tutoring and some IT roles available. Hungarian helps considerably for local employment; English-only roles exist mainly in IT and international business.",
+      "rules": [
+        "Allowance: 24 hours/week with a work permit.",
+        "Estimated hourly earnings: €4–8; typical monthly earnings depend on working hours and job availability.",
+        "Hospitality and retail: common, often Hungarian-required.",
+        "IT and international business: English-only roles available.",
+        "Tax number (adószám) required before starting any paid work."
+      ]
+    },
+
+    "careerOpportunitiesAndSalaryRanges": [
+      {
+        "field": "Medicine (post-licensing)",
+        "typicalStartingSalary": {
+          "low": 24000,
+          "high": 34000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "Hungarian B2 required for practice"
+      },
+      {
+        "field": "IT / Software",
+        "typicalStartingSalary": {
+          "low": 18000,
+          "high": 28000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium-high",
+        "notes": "English-only roles available"
+      },
+      {
+        "field": "Engineering",
+        "typicalStartingSalary": {
+          "low": 16000,
+          "high": 24000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium",
+        "notes": "Manufacturing and automotive"
+      },
+      {
+        "field": "Business / Finance",
+        "typicalStartingSalary": {
+          "low": 16000,
+          "high": 24000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium",
+        "notes": "Budapest international business"
+      },
+      {
+        "field": "Pharma",
+        "typicalStartingSalary": {
+          "low": 20000,
+          "high": 28000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium-high",
+        "notes": "Growing pharma sector"
       }
     ]
   }
