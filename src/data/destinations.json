@@ -2708,5 +2708,535 @@
         "notes": "Growing pharma sector"
       }
     ]
+  },
+  {
+    "id": 6,
+    "slug": "finland",
+    "name": "Finland",
+    "region": "Europe",
+    "flag": "",
+    "image": "",
+    "banner": "",
+    "shortDescription": "English-taught degrees, a paid post-study job-search permit and a fair PR track.",
+    "intakeOverview": "September (primary); select January intakes",
+    "tuitionFeesOverview": "€9,000–20,000 / year for non-EU/EEA students in English-taught Bachelor's and Master's programmes. Actual fees vary by university and programme; university-specific tuition waivers may be available.",
+    "workRightOverview": "30 hours/week part-time during studies. Post-study job-search permit up to 2 years.",
+    "postStudyOverview": "Graduates may apply for a job-search or business-starting residence permit for up to 2 years. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
+    "overview": "Finland is one of the quiet winners for Bangladeshi students in 2026. Universities offer a growing range of English-taught bachelor and master programmes. Eligible graduates can apply for a residence permit of up to two years to look for work or start a business. Finland also offers several permanent residence pathways, each with specific residence, work-history, income or language requirements.",
+    "featured": true,
+
+    "tuitionFees": {
+      "public": {
+        "low": 8000,
+        "typical": 13000,
+        "high": 18000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Actual fees depend on the university, region, degree and student status."
+      },
+      "private": {
+        "low": 18000,
+        "typical": 22000,
+        "high": 25000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Verify fees for each institution and programme."
+      }
+    },
+
+    "costOfLivingBreakdown": {
+      "description": "Approximately €900–1,200 / month for realistic budgeting; actual costs vary by city, accommodation and lifestyle.",
+      "underDescription": "Use the figure above as a planning baseline; actual spend varies by city and lifestyle."
+    },
+
+    "workRightsDuringAndAfterStudy": {
+      "duringStudy": {
+        "headline": "Work Rights During Study",
+        "opportunity": "Up to 30 hours/week on average with a student residence permit.",
+        "summary": "International students holding a valid residence permit for studies can work in paid employment in any field for an average of 30 hours per week. They may work full-time during holidays, provided the annual average remains within the permitted limit. Internships and practical training included in the degree may be exempt from this restriction when agreed as part of the studies.",
+        "rules": [
+          "Work allowance: An average of 30 hours/week, or 1,560 hours/year.",
+          "Students may work full-time during holidays as long as the annual average does not exceed 30 hours/week.",
+          "Degree-related internships and practical training may be exempt from the working-hour limit when agreed in advance as part of the degree.",
+          "No separate work permit is required; the student residence permit provides the right to work.",
+          "A Finnish personal identity code may be needed for employment and administrative procedures."
+        ]
+      },
+      "afterStudy": {
+        "headline": "Post-Study Work Rights",
+        "opportunity": "Up to 2 years to look for work or start a business after completing a degree in Finland.",
+        "summary": "Graduates who have completed a degree in Finland can apply for a residence permit to look for work or start a business for up to two years. During this permit, they can work without restrictions. Graduates who secure qualifying employment may apply for a residence permit on the basis of a degree completed in Finland. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
+        "rules": [
+          "Job-search period: A residence permit of up to 2 years is available after completing a degree in Finland.",
+          "Application period: Eligible graduates may apply within 5 years after their student residence permit expires.",
+          "Work rights: Holders of the job-search permit can work without restrictions, regardless of their field of study.",
+          "Employment transition: Graduates with a job may apply for a residence permit based on a degree completed in Finland.",
+          "Permanent residence: The general pathway requires 6 years of continuous residence, 2 years of Finnish work history and Finnish or Swedish language skills at B1 level.",
+          "Finnish degree pathway: Eligible graduates with a qualifying Finnish higher education degree may apply through a separate pathway without a residence-period requirement, subject to Finnish or Swedish language requirements."
+        ]
+      }
+    },
+
+    "intakesAndDeadlines": [
+      {
+        "intake": "Autumn",
+        "starts": "August–September",
+        "applicationWindow": "Main joint application usually in January; separate application periods may vary.",
+        "notes": "Most English-taught Bachelor's and Master's programmes start in autumn. Check each programme's exact deadline."
+      },
+      {
+        "intake": "Spring",
+        "starts": "January",
+        "applicationWindow": "Usually August–September for selected programmes; separate application periods may vary.",
+        "notes": "Limited English-taught programmes are available for January entry."
+      }
+    ],
+
+    "admissionRequirementsAndEligibility": {
+      "academic": [
+        "Relevant previous academic qualification.",
+        "60–65%+; consistent record; relevant bachelor's for the master's field.",
+        "Three-year and four-year bachelor's accepted for Master's.",
+        "Apostille of academic documents required."
+      ],
+      "language": [
+        "IELTS 6.5 (no band below 6.0) or TOEFL 90; some programmes ask higher."
+      ],
+      "financial": [
+        "Proof of sufficient financial means (e.g., bank statement) to cover tuition fees and living expenses as required for university admission and visa application."
+      ],
+      "other": [
+        "Entrance exams or interviews for many programmes (Feb–April).",
+        "SOP, CV, LORs and sometimes a portfolio or motivation video.",
+        "No GMAT/GRE for most programmes; some business master's may ask.",
+        "Scholarship assessed automatically with the application.",
+        "Applicants to Master's programmes at universities of applied sciences (UAS) generally need at least two years of relevant work experience after completing their Bachelor's degree."
+      ],
+      "notes": "Requirements vary by institution, degree level, program and applicant circumstances."
+    },
+
+    "applicationProcessStepByStep": [
+      {
+        "step": 1,
+        "title": "Application",
+        "description": "Apply through Studyinfo.fi in the January window (programme-specific deadline)."
+      },
+      {
+        "step": 2,
+        "title": "Document Submission & Fee Payment",
+        "description": "Upload transcripts, IELTS, SOP, CV and LORs; pay any application fee."
+      },
+      {
+        "step": 3,
+        "title": "Entrance examination",
+        "description": "Attend entrance exams or interviews (Feb–April)."
+      },
+      {
+        "step": 4,
+        "title": "Receive Admission Decision",
+        "description": "Receive admission and scholarship receive admission and scholarship decisions according to the university's published schedule"
+      },
+      {
+        "step": 5,
+        "title": "Accept Offer and Apply for Visa",
+        "description": "Accept the offer; apply for the residence permit via Enter Finland."
+      },
+      {
+        "step": 6,
+        "title": "Biometrics & Residence Permit Application and Biometrics",
+        "description": "Biometrics at VFS; decision in 4–8 weeks."
+      },
+      {
+        "step": 7,
+        "title": "Arrival",
+        "description": "Arrive, register municipality of residence, get Finnish ID code."
+      }
+    ],
+
+    "popularCourses": [
+      "MSc Computer Science and Software Engineering — Aalto, Helsinki, Tampere, Oulu.",
+      "MSc Game Design and Development — Aalto (Nordic gaming hub).",
+      "MSc Renewable Energy and Sustainability — LUT, Tampere.",
+      "MSc Data Science and AI — Helsinki, Aalto, Oulu.",
+      "MSc Industrial Engineering and Management — Aalto, LUT.",
+      "MSc Electrical and Wireless Engineering — Oulu (6G research).",
+      "MSc Environmental Science and Forestry — Eastern Finland, Helsinki."
+    ],
+
+    "scholarshipsAndFunding": {
+      "description": "Finnish universities offer competitive tuition fee waivers for eligible international students. Students should check scholarship availability, eligibility and renewal conditions for each university and programme before applying.",
+      "overview": "University-specific scholarships and tuition fee waivers may cover part or all of the tuition fee. They generally do not cover living expenses.",
+      "fundingOptions": [
+        {
+          "name": "University-specific tuition waivers",
+          "fundingAmount": "Partial or full tuition fee waiver",
+          "details": "Available at selected universities and universities of applied sciences for eligible international Bachelor's and Master's applicants.",
+          "eligibility": "Depends on the university, programme, academic performance and individual scholarship rules."
+        },
+        {
+          "name": "Aalto University scholarships",
+          "fundingAmount": "University-specific tuition fee waiver",
+          "details": "Merit-based scholarships for eligible fee-paying international applicants.",
+          "eligibility": "Subject to Aalto University's programme-specific scholarship criteria."
+        },
+        {
+          "name": "University of Helsinki scholarships",
+          "fundingAmount": "Full or partial tuition fee waiver",
+          "details": "Available for selected eligible international Master's applicants.",
+          "eligibility": "Subject to the university's current scholarship criteria and programme rules."
+        }
+      ]
+    },
+
+    "postStudyWorkAndPRPathway": {
+      "summary": "Graduates who have completed a degree in Finland can apply for a residence permit to look for work or start a business for up to two years. They may apply within five years after their student residence permit expires. During this permit, they can work without restrictions, regardless of their field of study. Graduates who have secured employment can apply for a residence permit on the basis of a degree completed in Finland. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
+      "pathways": [
+        {
+          "name": "Job-search / Business-starting Permit",
+          "description": "Up to 2 years to look for employment or start a business after completing a degree in Finland.",
+          "eligibility": "Applicants must have previously held a Finnish residence permit for studies, completed a degree in Finland and not yet found employment. They must also have sufficient financial resources. The application can be submitted within five years after the student residence permit expires."
+        },
+        {
+          "name": "Residence Permit Based on a Degree Completed in Finland",
+          "description": "A work-based residence permit for graduates who have completed a degree in Finland and secured qualifying employment. It may be granted for up to 4 years.",
+          "eligibility": "Applicants must have completed a qualifying degree in Finland and hold an employment contract or binding job offer. They must also meet the applicable residence permit requirements."
+        },
+        {
+          "name": "Permanent Residence – General Pathway",
+          "description": "Permanent residence may be available after 6 years of continuous residence in Finland under an eligible continuous residence permit.",
+          "eligibility": "Applicants generally need 6 years of continuous residence, at least 2 years of work history in Finland and Finnish or Swedish language skills at B1 level, along with other permit requirements."
+        },
+        {
+          "name": "Permanent Residence – Finnish Higher Education Degree Pathway",
+          "description": "Eligible graduates with a qualifying Finnish higher education degree may apply for permanent residence without meeting the usual residence-period requirement.",
+          "eligibility": "Applicants must have completed a qualifying master's degree at a university or university of applied sciences, a bachelor's degree at a university, or a licentiate or doctoral degree in Finland. They must also demonstrate Finnish or Swedish language skills at A2 level or an accepted equivalent, and meet the other applicable permit requirements."
+        },
+        {
+          "name": "Specialist Residence Permit",
+          "description": "A work-based residence permit for highly qualified professionals taking up specialist-level employment in Finland.",
+          "eligibility": "Applicants must have a qualifying specialist job, meet the applicable salary threshold and fulfil the education or professional expertise requirements."
+        }
+      ],
+      "prNotes": "The job-search or business-starting residence permit is available for a maximum of two years and can be used in up to three separate periods under the applicable conditions. Graduates can work without restrictions while holding this permit. If they secure employment, they may apply for a residence permit based on a degree completed in Finland. Since 8 January 2026, Finland's permanent residence rules have changed: the general pathway requires 6 years of continuous residence, 2 years of Finnish work history and B1-level Finnish or Swedish. However, eligible graduates with qualifying Finnish higher education degrees may use a separate pathway without the usual residence-period requirement, subject to language and other eligibility conditions."
+    },
+
+    "challengesAndHowWeHelp": [
+      {
+        "challenge": "Choosing the right university",
+        "howWeHelp": "Help compare programs, entry requirements and study options."
+      },
+      {
+        "challenge": "Preparing application documents",
+        "howWeHelp": "Provide document checklists and application coordination."
+      },
+      {
+        "challenge": "Understanding visa requirements",
+        "howWeHelp": "Share current official guidance and help organize the required documents."
+      },
+      {
+        "challenge": "Planning the budget",
+        "howWeHelp": "Help students estimate tuition and living costs using institution-specific information."
+      }
+    ],
+
+    "whoThisDestinationSuitsBest": [
+      "Finland suits students who want an English-taught EU degree with a clear PR pathway and strong tech, gaming and sustainability hiring — especially CS, game design, environmental engineering and healthcare — provided they plan for non-EU tuition and scholarship alignment."
+    ],
+
+    "currentTrendsAndB2BOpportunities": {
+      "description": "Finland offers strong opportunities for international students in information and communication technology (ICT), software development, engineering and game development. Its technology industry faces significant demand for highly educated professionals, while the Finnish gaming industry continues to attract international talent. University-specific scholarships and tuition fee waivers help reduce study costs, and eligible graduates can apply for a residence permit of up to two years to look for work or start a business.",
+      "trends": [
+        "Finland's technology industry expects substantial demand for skilled professionals, with an estimated need for 140,000 new professionals over the next ten years.",
+        "The Finnish gaming industry employed approximately 4,300 people by the end of 2024, with foreign citizens accounting for around 35% of employees working in Finnish studios in Finland.",
+        "ICT, software development, game development and engineering remain relevant study and career fields for international students seeking technology-focused opportunities.",
+        "Individual Finnish universities offer competitive scholarships and tuition fee waivers for eligible international students, generally covering part or all of tuition fees rather than living expenses.",
+        "Eligible graduates who have completed a degree in Finland can apply for a residence permit of up to two years to look for work or start a business.",
+        "Finland introduced new permanent residence permit requirements in January 2026, including different application pathways and a specific pathway for eligible graduates of Finnish higher education institutions."
+      ],
+      "b2bOpportunities": [
+        "Build partnerships with Finnish universities and universities of applied sciences offering English-taught programmes in ICT, software engineering, game development and technology.",
+        "Promote university-specific scholarships, tuition fee waivers and early-bird discounts to eligible Bangladeshi applicants.",
+        "Develop specialised student recruitment channels for computer science, software development, cybersecurity, data science and engineering programmes.",
+        "Provide programme-selection guidance based on industry-related skills, academic eligibility and potential career opportunities.",
+        "Help students understand Finland's post-study residence options, including the two-year job-search or business-starting permit.",
+        "Strengthen post-admission support through residence permit guidance, accommodation arrangements, financial planning and pre-departure preparation."
+      ],
+      "notes": "Technology industry skills demand is based on a 2025 workforce needs survey. Finnish gaming industry employment figures refer to 2024 data. Scholarships and tuition fee waivers are offered by individual universities and are competitive; they generally do not cover living expenses. The two-year job-search or business-starting residence permit and permanent residence pathways are subject to Migri eligibility requirements. B2B opportunities are strategic recommendations based on these findings, not confirmed recruitment-demand statistics."
+    },
+
+    "faqs": [
+      {
+        "question": "How long is the post-study work permit in Finland?",
+        "answer": "Graduates may receive a residence permit for up to two years to look for work or start a business. Permanent residence is not automatic: eligibility depends on the selected pathway, which may include residence duration, work history, income, a qualifying Finnish degree or language skills."
+      },
+      {
+        "question": "Do I need Finnish language to study and work?",
+        "answer": "Programmes are English-taught, but Finnish helps for healthcare and public-sector roles and improves long-term settlement. Winter darkness and small-city life need honest counselling."
+      },
+      {
+        "question": "Do I need to speak Finnish to study in Finland?",
+        "answer": "No — master's programmes are English-taught. But Finnish is required for healthcare, education and public-sector roles, and it accelerates permanent residence. Start free municipal Finnish classes in your first semester."
+      },
+      {
+        "question": "How generous are Finnish scholarships?",
+        "answer": "Very — the Finland Scholarships programme offers 50–100% tuition plus €5,000 living for non-EU first-year master's applicants, assessed automatically with the application. University-specific awards add further coverage."
+      },
+      {
+        "question": "When do I apply to Finnish universities?",
+        "answer": "Most English-taught master's programmes have a single January application window via Studyinfo.fi, with results in April. Plan lead generation six months earlier than for Germany."
+      },
+      {
+        "question": "How long can I stay after graduation?",
+        "answer": "Two years on the job-search residence permit. On securing qualifying employment. Permanent residence follows after six years, faster with Finnish language skills."
+      },
+      {
+        "question": "Is the Finnish winter a real concern?",
+        "answer": "Yes — winter darkness and cold are a genuine adjustment. Budget €200–300 for winter clothing and start municipal Finnish classes early to build a social network, which is the strongest buffer."
+      },
+      {
+        "question": "How much proof of funds is required?",
+        "answer": "€9,600 for the first year, shown for the residence permit application. With a scholarship, this can be reduced; check the award letter terms."
+      }
+    ],
+
+    "completeBrief": [
+      "Finnish universities offer English-taught degree programmes and competitive university-specific tuition fee waivers. Eligible graduates can apply for a residence permit of up to two years to look for work or start a business. Permanent residence is subject to separate eligibility requirements under Finland's immigration rules.",
+      "The realistic caution is the labour market: technology, gaming, engineering and energy hire in English, but healthcare, education and public-sector roles require Finnish. Students who begin Finnish in their first semester have materially better outcomes than those who do not.",
+      "Finland's 2024 residency reform shortened the permanent-residence track for graduates with a Finnish degree and qualifying employment, making it one of the fastest predictable PR routes in the EU. The A-type permit (continuous) leads to permanent residence after six years, with reduced timelines for those with Finnish language skills.",
+      "For partners, Finland is a January-deadline market, which means lead generation must start six months earlier than for Germany. Scholarship probability should be assessed honestly before the family commits, because the budget changes entirely with the award."
+    ],
+
+    "fullCostBreakdown": [
+      {
+        "costItem": "Tuition (before scholarship)",
+        "low": 8000,
+        "typical": 13000,
+        "high": 18000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "public"
+      },
+      {
+        "costItem": "Typical scholarship offset",
+        "low": "50%",
+        "typical": "70%",
+        "high": "100%",
+        "currency": "%",
+        "period": "year",
+        "notes": "public"
+      },
+      {
+        "costItem": "Rent (HOAS / student housing)",
+        "low": 300,
+        "typical": 450,
+        "high": 700,
+        "currency": "EUR",
+        "period": "month",
+        "notes": "in Helsinki"
+      },
+      {
+        "costItem": "Food and household",
+        "low": 220,
+        "typical": 280,
+        "high": 380,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Transport (student pass)",
+        "low": 35,
+        "typical": 50,
+        "high": 70,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Health Insurance",
+        "low": 30,
+        "typical": 45,
+        "high": 60,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Monthly total (excl. tuition)",
+        "low": 585,
+        "typical": 825,
+        "high": 1210,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      }
+    ],
+
+    "prosAndCons": {
+      "advantages": [
+        "Scholarships of 50–100% of tuition are widely awarded to strong applicants.",
+        "Two-year post-study job-search permit and a shortened residency track.",
+        "Excellent student housing (HOAS and equivalents) at low cost.",
+        "Strong hiring in gaming, software, clean energy and industrial technology.",
+        "High quality of life, safety and student support services..",
+        "English-taught master's catalogue across research and applied universities."
+      ],
+      "tradeOffsToDisclose": [
+        "Finnish is required outside technology and research roles.",
+        "Winter darkness and climate are a genuine adjustment for Bangladeshi students.",
+        "Applications close in January for September, far earlier than other destinations.",
+        "Proof of funds of €9,600 per year must be shown for the residence permit.",
+        "Smaller job market than Germany or the UK; networking matters."
+      ]
+    },
+
+    "documentChecklist": [
+      "Studyinfo application and acceptance letter",
+      "Proof of funds of at least €9,600 for the first year",
+      "Comprehensive health insurance certificate",
+      "Academic transcripts and degree certificate",
+      "English proficiency evidence",
+      "Passport valid for the permit duration",
+      "Scholarship award letter where applicable"
+    ],
+
+    "partnerOperatingNotes": [
+      "Finland is a January-deadline market — plan lead generation six months earlier than Germany.",
+      "Scholarship probability should be assessed honestly before the family commits to the budget.",
+      "Position Finland as a PR-track destination for STEM students, not a general option.",
+      "Coach students on the climate adjustment; it is a real factor in first-year satisfaction."
+    ],
+
+    "practicalTips": [
+      "Apply for student housing the same week the offer arrives; HOAS queues are long.",
+      "Start free municipal Finnish classes in the first semester.",
+      "Target internships (harjoittelu) in the second semester — most graduate offers originate there.",
+      "Budget for winter clothing in the first month; it is a real €200–300 outlay.",
+      "Open a Finnish bank account early; required for salary and permit registration.",
+      "Register your municipality of residence to access public healthcare and tax benefits."
+    ],
+
+    "accommodation": {
+      "options": [
+        {
+          "type": "HOAS / student housing",
+          "costRange": {
+            "low": 300,
+            "high": 500,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "apply the week the offer arrives — queues are long.",
+          "bestFor": "Students wanting cheapest option."
+        },
+        {
+          "type": "Private Shared apartment",
+          "costRange": {
+            "low": 450,
+            "high": 700,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "in Helsinki, €350–550 elsewhere",
+          "bestFor": "Budget-conscious students looking to share living expenses."
+        },
+        {
+          "type": "Private studio",
+          "costRange": {
+            "low": 600,
+            "high": 900,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "scarce in Helsinki.",
+          "bestFor": "Students preferring complete privacy."
+        }
+      ],
+      "generalTips": [
+        "Student housing is generally excellent quality and well-managed.",
+        "Helsinki and Espoo are the most expensive; Tampere, Oulu, Lappeenranta are affordable.",
+        "Apply through HOAS (Helsinki region), TOAS (Tampere), PSOAS (Oulu) and equivalents."
+      ]
+    },
+
+    "partTimeWorkRulesOpportunitiesAndEarnings": {
+      "description": "Students may work an average of 30 hours/week with a residence permit for studies. Wages are high (€12–18/hour) but roles are competitive without Finnish in non-tech fields. Internships (harjoittelu) are the main career pipeline and are often embedded in the curriculum.",
+      "rules": [
+        "Allowance: 30 hours/week average; flexible across the year.",
+        "Wages: €12–18/hour; €800–1,400/month typical.",
+        "Internship (harjoittelu): often paid €1,000–2,000/month; the main career entry route.",
+        "Tech and gaming roles hire in English; healthcare and public sector need Finnish.",
+        "Finnish personal identity code required before starting paid work."
+      ]
+    },
+
+    "careerOpportunitiesAndSalaryRanges": [
+      {
+        "field": "Software / Cloud / DevOps",
+        "typicalStartingSalary": {
+          "low": 42000,
+          "high": 55000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "English often sufficient"
+      },
+      {
+        "field": "Game Development",
+        "typicalStartingSalary": {
+          "low": 38000,
+          "high": 50000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "English sufficient"
+      },
+      {
+        "field": "Data / AI",
+        "typicalStartingSalary": {
+          "low": 40000,
+          "high": 52000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "English often sufficient"
+      },
+      {
+        "field": "Renewable Energy",
+        "typicalStartingSalary": {
+          "low": 38000,
+          "high": 48000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Growing",
+        "notes": "English often sufficient"
+      },
+      {
+        "field": "Industrial Engineering",
+        "typicalStartingSalary": {
+          "low": 38000,
+          "high": 46000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium-high",
+        "notes": "Finnish preferred"
+      },
+      {
+        "field": "Healthcare",
+        "typicalStartingSalary": {
+          "low": 34000,
+          "high": 44000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "Finnish B2 required"
+      }
+    ]
   }
 ]
