@@ -3746,5 +3746,537 @@
         "notes": "Seasonal; core sector"
       }
     ]
+  },
+  {
+    "id": 8,
+    "slug": "latvia",
+    "name": "Latvia",
+    "region": "Europe",
+    "flag": "",
+    "image": "",
+    "banner": "",
+    "shortDescription": "Affordable European study options, English-taught programmes and opportunities in IT, engineering and business.",
+    "intakeOverview": "September (primary) and February",
+    "tuitionFeesOverview": "Tuition fees vary by university and programme. Indicative annual costs include €1,800–3,800 for Computer Science, €2,700–3,500 for Engineering, €2,000–6,000 for Business and €8,000–15,000 for Medicine.",
+    "workRightOverview": "Full-time Bachelor's students may generally work up to 20 hours/week during studies and 40 hours/week during holidays. Master's and doctoral students have broader work rights. Post-study residence options are available subject to eligibility.",
+    "postStudyOverview": "Eligible graduates may receive an additional residence period to seek employment after graduation. Long-term residence requires five years of qualifying legal residence, with only half of the study period counted.",
+    "overview": "Latvia is a Baltic country and a member of the European Union, offering international students English-taught programmes in information technology, engineering, business, medicine and other disciplines. Tuition fees and living expenses can be comparatively affordable depending on the institution and programme. Eligible students may work during their studies, while graduates may have additional residence options to seek employment. Latvia's Schengen membership also allows eligible short-stay travel within the Schengen Area. Long-term residence is subject to specific legal residence, financial and Latvian language requirements.",
+    "featured": true,
+
+    "tuitionFees": {
+      "public": {
+        "low": 2500,
+        "typical": 4500,
+        "high": 6000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Actual fees depend on the university, region, degree and student status."
+      },
+      "private": {
+        "low": 9000,
+        "typical": 11000,
+        "high": 13000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Verify fees for each institution and programme."
+      }
+    },
+
+    "costOfLivingBreakdown": {
+      "description": "Average student living expenses are approximately €450–700 per month, depending on accommodation, city and lifestyle. Individual budgets may be lower or higher.",
+      "underDescription": "Use these figures as indicative planning estimates. Students should confirm current accommodation and living costs before applying."
+    },
+
+    "workRightsDuringAndAfterStudy": {
+      "duringStudy": {
+        "headline": "Work Rights During Study",
+        "opportunity": "Up to 20 hours/week for full-time Bachelor's students, while full-time Master's and PhD students generally have unrestricted work-hour rights.",
+        "summary": "International students holding the appropriate Latvian study visa or residence permit may work during their studies, subject to the conditions applicable to their study level. Full-time Bachelor's students may generally work up to 20 hours per week during the academic term and up to 40 hours per week during study holidays. Full-time Master's and doctoral students generally have broader employment rights and may work without the same weekly hour restriction. Students must continue to meet their academic and residence permit requirements while working.",
+        "rules": [
+          "Bachelor's students: Full-time Bachelor's students may work up to 20 hours per week during the academic term.",
+          "Study holidays: Bachelor's students may generally work full-time, up to 40 hours per week, during official study breaks.",
+          "Master's and PhD students: Full-time Master's and doctoral students generally have the right to work without the same weekly hour restriction applicable to Bachelor's students.",
+          "Study requirements: Students must remain enrolled in an eligible full-time programme and comply with the conditions of their study visa or residence permit.",
+          "Employment authorisation: Students should follow the applicable employment and residence procedures. If employment becomes their primary purpose of stay, a separate employment-based residence permit may be required.",
+          "Job opportunities: Potential part-time opportunities include IT support, software development, shared services, hospitality, retail and customer service.",
+          "Language requirements: Latvian or Russian language skills may improve access to local employment, while English-speaking opportunities are more common in IT and international business environments.",
+          "Financial planning: Students should not rely on part-time employment as their primary source of tuition fees or living expenses."
+        ]
+      },
+      "afterStudy": {
+        "headline": "Post-Study Work Rights",
+        "opportunity": "Eligible graduates may receive additional time to seek employment after graduation, with Master's and PhD graduates able to request an additional extension of up to 9 months.",
+        "summary": "International graduates may have an opportunity to remain in Latvia after completing their studies and seek employment or establish a business, subject to their study level and immigration conditions. Bachelor's graduates generally receive an additional four-month residence period after the end of their studies. Master's and doctoral graduates may apply for a further residence extension of up to nine months to look for employment, provided they meet the applicable requirements and submit their application before their existing residence permit expires. Graduates who secure qualifying employment must obtain the appropriate employment-based residence authorisation. Long-term residence is a separate pathway requiring qualifying legal residence, stable financial resources and Latvian language proficiency.",
+        "rules": [
+          "Bachelor's graduates: Eligible full-time Bachelor's graduates generally receive an additional four-month residence period after completing their studies, which may be used to seek employment or apply for further studies.",
+          "Master's and PhD graduates: Graduates may request an additional residence extension of up to 9 months to seek employment. Approval is subject to an individual assessment by the Office of Citizenship and Migration Affairs (OCMA).",
+          "Application timing: Applicants should submit the required extension application before their existing residence permit expires.",
+          "Employment transition: Graduates who secure qualifying employment must follow the applicable employment-based residence permit procedure, usually with the cooperation of their prospective employer.",
+          "Work authorisation: The post-study job-search period does not automatically provide unrestricted employment rights. Graduates must obtain the required authorisation before starting employment where applicable.",
+          "Long-term residence: Eligible third-country nationals may apply for EU long-term resident status after completing five years of qualifying continuous legal residence in Latvia and meeting the applicable requirements.",
+          "Study period calculation: Only half of the period spent in Latvia for study purposes generally counts towards the five-year qualifying residence period.",
+          "Language requirement: Applicants for EU long-term resident status must demonstrate Latvian language proficiency at a minimum A2 level.",
+          "Financial requirements: Applicants must demonstrate stable and sufficient financial resources and meet the applicable residence and documentation requirements."
+        ]
+      }
+    },
+
+    "intakesAndDeadlines": [
+      {
+        "intake": "Autumn (primary)",
+        "starts": "September",
+        "applicationWindow": "February-June",
+        "notes": "Full programme catalogue"
+      },
+      {
+        "intake": "Spring (secondary)",
+        "starts": "February",
+        "applicationWindow": "September-November",
+        "notes": "Limited programmes; second chance"
+      }
+    ],
+
+    "admissionRequirementsAndEligibility": {
+      "academic": [
+        "Applicants must hold an academic qualification that meets the Latvian entry requirements for the intended study level.",
+        "Bachelor's applicants generally need a recognised secondary school qualification equivalent to the Latvian education standard.",
+        "Master's applicants must hold a recognised Bachelor's degree in a relevant or accepted academic field.",
+        "Academic grades, subject prerequisites and previous study duration are assessed according to the university and programme requirements.",
+        "Medicine, dentistry and other specialised programmes may require additional subject qualifications or entrance examinations."
+      ],
+      "language": [
+        "English proficiency requirements vary by university and programme.",
+        "IELTS, TOEFL or other recognised English language qualifications may be accepted.",
+        "Some universities may offer alternative English proficiency assessments or exemptions under their admission policies."
+      ],
+      "financial": [
+        "Applicants must demonstrate sufficient financial resources to cover tuition fees, living expenses and other required costs.",
+        "The required financial evidence and acceptable supporting documents depend on the applicable residence and visa requirements."
+      ],
+      "other": [
+        "A statement of purpose, CV, recommendation letters or other supporting documents may be required depending on the programme.",
+        "Applicants may need to complete an interview, entrance examination or additional academic assessment.",
+        "Foreign academic documents may require recognition, translation, legalisation or Apostille according to the issuing country and university requirements."
+      ],
+      "notes": "Admission requirements are institution-specific. Academic grades, English language scores, accepted qualifications, document recognition and additional examination requirements must be verified with the selected university."
+    },
+    "applicationProcessStepByStep": [
+      {
+        "step": 1,
+        "title": "University and Programme Selection",
+        "description": "Choose an accredited Latvian university and an eligible programme based on academic background, language requirements, tuition fees and career goals."
+      },
+      {
+        "step": 2,
+        "title": "Application and Document Submission",
+        "description": "Submit academic certificates, transcripts, passport details, English language evidence and other university-specific application documents."
+      },
+      {
+        "step": 3,
+        "title": "Qualification Recognition and Admission",
+        "description": "The university arranges the required academic qualification recognition and evaluates the application. Applicants may need to attend an interview or entrance examination before receiving an admission decision."
+      },
+      {
+        "step": 4,
+        "title": "Study Agreement and University Invitation",
+        "description": "After admission, complete the study agreement and required tuition payment arrangements. The university prepares the official invitation and provides the relevant invitation number for the residence application."
+      },
+      {
+        "step": 5,
+        "title": "Residence Permit Application in India",
+        "description": "Bangladeshi applicants must submit their residence permit application personally at the Embassy of Latvia in India and provide the required documents, including the additional questionnaire applicable to Bangladeshi nationals."
+      },
+      {
+        "step": 6,
+        "title": "OCMA Decision and Long-Stay Visa",
+        "description": "After receiving the positive residence decision from the Office of Citizenship and Migration Affairs (OCMA), apply for the required long-stay visa at the Embassy of Latvia in India."
+      },
+      {
+        "step": 7,
+        "title": "Travel and Arrival in Latvia",
+        "description": "Travel to Latvia after receiving the required visa and follow the university and OCMA instructions for completing residence formalities, collecting the residence document and registering the required address."
+      }
+    ],
+    "popularCourses": [
+      "BSc/MSc Computer Science and IT — strongest local hiring in Riga.",
+      "BSc Aviation Transport — RTU aviation specialisation.",
+      "MD Medicine and Dentistry — Riga Stradiņš, English-taught.",
+      "BSc/MSc Business Administration and Finance — shared-services employers.",
+      "MSc Engineering (Mechanical, Electrical) — manufacturing niche.",
+      "MSc Logistics and Supply Chain — transit trade hub."
+    ],
+
+    "scholarshipsAndFunding": {
+      "description": "Scholarship and funding opportunities in Latvia depend on the institution, study programme, academic performance, nationality and individual eligibility conditions. International students may explore university-specific merit awards, tuition discounts, government scholarship schemes and eligible exchange or research funding opportunities. Students should verify the latest availability and eligibility requirements before applying.",
+      "overview": "University merit awards, institution-specific tuition discounts, selected Latvian Government Scholarships and Erasmus+ mobility funding.",
+      "fundingOptions": [
+        {
+          "name": "University Merit Scholarships",
+          "fundingAmount": "Varies by institution and programme",
+          "details": "Some Latvian universities offer merit-based financial support to academically strong applicants or enrolled students.",
+          "eligibility": "Depends on the university, academic performance, study level and specific scholarship conditions."
+        },
+        {
+          "name": "Latvian Government Scholarships",
+          "fundingAmount": "Monthly stipend; amount depends on study level and scholarship rules",
+          "details": "The Latvian State Education Development Agency (VIAA) administers government scholarships for eligible international students, researchers and teaching staff.",
+          "eligibility": "Available only to applicants meeting the nationality and academic eligibility conditions of the relevant annual scholarship call. Bangladesh is not included in the published 2026/2027 eligible-country lists."
+        },
+        {
+          "name": "Erasmus+ Mobility Funding",
+          "fundingAmount": "Depends on the mobility programme and funding call",
+          "details": "Provides financial support for eligible study exchanges and mobility activities. It should not be presented as a general full-degree scholarship.",
+          "eligibility": "Applicants must participate in an eligible Erasmus+ mobility arrangement through a participating institution."
+        },
+        {
+          "name": "EU-Funded Research Opportunities",
+          "fundingAmount": "Varies by research project and funding arrangement",
+          "details": "Research funding may be available through selected EU-funded projects, research groups and university initiatives.",
+          "eligibility": "Depends on the research project, academic qualifications, supervisor and available funding."
+        },
+        {
+          "name": "Institution-Specific Tuition Discounts",
+          "fundingAmount": "Varies by institution",
+          "details": "Some universities may offer tuition reductions, fee waivers or other financial incentives under their own policies.",
+          "eligibility": "Subject to the institution's current scholarship and discount policy."
+        }
+      ]
+    },
+    "postStudyWorkAndPRPathway": {
+      "summary": "Eligible international graduates may remain in Latvia for an additional period after completing their studies to seek employment or pursue further opportunities. Bachelor's graduates generally receive an additional four-month residence period, while Master's and doctoral graduates may request a further extension of up to nine months under the applicable conditions. Graduates who secure qualifying employment must obtain the appropriate employment-based residence authorisation. EU long-term resident status may be available after five years of qualifying legal residence, with only half of the study period counted towards this requirement.",
+      "pathways": [
+        {
+          "name": "Post-Study Job-Search Residence",
+          "description": "Eligible graduates may remain in Latvia for an additional period after completing their studies to seek employment or apply for further studies. Bachelor's graduates generally receive an additional four-month residence period. Master's and doctoral graduates may request a further extension of up to nine months.",
+          "eligibility": "Applicants must successfully complete their studies and comply with the applicable residence conditions. Master's and doctoral graduates must request the additional extension before their existing residence permit expires. Approval is subject to individual assessment by the Office of Citizenship and Migration Affairs (OCMA)."
+        },
+        {
+          "name": "Employment-Based Residence Permit",
+          "description": "Graduates who secure qualifying employment may apply for the appropriate employment-based residence authorisation to continue living and working in Latvia.",
+          "eligibility": "Applicants generally need a qualifying employment opportunity and must fulfil the applicable immigration and employment requirements. The prospective employer may need to participate in the application process. A student or job-search residence period does not automatically provide unrestricted employment rights."
+        },
+        {
+          "name": "EU Long-Term Resident Status",
+          "description": "Eligible third-country nationals may apply for EU long-term resident status after completing five years of qualifying continuous legal residence in Latvia.",
+          "eligibility": "Applicants must meet the five-year qualifying residence requirement, demonstrate stable and sufficient financial resources, have a registered place of residence and prove Latvian language proficiency at a minimum A2 level. Only half of the period spent in Latvia for study purposes generally counts towards the five-year requirement."
+        },
+        {
+          "name": "Schengen Short-Stay Travel",
+          "description": "Holders of a valid Latvian residence permit and passport may generally travel to other Schengen countries for short stays of up to 90 days within any 180-day period.",
+          "eligibility": "Travellers must comply with the applicable Schengen entry conditions and the 90/180-day rule. A Latvian residence permit does not automatically grant the right to work or settle in another Schengen country."
+        }
+      ],
+      "prNotes": "Latvia's EU long-term resident status is separate from temporary student and employment residence permits. Five years of qualifying continuous legal residence are generally required. However, only half of the period spent in Latvia for study purposes counts towards this requirement. Applicants must demonstrate stable and regular financial resources, have a place of residence and fulfil the Latvian language requirement at a minimum A2 level. The status is not automatic after graduation or simply because a graduate obtains employment. Applications are assessed by the Office of Citizenship and Migration Affairs (OCMA)."
+    },
+    "challengesAndHowWeHelp": [
+      {
+        "challenge": "Choosing the right university",
+        "howWeHelp": "Help compare programs, entry requirements and study options."
+      },
+      {
+        "challenge": "Preparing application documents",
+        "howWeHelp": "Provide document checklists and application coordination."
+      },
+      {
+        "challenge": "Understanding visa requirements",
+        "howWeHelp": "Share current official guidance and help organize the required documents."
+      },
+      {
+        "challenge": "Planning the budget",
+        "howWeHelp": "Help students estimate tuition and living costs using institution-specific information."
+      }
+    ],
+
+    "whoThisDestinationSuitsBest": [
+      "Latvia may suit budget-conscious students seeking English-taught European programmes in IT, engineering, business and medicine. It can be an option for applicants who are comfortable with a smaller local employment market and understand that post-study residence and long-term settlement depend on separate eligibility requirements."
+    ],
+
+    "currentTrendsAndB2BOpportunities": {
+      "description": "Latvia offers international students and graduates opportunities in information technology, engineering and other developing sectors. Its growing digital economy, demand for specialised technical skills and position within the European Union make it an option for students seeking industry-oriented education and European career exposure. Latvia also provides pathways for eligible international graduates to remain in the country and seek employment after completing their studies. Its EU membership offers short-stay access to the wider Schengen Area, while long-term residence remains subject to specific residence, language and eligibility requirements.",
+      "trends": [
+        "Latvia's information technology sector continues to develop, creating potential opportunities in software development, programming, cybersecurity, data analytics, cloud computing and IT support.",
+        "Engineering and technical industries offer potential career opportunities in mechanical engineering, electrical engineering, electronics, manufacturing, construction and related fields.",
+        "Digitalisation and technology adoption across Latvian businesses are increasing the relevance of skills in software engineering, information systems, automation and digital services.",
+        "Latvia's demand for specialised technical skills may create opportunities for suitably qualified international graduates, although hiring requirements, language expectations and work eligibility vary by employer and role.",
+        "International students can generally work part-time during their studies, with work-hour limits depending on their study level. Eligible bachelor's students may work up to 20 hours per week, while master's and doctoral students have broader employment rights.",
+        "Eligible graduates may have opportunities to remain in Latvia after completing their studies and seek employment. Master's and doctoral graduates may request an additional residence extension of up to 9 months, subject to individual assessment and approval.",
+        "Latvia offers access to the Schengen Area for eligible short-stay travel. A valid Latvian residence permit generally allows travel to other Schengen countries for up to 90 days within any 180-day period, subject to applicable entry conditions.",
+        "Latvia's comparatively accessible study options and living-cost positioning may appeal to budget-conscious international students considering an EU destination, although actual affordability depends on tuition fees, accommodation and personal expenses.",
+        "Eligible international graduates may pursue long-term residence in Latvia after meeting the qualifying residence period and other legal requirements. Study periods generally count as only half of the required five-year period, and Latvian language proficiency is required."
+      ],
+      "b2bOpportunities": [
+        "Build partnerships with Latvian universities and educational institutions offering English-taught programmes in information technology, computer science, engineering, business and related disciplines.",
+        "Develop specialised student recruitment channels for IT-related programmes, including software development, computer science, cybersecurity, data science and information systems.",
+        "Promote engineering and technical programmes to Bangladeshi students interested in mechanical engineering, electrical engineering, electronics, manufacturing and industrial technology.",
+        "Target students seeking comparatively affordable European education by presenting Latvia's tuition fees, living costs and available study options with realistic financial guidance.",
+        "Provide career-oriented programme selection guidance by connecting students' academic backgrounds and career goals with relevant IT, engineering and technology-related programmes.",
+        "Educate prospective students about part-time work opportunities during studies, clearly explaining the different employment conditions for bachelor's, master's and doctoral students.",
+        "Provide accurate post-study guidance by explaining graduate residence options, employment-based residence procedures and the requirements for long-term residence.",
+        "Highlight Latvia's Schengen membership as an advantage for eligible short-stay travel while clarifying that a Latvian residence permit does not automatically provide employment or settlement rights in other Schengen countries.",
+        "Strengthen post-admission support through university application assistance, residence permit guidance, accommodation arrangements, financial planning and pre-departure preparation.",
+        "Develop recruitment partnerships focused on students interested in building technical skills and pursuing potential career opportunities in Latvia's developing digital and engineering sectors."
+      ],
+      "notes": "Information technology and engineering are identified as important areas of potential career and industry relevance in Latvia. Specific hiring demand, vacancy numbers, salary levels and international graduate employment outcomes should be verified against current labour-market information and individual employer requirements. Employment opportunities are not guaranteed. Graduate residence extensions are subject to the applicable study level, application conditions and approval by the Latvian immigration authorities. For EU long-term resident status, five years of qualifying legal residence are generally required; only half of the study period is counted towards this period. Applicants must also meet the applicable financial, accommodation and Latvian language requirements, including the required A2 language proficiency. A Latvian residence permit generally allows short-stay travel within the Schengen Area for up to 90 days in any 180-day period, but it does not grant automatic work or long-term residence rights in other Schengen countries. B2B opportunities are strategic recommendations based on Latvia's education and industry profile, not confirmed recruitment-demand statistics."
+    },
+
+    "faqs": [
+      {
+        "question": "Are Latvian university degrees recognised internationally?",
+        "answer": "Latvia is part of the European Higher Education Area, and its recognised higher education institutions offer qualifications within the European qualification framework. However, professional recognition depends on the qualification, profession and country where the graduate intends to work."
+      },
+      {
+        "question": "How does long-term residence work in Latvia?",
+        "answer": "Eligible third-country nationals may apply for EU long-term resident status after five years of qualifying continuous legal residence. Only half of the period spent studying in Latvia generally counts towards this requirement. Applicants must also meet the Latvian A2 language requirement, financial conditions and other applicable criteria."
+      },
+      {
+        "question": "Is Latvia an affordable EU destination for international students?",
+        "answer": "Latvia can be a comparatively affordable European study destination. Average monthly student living expenses are approximately €450–700, while tuition fees vary by university and programme. Actual costs depend on accommodation, study level and personal lifestyle."
+      },
+      {
+        "question": "Do I need to learn Latvian?",
+        "answer": "Many Latvian universities offer English-taught programmes, so Latvian is not necessarily required for admission to every programme. However, Latvian language skills can improve local employment opportunities. A minimum A2 Latvian language level is required for EU long-term resident status."
+      },
+      {
+        "question": "Can I work while studying in Latvia?",
+        "answer": "Yes. Full-time Bachelor's students may generally work up to 20 hours per week during the academic term and up to 40 hours per week during official holidays. Full-time Master's and doctoral students generally have broader employment rights. Students must follow the applicable residence and employment conditions."
+      },
+      {
+        "question": "What documents are required for the Latvia student residence process?",
+        "answer": "Common requirements include a valid passport, university invitation, study agreement, proof of sufficient financial resources, application documents and health insurance where applicable. Additional documents, translations and legalisation requirements may depend on the applicant's nationality and circumstances."
+      },
+      {
+        "question": "Can I move to Germany or the Nordic countries after studying in Latvia?",
+        "answer": "A Latvian degree may support future applications for employment or further study in other European countries, depending on the applicant's qualifications. A Latvian student residence permit allows eligible short-stay travel within the Schengen Area, but it does not automatically grant the right to work or settle in Germany or Nordic countries. Separate immigration permission is required."
+      },
+      {
+        "question": "Are Latvian medical degrees recognised internationally?",
+        "answer": "Medical qualifications from recognised Latvian institutions may be eligible for recognition under applicable European and international professional recognition systems. However, graduates must verify the requirements of the medical licensing authority in the country where they intend to practise before choosing a programme."
+      }
+    ],
+
+    "completeBrief": [
+      "Latvia is a Baltic EU member state offering international students English-taught programmes in information technology, business, engineering, aviation, medicine and other disciplines. Tuition fees vary by university and programme, with indicative annual costs ranging from approximately €1,800–3,800 for Computer Science, €2,700–3,500 for Engineering, €2,000–6,000 for Business and €8,000–15,000 for Health and Medicine. Average student living expenses are approximately €450–700 per month.",
+      "Latvia may suit budget-conscious students seeking European higher education and opportunities in technical and business-related fields. However, the local employment market is smaller than in many Western European countries, and Latvian language skills can be important for accessing a wider range of jobs.",
+      "Eligible full-time Bachelor's students may work up to 20 hours per week during the academic term and up to 40 hours during official study holidays. Full-time Master's and doctoral students generally have broader work rights. Eligible graduates may receive an additional residence period after graduation, subject to their study level and immigration requirements.",
+      "Latvia's EU and Schengen membership allows eligible residence permit holders to travel to other Schengen countries for short stays, generally up to 90 days within any 180-day period. This does not automatically grant employment or long-term residence rights in other countries. For Bangladeshi applicants, the residence permit and long-stay visa application process involves the Latvian Embassy in India, so travel, documentation and appointment arrangements should be planned carefully."
+    ],
+    "fullCostBreakdown": [
+      {
+        "costItem": "Tuition",
+        "low": 1600,
+        "typical": 4500,
+        "high": 15000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Indicative planning range only. Actual tuition varies significantly by programme and university; Dentistry and some specialised programmes may cost more."
+      },
+      {
+        "costItem": "Rent (shared, Riga)",
+        "low": 200,
+        "typical": 320,
+        "high": 500,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Food and household",
+        "low": 150,
+        "typical": 220,
+        "high": 300,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Transport",
+        "low": 15,
+        "typical": 25,
+        "high": 40,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Health Insurance",
+        "low": 15,
+        "typical": 25,
+        "high": 40,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Monthly total (excl. tuition)",
+        "low": 380,
+        "typical": 590,
+        "high": 880,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      }
+    ],
+
+    "prosAndCons": {
+      "advantages": [
+        "Comparatively affordable tuition and living costs for selected programmes.",
+        "English-taught programmes in IT, aviation, business and medicine.",
+        "Schengen short-stay travel opportunities for eligible residence permit holders.",
+        "Potential employment opportunities in IT and international business services.",
+        "September and February intakes at selected institutions."
+      ],
+      "tradeOffsToDisclose": [
+        "Limited brand recognition outside the Baltics.",
+        "Latvian or Russian helps considerably for local employment.",
+        "Smaller economy means fewer graduate-scheme style openings.",
+        "Winter is long and cold; adjustment support matters.",
+        "Document legalisation (apostille) is the most common delay."
+      ]
+    },
+
+    "documentChecklist": [
+      "Valid passport and required passport copies",
+      "University admission confirmation and study agreement",
+      "Official university invitation number",
+      "Completed residence permit application form",
+      "Additional questionnaire required for Bangladeshi applicants",
+      "Proof of sufficient financial resources according to the current OCMA requirements",
+      "Academic certificates and transcripts, with required recognition, translation or legalisation",
+      "Health insurance and other supporting documents required for the application",
+      "Passport photographs and applicable application fee payment",
+      "Any additional documents requested by the university, OCMA or Latvian Embassy in India"
+    ],
+
+    "partnerOperatingNotes": [
+      "Position Latvia as a comparatively affordable EU study destination with English-taught programmes in IT, engineering, business and selected other disciplines.",
+      "Explain that employment opportunities depend on qualifications, employer requirements and Latvian language skills.",
+      "Clearly explain the different work-hour rules for Bachelor's, Master's and doctoral students.",
+      "Inform Bangladeshi applicants that residence permit and long-stay visa applications require the applicable process through the Latvian Embassy in India.",
+      "Explain that Schengen access is for eligible short stays and does not provide automatic employment or settlement rights in other countries.",
+      "Verify programme recognition, university accreditation, tuition fees and admission requirements before submitting applications.",
+      "Explain the post-study residence and EU long-term resident requirements without promising guaranteed employment or permanent residence."
+    ],
+    "practicalTips": [
+      "Riga's public transport and food costs are among the lowest in the EU — budget accordingly.",
+      "Look at IT and aviation programmes: these have the strongest local hiring.",
+      "Start document apostille at the application stage, not the visa stage.",
+      "Check local banking requirements and arrange a suitable account for everyday financial transactions and salary payments.",
+      "Register your address promptly after arrival to maintain legal status."
+    ],
+
+    "accommodation": {
+      "options": [
+        {
+          "type": "University residence",
+          "costRange": {
+            "low": 120,
+            "high": 250,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "Limited places, apply early.",
+          "bestFor": "Students wanting cheapest option."
+        },
+        {
+          "type": "Private Shared apartment",
+          "costRange": {
+            "low": 200,
+            "high": 400,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "in Riga; the standard option",
+          "bestFor": "Budget-conscious students looking to share living expenses."
+        },
+        {
+          "type": "Private studio",
+          "costRange": {
+            "low": 350,
+            "high": 550,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "",
+          "bestFor": "Students preferring complete privacy."
+        }
+      ],
+      "generalTips": [
+        "Riga is the most expensive city; other cities are cheaper.",
+        "Find flats on SS.lv, City24 and Facebook groups.",
+        "Sign a registered lease — required for the residence permit address registration."
+      ]
+    },
+
+    "partTimeWorkRulesOpportunitiesAndEarnings": {
+      "description": "International students in Latvia may work during their studies, with employment rights depending on their study level and residence status. Full-time Bachelor's students may generally work up to 20 hours per week during the academic term and up to 40 hours per week during official study holidays. Full-time Master's and doctoral students generally have broader employment rights. Potential employment sectors include information technology, shared services, hospitality, retail and customer support. Actual wages depend on the role, experience, employer and language skills.",
+      "rules": [
+        "Bachelor's students: Up to 20 hours per week during the academic term.",
+        "Study holidays: Eligible Bachelor's students may generally work up to 40 hours per week during official study breaks.",
+        "Master's and PhD students: Full-time Master's and doctoral students generally have no equivalent weekly work-hour restriction.",
+        "Employment conditions: Students must comply with their residence permit conditions and applicable employment procedures.",
+        "Wages: Actual hourly and monthly earnings vary by employer, occupation, experience and working hours. Students should verify current job offers rather than rely on estimated earnings.",
+        "IT and shared services: Potential opportunities include software development, IT support, customer operations, finance support and business services.",
+        "Language requirements: Latvian language skills may expand local employment opportunities, while English-speaking roles are more common in IT and international business.",
+        "Financial planning: Students should not depend on part-time earnings as their primary source of tuition or living-cost funding.",
+        "Employment transition: If employment becomes the primary purpose of residence, the student may need to follow the appropriate employment-based residence permit procedure."
+      ]
+    },
+    "careerOpportunitiesAndSalaryRanges": [
+      {
+        "field": "IT / Software",
+        "typicalStartingSalary": {
+          "low": 18000,
+          "high": 28000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium-high",
+        "notes": "Strongest English-only roles"
+      },
+      {
+        "field": "Shared Services / Finance",
+        "typicalStartingSalary": {
+          "low": 16000,
+          "high": 24000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium-high",
+        "notes": "International business centres"
+      },
+      {
+        "field": "Engineering",
+        "typicalStartingSalary": {
+          "low": 16000,
+          "high": 24000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium",
+        "notes": "Manufacturing niche"
+      },
+      {
+        "field": "Logistics",
+        "typicalStartingSalary": {
+          "low": 16000,
+          "high": 22000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium",
+        "notes": "Transit trade hub"
+      },
+      {
+        "field": "Medicine",
+        "typicalStartingSalary": {
+          "low": 24000,
+          "high": 34000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium",
+        "notes": "Medical practitioners must meet Latvian professional registration and language requirements. Physicians generally need Latvian C1 proficiency to practise."
+      }
+    ]
   }
 ]

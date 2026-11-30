@@ -1,32 +1,32 @@
 {
-  "id": 7,
-  "slug": "malta",
-  "name": "Malta",
+  "id": 8,
+  "slug": "latvia",
+  "name": "Latvia",
   "region": "Europe",
   "flag": "",
   "image": "",
   "banner": "",
-  "shortDescription": "English-speaking EU island offering study opportunities in iGaming, fintech, hospitality and finance.",
-  "intakeOverview": "October, February, and select rolling intakes",
-  "tuitionFeesOverview": "€6,000–14,000 / year for non-EU students depending on institution and programme.",
-  "workRightOverview": "Eligible non-EU students may work up to 20 hours/week with the required employment authorisation. Eligible graduates may apply for a non-renewable post-study residence authorisation of up to 9 months.",
-  "postStudyOverview": "Eligible graduates may apply for a post-study residence authorisation of up to 9 months to seek employment or establish a related business. Employment-based residence and long-term residence require separate applications and eligibility conditions.",
-  "overview": "Malta is a compact, English-speaking EU member state offering international students access to English-taught higher education programmes. Its economy includes established iGaming, financial services, fintech, hospitality and maritime sectors, which may offer career opportunities to suitably qualified graduates. Eligible students can work part-time under the applicable employment conditions, while qualifying graduates may apply for a post-study residence authorisation of up to nine months. Long-term residence is subject to separate qualifying residence, financial, accommodation and integration requirements.",
+  "shortDescription": "Affordable European study options, English-taught programmes and opportunities in IT, engineering and business.",
+  "intakeOverview": "September (primary) and February",
+  "tuitionFeesOverview": "Tuition fees vary by university and programme. Indicative annual costs include €1,800–3,800 for Computer Science, €2,700–3,500 for Engineering, €2,000–6,000 for Business and €8,000–15,000 for Medicine.",
+  "workRightOverview": "Full-time Bachelor's students may generally work up to 20 hours/week during studies and 40 hours/week during holidays. Master's and doctoral students have broader work rights. Post-study residence options are available subject to eligibility.",
+  "postStudyOverview": "Eligible graduates may receive an additional residence period to seek employment after graduation. Long-term residence requires five years of qualifying legal residence, with only half of the study period counted.",
+  "overview": "Latvia is a Baltic country and a member of the European Union, offering international students English-taught programmes in information technology, engineering, business, medicine and other disciplines. Tuition fees and living expenses can be comparatively affordable depending on the institution and programme. Eligible students may work during their studies, while graduates may have additional residence options to seek employment. Latvia's Schengen membership also allows eligible short-stay travel within the Schengen Area. Long-term residence is subject to specific legal residence, financial and Latvian language requirements.",
   "featured": true,
 
   "tuitionFees": {
     "public": {
-      "low": 6000,
-      "typical": 9000,
-      "high": 11000,
+      "low": 2500,
+      "typical": 4500,
+      "high": 6000,
       "currency": "EUR",
       "period": "year",
       "notes": "Actual fees depend on the university, region, degree and student status."
     },
     "private": {
-      "low": 7000,
-      "typical": 10000,
-      "high": 14000,
+      "low": 9000,
+      "typical": 11000,
+      "high": 13000,
       "currency": "EUR",
       "period": "year",
       "notes": "Verify fees for each institution and programme."
@@ -34,36 +34,40 @@
   },
 
   "costOfLivingBreakdown": {
-    "description": "Approximately €621–1,345 / month based on the listed accommodation, food, transport and insurance estimates. Actual expenses vary by location, accommodation type and lifestyle.",
+    "description": "Average student living expenses are approximately €450–700 per month, depending on accommodation, city and lifestyle. Individual budgets may be lower or higher.",
     "underDescription": "Use these figures as indicative planning estimates. Students should confirm current accommodation and living costs before applying."
   },
 
   "workRightsDuringAndAfterStudy": {
     "duringStudy": {
       "headline": "Work Rights During Study",
-      "opportunity": "Up to 20 hours/week with an Employment Licence issued by Jobsplus.",
-      "summary": "International students from non-EU countries holding a valid study residence permit may work part-time in Malta for up to 20 hours per week, subject to the applicable conditions and an Employment Licence issued by Jobsplus. Students enrolled in recognised higher education programmes at MQF Level 5 or above may generally access part-time employment from their first year of study. Students attending lower-level courses may face a 12-week waiting period and additional labour market test requirements.",
+     "opportunity": "Up to 20 hours/week for full-time Bachelor's students, while full-time Master's and PhD students generally have unrestricted work-hour rights.",
+      "summary": "International students holding the appropriate Latvian study visa or residence permit may work during their studies, subject to the conditions applicable to their study level. Full-time Bachelor's students may generally work up to 20 hours per week during the academic term and up to 40 hours per week during study holidays. Full-time Master's and doctoral students generally have broader employment rights and may work without the same weekly hour restriction. Students must continue to meet their academic and residence permit requirements while working.",
       "rules": [
-        "Work allowance: A maximum of 20 hours per week, subject to the conditions of the student's permit and employment licence.",
-        "Employment Licence: Students must obtain an Employment Licence from Jobsplus before starting paid employment.",
-        "Higher education students: Eligible students enrolled in recognised MQF Level 5 or higher programmes may work during their first year of study, subject to the required authorisation.",
-        "Lower-level courses: Students taking courses below MQF Level 5 that exceed 90 days may generally work after 12 weeks of study, subject to a labour market test and the applicable employment authorisation.",
-        "Study commitment: Students must continue to meet their course attendance and academic requirements while working part-time.",
-        "Employment conditions: The work authorisation is subject to the approved employment conditions and does not provide unrestricted access to the Maltese labour market."
+        "Bachelor's students: Full-time Bachelor's students may work up to 20 hours per week during the academic term.",
+        "Study holidays: Bachelor's students may generally work full-time, up to 40 hours per week, during official study breaks.",
+        "Master's and PhD students: Full-time Master's and doctoral students generally have the right to work without the same weekly hour restriction applicable to Bachelor's students.",
+        "Study requirements: Students must remain enrolled in an eligible full-time programme and comply with the conditions of their study visa or residence permit.",
+        "Employment authorisation: Students should follow the applicable employment and residence procedures. If employment becomes their primary purpose of stay, a separate employment-based residence permit may be required.",
+        "Job opportunities: Potential part-time opportunities include IT support, software development, shared services, hospitality, retail and customer service.",
+        "Language requirements: Latvian or Russian language skills may improve access to local employment, while English-speaking opportunities are more common in IT and international business environments.",
+        "Financial planning: Students should not rely on part-time employment as their primary source of tuition fees or living expenses."
       ]
     },
     "afterStudy": {
       "headline": "Post-Study Work Rights",
-      "opportunity": "Up to 9 months to seek employment or set up a business after successfully completing an eligible course in Malta.",
-      "summary": "International students who successfully complete an eligible course in Malta may apply to Identità for a non-renewable residence authorisation of up to nine months to seek employment or establish a business related to their field of study. This authorisation does not automatically grant unrestricted full-time work rights. Graduates who secure qualifying employment must obtain the appropriate employment-based residence permit, usually through the Single Permit process. Long-term residence is a separate pathway subject to legal residence, financial, accommodation and integration requirements.",
+      "opportunity": "Eligible graduates may receive additional time to seek employment after graduation, with Master's and PhD graduates able to request an additional extension of up to 9 months.",
+      "summary": "International graduates may have an opportunity to remain in Latvia after completing their studies and seek employment or establish a business, subject to their study level and immigration conditions. Bachelor's graduates generally receive an additional four-month residence period after the end of their studies. Master's and doctoral graduates may apply for a further residence extension of up to nine months to look for employment, provided they meet the applicable requirements and submit their application before their existing residence permit expires. Graduates who secure qualifying employment must obtain the appropriate employment-based residence authorisation. Long-term residence is a separate pathway requiring qualifying legal residence, stable financial resources and Latvian language proficiency.",
       "rules": [
-        "Post-study period: Eligible graduates may apply for a residence authorisation of up to 9 months to seek employment or establish a business.",
-        "Eligibility: Applicants must successfully complete their studies in Malta and meet the applicable requirements for the post-study authorisation.",
-        "Validity: The post-study authorisation is non-renewable and cannot exceed 9 months.",
-        "Work rights: The post-study authorisation does not automatically provide unrestricted employment rights or remove the requirement for appropriate work authorisation.",
-        "Employment transition: Graduates who secure qualifying employment must apply for the appropriate employment-based residence permit, such as a Single Permit, before starting work under that employment arrangement.",
-        "Long-term residence: Eligible third-country nationals may apply for long-term resident status after meeting the applicable 5-year qualifying legal residence requirement, along with financial, accommodation and integration conditions.",
-        "Student residence limitation: Time spent in Malta under a student residence permit is not counted towards the 5-year long-term residence requirement under Identità's current guidance."
+        "Bachelor's graduates: Eligible full-time Bachelor's graduates generally receive an additional four-month residence period after completing their studies, which may be used to seek employment or apply for further studies.",
+        "Master's and PhD graduates: Graduates may request an additional residence extension of up to 9 months to seek employment. Approval is subject to an individual assessment by the Office of Citizenship and Migration Affairs (OCMA).",
+        "Application timing: Applicants should submit the required extension application before their existing residence permit expires.",
+        "Employment transition: Graduates who secure qualifying employment must follow the applicable employment-based residence permit procedure, usually with the cooperation of their prospective employer.",
+        "Work authorisation: The post-study job-search period does not automatically provide unrestricted employment rights. Graduates must obtain the required authorisation before starting employment where applicable.",
+        "Long-term residence: Eligible third-country nationals may apply for EU long-term resident status after completing five years of qualifying continuous legal residence in Latvia and meeting the applicable requirements.",
+        "Study period calculation: Only half of the period spent in Latvia for study purposes generally counts towards the five-year qualifying residence period.",
+        "Language requirement: Applicants for EU long-term resident status must demonstrate Latvian language proficiency at a minimum A2 level.",
+        "Financial requirements: Applicants must demonstrate stable and sufficient financial resources and meet the applicable residence and documentation requirements."
       ]
     }
   },
@@ -71,8 +75,8 @@
   "intakesAndDeadlines": [
     {
       "intake": "Autumn (primary)",
-      "starts": "October",
-      "applicationWindow": "March-July",
+      "starts": "September",
+      "applicationWindow": "February-June",
       "notes": "Full programme catalogue"
     },
     {
@@ -85,125 +89,136 @@
 
   "admissionRequirementsAndEligibility": {
     "academic": [
-      "Relevant previous academic qualification.",
-      "55–60%+; relevant bachelor's for the master's field.",
-      "Three-year and four-year bachelor's accepted for Master's.",
-      "Apostille of academic documents required."
+      "Applicants must hold an academic qualification that meets the Latvian entry requirements for the intended study level.",
+      "Bachelor's applicants generally need a recognised secondary school qualification equivalent to the Latvian education standard.",
+      "Master's applicants must hold a recognised Bachelor's degree in a relevant or accepted academic field.",
+      "Academic grades, subject prerequisites and previous study duration are assessed according to the university and programme requirements.",
+      "Medicine, dentistry and other specialised programmes may require additional subject qualifications or entrance examinations."
     ],
     "language": [
-      "IELTS 6.0–6.5 or equivalent; English is the medium of instruction."
+      "English proficiency requirements vary by university and programme.",
+      "IELTS, TOEFL or other recognised English language qualifications may be accepted.",
+      "Some universities may offer alternative English proficiency assessments or exemptions under their admission policies."
     ],
     "financial": [
-      "Proof of sufficient financial means (e.g., bank statement) to cover tuition fees and living expenses as required for university admission and visa application."
+      "Applicants must demonstrate sufficient financial resources to cover tuition fees, living expenses and other required costs.",
+      "The required financial evidence and acceptable supporting documents depend on the applicable residence and visa requirements."
     ],
     "other": [
-      "SOP, CV and LORs; some programmes require work experience.",
-      "No GMAT/GRE for most programmes; MBA may ask.",
-      "Verify MFHEA licensing of the institution before applying."
+      "A statement of purpose, CV, recommendation letters or other supporting documents may be required depending on the programme.",
+      "Applicants may need to complete an interview, entrance examination or additional academic assessment.",
+      "Foreign academic documents may require recognition, translation, legalisation or Apostille according to the issuing country and university requirements."
     ],
-    "notes": "Requirements vary by institution, degree level, program and applicant circumstances."
+    "notes": "Admission requirements are institution-specific. Academic grades, English language scores, accepted qualifications, document recognition and additional examination requirements must be verified with the selected university."
   },
-
   "applicationProcessStepByStep": [
     {
       "step": 1,
-      "title": "Application",
-      "description": "Apply directly to the institution (October or February intake)."
+      "title": "University and Programme Selection",
+      "description": "Choose an accredited Latvian university and an eligible programme based on academic background, language requirements, tuition fees and career goals."
     },
     {
       "step": 2,
-      "title": "Document Submission & Fee Payment",
-      "description": "Submit transcripts, IELTS, SOP and CV."
+      "title": "Application and Document Submission",
+      "description": "Submit academic certificates, transcripts, passport details, English language evidence and other university-specific application documents."
     },
     {
       "step": 3,
-      "title": "Receive Admission Decision",
-      "description": "Receive offer; pay the deposit or tuition."
+      "title": "Qualification Recognition and Admission",
+      "description": "The university arranges the required academic qualification recognition and evaluates the application. Applicants may need to attend an interview or entrance examination before receiving an admission decision."
     },
     {
       "step": 4,
-      "title": "Accommodation confirmation",
-      "description": "Secure accommodation; build the visa file (proof of funds, insurance)."
+      "title": "Study Agreement and University Invitation",
+      "description": "After admission, complete the study agreement and required tuition payment arrangements. The university prepares the official invitation and provides the relevant invitation number for the residence application."
     },
     {
       "step": 5,
-      "title": "Accept Offer and Apply for Visa",
-      "description": "Accept the offer; Apply for the national D-visa at the Maltese mission or VFS."
+      "title": "Residence Permit Application in India",
+      "description": "Bangladeshi applicants must submit their residence permit application personally at the Embassy of Latvia in India and provide the required documents, including the additional questionnaire applicable to Bangladeshi nationals."
     },
     {
       "step": 6,
-      "title": "Arrival",
-      "description": "Apply for the residence permit at Identità Malta."
+      "title": "OCMA Decision and Long-Stay Visa",
+      "description": "After receiving the positive residence decision from the Office of Citizenship and Migration Affairs (OCMA), apply for the required long-stay visa at the Embassy of Latvia in India."
+    },
+    {
+      "step": 7,
+      "title": "Travel and Arrival in Latvia",
+      "description": "Travel to Latvia after receiving the required visa and follow the university and OCMA instructions for completing residence formalities, collecting the residence document and registering the required address."
     }
   ],
-
   "popularCourses": [
-    "MSc Business Analytics and Finance — gaming and fintech employers.",
-    "MSc Computer Science and AI — growing tech sector.",
-    "MSc Maritime and Logistics — Malta's maritime strength.",
-    "MSc Tourism and Hospitality Management — core sector.",
-    "MSc Financial Services and Gaming Compliance — niche but well-paid.",
-    "MBA — general management for the Maltese and EU market."
+    "BSc/MSc Computer Science and IT — strongest local hiring in Riga.",
+    "BSc Aviation Transport — RTU aviation specialisation.",
+    "MD Medicine and Dentistry — Riga Stradiņš, English-taught.",
+    "BSc/MSc Business Administration and Finance — shared-services employers.",
+    "MSc Engineering (Mechanical, Electrical) — manufacturing niche.",
+    "MSc Logistics and Supply Chain — transit trade hub."
   ],
 
   "scholarshipsAndFunding": {
-    "description": "Scholarship availability for international students in Malta depends on the institution, programme, academic performance and individual eligibility conditions. Students should verify current funding opportunities directly with their chosen institution before applying.",
-    "overview": "Institution-specific scholarships, tuition fee reductions and selected government-funded schemes may be available, but eligibility varies. Students should not assume that scholarships will cover both tuition and living expenses.",
+    "description": "Scholarship and funding opportunities in Latvia depend on the institution, study programme, academic performance, nationality and individual eligibility conditions. International students may explore university-specific merit awards, tuition discounts, government scholarship schemes and eligible exchange or research funding opportunities. Students should verify the latest availability and eligibility requirements before applying.",
+    "overview": "University merit awards, institution-specific tuition discounts, selected Latvian Government Scholarships and Erasmus+ mobility funding.",
     "fundingOptions": [
       {
-        "name": "University of Malta Scholarships and Awards",
-        "fundingAmount": "Varies by scholarship and programme",
-        "details": "The University of Malta may offer specific scholarships or financial awards for eligible students. Availability depends on the programme and the relevant application call.",
-        "eligibility": "Applicants must meet the individual scholarship requirements, academic criteria and application deadlines."
+        "name": "University Merit Scholarships",
+        "fundingAmount": "Varies by institution and programme",
+        "details": "Some Latvian universities offer merit-based financial support to academically strong applicants or enrolled students.",
+        "eligibility": "Depends on the university, academic performance, study level and specific scholarship conditions."
+      },
+      {
+        "name": "Latvian Government Scholarships",
+        "fundingAmount": "Monthly stipend; amount depends on study level and scholarship rules",
+        "details": "The Latvian State Education Development Agency (VIAA) administers government scholarships for eligible international students, researchers and teaching staff.",
+        "eligibility": "Available only to applicants meeting the nationality and academic eligibility conditions of the relevant annual scholarship call. Bangladesh is not included in the published 2026/2027 eligible-country lists."
+      },
+      {
+        "name": "Erasmus+ Mobility Funding",
+        "fundingAmount": "Depends on the mobility programme and funding call",
+        "details": "Provides financial support for eligible study exchanges and mobility activities. It should not be presented as a general full-degree scholarship.",
+        "eligibility": "Applicants must participate in an eligible Erasmus+ mobility arrangement through a participating institution."
+      },
+      {
+        "name": "EU-Funded Research Opportunities",
+        "fundingAmount": "Varies by research project and funding arrangement",
+        "details": "Research funding may be available through selected EU-funded projects, research groups and university initiatives.",
+        "eligibility": "Depends on the research project, academic qualifications, supervisor and available funding."
       },
       {
         "name": "Institution-Specific Tuition Discounts",
         "fundingAmount": "Varies by institution",
-        "details": "Some licensed private higher education institutions may offer merit-based awards, tuition reductions or other promotional discounts.",
-        "eligibility": "Depends on the institution, programme, academic performance and current scholarship or discount policy."
-      },
-      {
-        "name": "Government-Funded Scholarship Schemes",
-        "fundingAmount": "Depends on the specific scheme and award",
-        "details": "Malta has government-funded postgraduate scholarship schemes, but some are restricted to applicants who already meet specific residence or nationality conditions.",
-        "eligibility": "International applicants must check the current scheme regulations. Some schemes may not be available to newly arriving non-EU students."
-      },
-      {
-        "name": "Erasmus+ Mobility Funding",
-        "fundingAmount": "Depends on the mobility programme",
-        "details": "Erasmus+ funding may support eligible exchange or mobility activities through participating institutions. It should not be treated as a standard scholarship for every full-degree international student.",
-        "eligibility": "Depends on the participating institution, mobility agreement, programme and individual eligibility conditions."
+        "details": "Some universities may offer tuition reductions, fee waivers or other financial incentives under their own policies.",
+        "eligibility": "Subject to the institution's current scholarship and discount policy."
       }
     ]
   },
-
   "postStudyWorkAndPRPathway": {
-    "summary": "Eligible international graduates who successfully complete an MQF Level 5 or higher course in Malta may apply for a non-renewable residence authorisation of up to 9 months to seek employment or establish a business related to their studies. Graduates who secure qualifying employment must obtain the appropriate employment-based residence permit. Long-term residence may be available after meeting the qualifying legal residence and other eligibility requirements.",
+    "summary": "Eligible international graduates may remain in Latvia for an additional period after completing their studies to seek employment or pursue further opportunities. Bachelor's graduates generally receive an additional four-month residence period, while Master's and doctoral graduates may request a further extension of up to nine months under the applicable conditions. Graduates who secure qualifying employment must obtain the appropriate employment-based residence authorisation. EU long-term resident status may be available after five years of qualifying legal residence, with only half of the study period counted towards this requirement.",
     "pathways": [
       {
         "name": "Post-Study Job-Search Residence",
-        "description": "Eligible graduates may apply to remain in Malta for up to 9 months after successfully completing their studies to seek employment or establish a business related to their course.",
-        "eligibility": "Applicants must have held a valid student residence permit, successfully completed an eligible MQF Level 5 or higher course and apply while their current residence permission is still valid. The authorisation is non-renewable."
+        "description": "Eligible graduates may remain in Latvia for an additional period after completing their studies to seek employment or apply for further studies. Bachelor's graduates generally receive an additional four-month residence period. Master's and doctoral graduates may request a further extension of up to nine months.",
+        "eligibility": "Applicants must successfully complete their studies and comply with the applicable residence conditions. Master's and doctoral graduates must request the additional extension before their existing residence permit expires. Approval is subject to individual assessment by the Office of Citizenship and Migration Affairs (OCMA)."
       },
       {
         "name": "Employment-Based Residence Permit",
-        "description": "Graduates who secure qualifying employment may apply for an employment-based residence permit, commonly through Malta's Single Permit system.",
-        "eligibility": "Applicants generally need a confirmed job offer from a Maltese employer. The employer must submit the required application, and the applicant must meet the applicable employment and residence conditions. Employment may only begin after the required authorisation is issued."
+        "description": "Graduates who secure qualifying employment may apply for the appropriate employment-based residence authorisation to continue living and working in Latvia.",
+        "eligibility": "Applicants generally need a qualifying employment opportunity and must fulfil the applicable immigration and employment requirements. The prospective employer may need to participate in the application process. A student or job-search residence period does not automatically provide unrestricted employment rights."
       },
       {
-        "name": "Long-Term Residence",
-        "description": "Eligible third-country nationals may apply for long-term resident status after completing 5 years of qualifying continuous legal residence in Malta.",
-        "eligibility": "Applicants must meet the qualifying residence requirement, demonstrate stable and regular financial resources, have suitable accommodation and fulfil the required integration measures. Student residence permit periods do not count towards the 5-year requirement."
+        "name": "EU Long-Term Resident Status",
+        "description": "Eligible third-country nationals may apply for EU long-term resident status after completing five years of qualifying continuous legal residence in Latvia.",
+        "eligibility": "Applicants must meet the five-year qualifying residence requirement, demonstrate stable and sufficient financial resources, have a registered place of residence and prove Latvian language proficiency at a minimum A2 level. Only half of the period spent in Latvia for study purposes generally counts towards the five-year requirement."
       },
       {
         "name": "Schengen Short-Stay Travel",
-        "description": "Holders of a valid Maltese residence permit and passport may generally travel to other Schengen countries for short stays of up to 90 days within any 180-day period.",
-        "eligibility": "Travellers must meet the applicable entry conditions and comply with the 90/180-day rule. A Maltese residence permit does not grant the right to work or settle in another Schengen country."
+        "description": "Holders of a valid Latvian residence permit and passport may generally travel to other Schengen countries for short stays of up to 90 days within any 180-day period.",
+        "eligibility": "Travellers must comply with the applicable Schengen entry conditions and the 90/180-day rule. A Latvian residence permit does not automatically grant the right to work or settle in another Schengen country."
       }
     ],
-    "prNotes": "Malta's long-term residence status is separate from temporary student and employment residence permits. Time spent in Malta under a student residence permit does not count towards the 5-year qualifying residence requirement. Applicants must demonstrate stable and regular financial resources, suitable accommodation and fulfil the applicable integration requirements. These currently include completion of the 100-hour I Belong Cultural Orientation Course with at least 75% in the final examination, as well as a separate Maltese language examination at MQF Level 2 with at least 65%. Long-term residence is not automatic after graduation or simply because a graduate obtains employment."
+    "prNotes": "Latvia's EU long-term resident status is separate from temporary student and employment residence permits. Five years of qualifying continuous legal residence are generally required. However, only half of the period spent in Latvia for study purposes counts towards this requirement. Applicants must demonstrate stable and regular financial resources, have a place of residence and fulfil the Latvian language requirement at a minimum A2 level. The status is not automatic after graduation or simply because a graduate obtains employment. Applications are assessed by the Office of Citizenship and Migration Affairs (OCMA)."
   },
-
   "challengesAndHowWeHelp": [
     {
       "challenge": "Choosing the right university",
@@ -224,124 +239,129 @@
   ],
 
   "whoThisDestinationSuitsBest": [
-    "Malta may suit students seeking English-taught higher education in an EU country, particularly those interested in business, finance, information technology, iGaming, hospitality and tourism. Students should be prepared for a relatively small job market and understand that post-study employment and long-term residence depend on separate eligibility requirements."
+    "Latvia may suit budget-conscious students seeking English-taught European programmes in IT, engineering, business and medicine. It can be an option for applicants who are comfortable with a smaller local employment market and understand that post-study residence and long-term settlement depend on separate eligibility requirements."
   ],
 
   "currentTrendsAndB2BOpportunities": {
-    "description": "Malta offers international graduates career opportunities in iGaming, fintech and hospitality, supported by its English-speaking environment and position within the European Union. These sectors continue to attract international talent, making Malta an attractive niche destination for students seeking industry-oriented education and employment opportunities. Its graduate residency and permanent residence options may provide an additional advantage for eligible graduates who secure qualifying employment and meet the relevant immigration requirements.",
+    "description": "Latvia offers international students and graduates opportunities in information technology, engineering and other developing sectors. Its growing digital economy, demand for specialised technical skills and position within the European Union make it an option for students seeking industry-oriented education and European career exposure. Latvia also provides pathways for eligible international graduates to remain in the country and seek employment after completing their studies. Its EU membership offers short-stay access to the wider Schengen Area, while long-term residence remains subject to specific residence, language and eligibility requirements.",
     "trends": [
-      "Malta's iGaming industry remains an important part of its economy, creating opportunities in software development, digital marketing, customer support, compliance and related technology roles.",
-      "The fintech and financial services sectors continue to develop, increasing opportunities in financial technology, digital payments, compliance, business analytics and technology-related positions.",
-      "Hospitality and tourism remain significant employment sectors, with opportunities in hotel management, tourism operations, food services and customer-facing roles.",
-      "Malta's English-speaking environment and EU membership make it an accessible destination for international students seeking English-taught education and European career exposure.",
-      "International graduates with qualifying employment may benefit from specific residence and permanent residence pathways, subject to the applicable employment, income, residence and eligibility requirements.",
-      "Malta's combination of iGaming, fintech and hospitality opportunities creates a specialised study-to-employment pathway for international students interested in business, technology, finance and tourism-related careers."
+      "Latvia's information technology sector continues to develop, creating potential opportunities in software development, programming, cybersecurity, data analytics, cloud computing and IT support.",
+      "Engineering and technical industries offer potential career opportunities in mechanical engineering, electrical engineering, electronics, manufacturing, construction and related fields.",
+      "Digitalisation and technology adoption across Latvian businesses are increasing the relevance of skills in software engineering, information systems, automation and digital services.",
+      "Latvia's demand for specialised technical skills may create opportunities for suitably qualified international graduates, although hiring requirements, language expectations and work eligibility vary by employer and role.",
+      "International students can generally work part-time during their studies, with work-hour limits depending on their study level. Eligible bachelor's students may work up to 20 hours per week, while master's and doctoral students have broader employment rights.",
+      "Eligible graduates may have opportunities to remain in Latvia after completing their studies and seek employment. Master's and doctoral graduates may request an additional residence extension of up to 9 months, subject to individual assessment and approval.",
+      "Latvia offers access to the Schengen Area for eligible short-stay travel. A valid Latvian residence permit generally allows travel to other Schengen countries for up to 90 days within any 180-day period, subject to applicable entry conditions.",
+      "Latvia's comparatively accessible study options and living-cost positioning may appeal to budget-conscious international students considering an EU destination, although actual affordability depends on tuition fees, accommodation and personal expenses.",
+      "Eligible international graduates may pursue long-term residence in Latvia after meeting the qualifying residence period and other legal requirements. Study periods generally count as only half of the required five-year period, and Latvian language proficiency is required."
     ],
     "b2bOpportunities": [
-      "Build partnerships with Maltese universities and educational institutions offering English-taught programmes in business, finance, information technology, hospitality and tourism.",
-      "Develop specialised student recruitment channels for iGaming-related fields, including software development, cybersecurity, digital marketing and business management.",
-      "Promote fintech and financial services programmes to Bangladeshi applicants interested in financial technology, accounting, banking, compliance and business analytics.",
-      "Target students interested in hospitality, hotel management and tourism programmes by highlighting Malta's established tourism and service industries.",
-      "Provide career-oriented programme selection guidance by connecting students' academic backgrounds with relevant industry sectors and potential employment opportunities.",
-      "Educate prospective students about Malta's graduate employment and permanent residence options, ensuring that all pathways are explained according to current eligibility requirements.",
-      "Strengthen post-admission support through residence permit guidance, accommodation arrangements, financial planning and pre-departure preparation."
+      "Build partnerships with Latvian universities and educational institutions offering English-taught programmes in information technology, computer science, engineering, business and related disciplines.",
+      "Develop specialised student recruitment channels for IT-related programmes, including software development, computer science, cybersecurity, data science and information systems.",
+      "Promote engineering and technical programmes to Bangladeshi students interested in mechanical engineering, electrical engineering, electronics, manufacturing and industrial technology.",
+      "Target students seeking comparatively affordable European education by presenting Latvia's tuition fees, living costs and available study options with realistic financial guidance.",
+      "Provide career-oriented programme selection guidance by connecting students' academic backgrounds and career goals with relevant IT, engineering and technology-related programmes.",
+      "Educate prospective students about part-time work opportunities during studies, clearly explaining the different employment conditions for bachelor's, master's and doctoral students.",
+      "Provide accurate post-study guidance by explaining graduate residence options, employment-based residence procedures and the requirements for long-term residence.",
+      "Highlight Latvia's Schengen membership as an advantage for eligible short-stay travel while clarifying that a Latvian residence permit does not automatically provide employment or settlement rights in other Schengen countries.",
+      "Strengthen post-admission support through university application assistance, residence permit guidance, accommodation arrangements, financial planning and pre-departure preparation.",
+      "Develop recruitment partnerships focused on students interested in building technical skills and pursuing potential career opportunities in Latvia's developing digital and engineering sectors."
     ],
-    "notes": "The iGaming, fintech and hospitality sectors are identified as key areas of potential employment and industry relevance in Malta. Specific hiring demand, vacancy numbers and graduate employment outcomes should be verified against current industry and labour-market information. Permanent residence and other residency pathways are subject to the applicable Maltese immigration rules and individual eligibility requirements; qualifying employment does not automatically guarantee permanent residence. B2B opportunities are strategic recommendations based on Malta's sector profile, not confirmed recruitment-demand statistics."
+    "notes": "Information technology and engineering are identified as important areas of potential career and industry relevance in Latvia. Specific hiring demand, vacancy numbers, salary levels and international graduate employment outcomes should be verified against current labour-market information and individual employer requirements. Employment opportunities are not guaranteed. Graduate residence extensions are subject to the applicable study level, application conditions and approval by the Latvian immigration authorities. For EU long-term resident status, five years of qualifying legal residence are generally required; only half of the study period is counted towards this period. Applicants must also meet the applicable financial, accommodation and Latvian language requirements, including the required A2 language proficiency. A Latvian residence permit generally allows short-stay travel within the Schengen Area for up to 90 days in any 180-day period, but it does not grant automatic work or long-term residence rights in other Schengen countries. B2B opportunities are strategic recommendations based on Latvia's education and industry profile, not confirmed recruitment-demand statistics."
   },
 
   "faqs": [
     {
-      "question": "Is Malta a good route to EU residency?",
-      "answer": "Malta offers long-term residence opportunities for eligible non-EU nationals who meet the qualifying residence, financial, accommodation and integration requirements. However, student residence time does not count towards the five-year long-term residence requirement, and permanent residence is not guaranteed through graduation or employment alone."
+      "question": "Are Latvian university degrees recognised internationally?",
+      "answer": "Latvia is part of the European Higher Education Area, and its recognised higher education institutions offer qualifications within the European qualification framework. However, professional recognition depends on the qualification, profession and country where the graduate intends to work."
     },
     {
-      "question": "What sectors hire international graduates in Malta?",
-      "answer": "Malta has established iGaming, fintech, financial services, hospitality, aviation and maritime sectors. These industries may offer opportunities for suitably qualified international graduates, although actual hiring demand, language requirements and employment eligibility vary by role and employer."
+      "question": "How does long-term residence work in Latvia?",
+      "answer": "Eligible third-country nationals may apply for EU long-term resident status after five years of qualifying continuous legal residence. Only half of the period spent studying in Latvia generally counts towards this requirement. Applicants must also meet the Latvian A2 language requirement, financial conditions and other applicable criteria."
     },
     {
-      "question": "Is Malta a good budget EU destination?",
-      "answer": "Malta may be a suitable option for students seeking English-taught education in an EU country. Based on the listed estimates, monthly living costs range from approximately €621 to €1,345, while annual tuition is estimated at €6,000–14,000. Actual costs depend on the institution, accommodation and lifestyle."
+      "question": "Is Latvia an affordable EU destination for international students?",
+      "answer": "Latvia can be a comparatively affordable European study destination. Average monthly student living expenses are approximately €450–700, while tuition fees vary by university and programme. Actual costs depend on accommodation, study level and personal lifestyle."
     },
     {
-      "question": "Do I need to learn a language to study in Malta?",
-      "answer": "No — English is an official language and the medium of instruction. Maltese is not required for study or most international-sector employment, though it helps for broader local integration."
+      "question": "Do I need to learn Latvian?",
+      "answer": "Many Latvian universities offer English-taught programmes, so Latvian is not necessarily required for admission to every programme. However, Latvian language skills can improve local employment opportunities. A minimum A2 Latvian language level is required for EU long-term resident status."
     },
     {
-      "question": "Can I work while studying in Malta?",
-      "answer": "Yes — 20 hours/week with an employment licence, at €7–12/hour. Gaming, hospitality and retail are the common roles; networking matters in this small market."
+      "question": "Can I work while studying in Latvia?",
+      "answer": "Yes. Full-time Bachelor's students may generally work up to 20 hours per week during the academic term and up to 40 hours per week during official holidays. Full-time Master's and doctoral students generally have broader employment rights. Students must follow the applicable residence and employment conditions."
     },
     {
-      "question": "How do I verify a Maltese institution is legitimate?",
-      "answer": "Check MFHEA (Malta Further and Higher Education Authority) licensing before paying any tuition. We verify accreditation for every institution before submission."
+      "question": "What documents are required for the Latvia student residence process?",
+      "answer": "Common requirements include a valid passport, university invitation, study agreement, proof of sufficient financial resources, application documents and health insurance where applicable. Additional documents, translations and legalisation requirements may depend on the applicant's nationality and circumstances."
     },
     {
-      "question": "Can I stay in Malta after graduation?",
-      "answer": "Eligible international graduates who successfully complete an MQF Level 5 or higher course in Malta may apply for a non-renewable post-study residence authorisation of up to 9 months to seek employment or establish a related business. They must apply while their current residence permission is valid. Graduates who secure qualifying employment must obtain the appropriate employment authorisation. Long-term residence has separate eligibility requirements, and student residence time does not count towards the five-year qualifying period."
+      "question": "Can I move to Germany or the Nordic countries after studying in Latvia?",
+      "answer": "A Latvian degree may support future applications for employment or further study in other European countries, depending on the applicant's qualifications. A Latvian student residence permit allows eligible short-stay travel within the Schengen Area, but it does not automatically grant the right to work or settle in Germany or Nordic countries. Separate immigration permission is required."
     },
     {
-      "question": "Why do summer rents rise in Malta?",
-      "answer": "Tourism demand peaks in summer, pushing up short-let prices. Sign a 12-month lease rather than a summer-season one to lock in lower rates."
+      "question": "Are Latvian medical degrees recognised internationally?",
+      "answer": "Medical qualifications from recognised Latvian institutions may be eligible for recognition under applicable European and international professional recognition systems. However, graduates must verify the requirements of the medical licensing authority in the country where they intend to practise before choosing a programme."
     }
   ],
 
   "completeBrief": [
-    "Malta is a small, English-speaking EU member state where international students can pursue recognised higher education programmes in an English-speaking environment. Its economy includes iGaming, financial services, fintech, maritime and tourism-related industries, which may offer career opportunities for suitably qualified graduates.",
-    "The main limitation is the size of the job market. Employment opportunities are concentrated in particular industries, and competition, qualifications, language requirements and employer demand can affect graduate outcomes. Students should not rely on part-time employment or guaranteed post-study jobs to finance their education.",
-    "Malta offers eligible international graduates a non-renewable post-study residence authorisation of up to nine months to seek employment or establish a related business. A valid Maltese residence permit also allows eligible short-stay travel within the Schengen Area, subject to the 90/180-day rule. It does not automatically provide employment or residence rights in other EU countries.",
-    "For partners, Malta can be positioned as an English-language EU study destination with specialised opportunities in business, finance, technology and hospitality. Verify institutional licensing and programme recognition through the Malta Further and Higher Education Authority (MFHEA) before submitting applications. Long-term residence and employment outcomes must be explained according to the applicable eligibility rules."
+    "Latvia is a Baltic EU member state offering international students English-taught programmes in information technology, business, engineering, aviation, medicine and other disciplines. Tuition fees vary by university and programme, with indicative annual costs ranging from approximately €1,800–3,800 for Computer Science, €2,700–3,500 for Engineering, €2,000–6,000 for Business and €8,000–15,000 for Health and Medicine. Average student living expenses are approximately €450–700 per month.",
+    "Latvia may suit budget-conscious students seeking European higher education and opportunities in technical and business-related fields. However, the local employment market is smaller than in many Western European countries, and Latvian language skills can be important for accessing a wider range of jobs.",
+    "Eligible full-time Bachelor's students may work up to 20 hours per week during the academic term and up to 40 hours during official study holidays. Full-time Master's and doctoral students generally have broader work rights. Eligible graduates may receive an additional residence period after graduation, subject to their study level and immigration requirements.",
+    "Latvia's EU and Schengen membership allows eligible residence permit holders to travel to other Schengen countries for short stays, generally up to 90 days within any 180-day period. This does not automatically grant employment or long-term residence rights in other countries. For Bangladeshi applicants, the residence permit and long-stay visa application process involves the Latvian Embassy in India, so travel, documentation and appointment arrangements should be planned carefully."
   ],
-
   "fullCostBreakdown": [
     {
       "costItem": "Tuition",
-      "low": 6000,
-      "typical": 9000,
-      "high": 14000,
+      "low": 1600,
+      "typical": 4500,
+      "high": 15000,
       "currency": "EUR",
       "period": "year",
-      "notes": ""
+      "notes": "Indicative planning range only. Actual tuition varies significantly by programme and university; Dentistry and some specialised programmes may cost more."
     },
     {
-      "costItem": "Rent",
-      "low": 350,
-      "typical": 550,
-      "high": 850,
+      "costItem": "Rent (shared, Riga)",
+      "low": 200,
+      "typical": 320,
+      "high": 500,
       "currency": "EUR",
       "period": "month",
       "notes": ""
     },
     {
       "costItem": "Food and household",
-      "low": 220,
-      "typical": 290,
-      "high": 380,
+      "low": 150,
+      "typical": 220,
+      "high": 300,
       "currency": "EUR",
       "period": "month",
       "notes": ""
     },
     {
       "costItem": "Transport",
-      "low": 21,
-      "typical": 26,
-      "high": 45,
+      "low": 15,
+      "typical": 25,
+      "high": 40,
       "currency": "EUR",
       "period": "month",
       "notes": ""
     },
     {
       "costItem": "Health Insurance",
-      "low": 30,
-      "typical": 45,
-      "high": 70,
+      "low": 15,
+      "typical": 25,
+      "high": 40,
       "currency": "EUR",
       "period": "month",
       "notes": ""
     },
     {
       "costItem": "Monthly total (excl. tuition)",
-      "low": 621,
-      "typical": 911,
-      "high": 1345,
+      "low": 380,
+      "typical": 590,
+      "high": 880,
       "currency": "EUR",
       "period": "month",
       "notes": ""
@@ -350,46 +370,49 @@
 
   "prosAndCons": {
     "advantages": [
-      "English is an official language and is widely used in higher education, although individual programmes may still require English proficiency evidence.",
-      "English-speaking EU study destination with short-stay travel access to other Schengen countries for eligible residence permit holders.",
-      "Established procedures for student residence and employment authorisation, subject to the applicable requirements.",
-      "Growing gaming, fintech, maritime and tourism employment.",
-      "Warm climate and a safe, compact environment.",
-      "Two intakes (October and February) for scheduling flexibility."
+      "Comparatively affordable tuition and living costs for selected programmes.",
+      "English-taught programmes in IT, aviation, business and medicine.",
+      "Schengen short-stay travel opportunities for eligible residence permit holders.",
+      "Potential employment opportunities in IT and international business services.",
+      "September and February intakes at selected institutions."
     ],
     "tradeOffsToDisclose": [
-      "Small job market with limited large-employer depth.",
-      "Summer rents rise sharply with tourism demand.",
-      "Fewer programme choices than mainland Europe.",
-      "Institutional reputation is regional rather than global.",
-      "Career opportunities in other European countries require separate immigration and work authorisation where applicable."
+      "Limited brand recognition outside the Baltics.",
+      "Latvian or Russian helps considerably for local employment.",
+      "Smaller economy means fewer graduate-scheme style openings.",
+      "Winter is long and cold; adjustment support matters.",
+      "Document legalisation (apostille) is the most common delay."
     ]
   },
 
   "documentChecklist": [
-    "Acceptance letter from a licensed Maltese institution",
-    "Tuition receipt",
-    "Accommodation lease or residence confirmation",
-    "Proof of funds for living costs",
-    "Health insurance valid in Malta",
-    "Academic transcripts and English evidence",
-    "Passport and application forms"
+    "Valid passport and required passport copies",
+    "University admission confirmation and study agreement",
+    "Official university invitation number",
+    "Completed residence permit application form",
+    "Additional questionnaire required for Bangladeshi applicants",
+    "Proof of sufficient financial resources according to the current OCMA requirements",
+    "Academic certificates and transcripts, with required recognition, translation or legalisation",
+    "Health insurance and other supporting documents required for the application",
+    "Passport photographs and applicable application fee payment",
+    "Any additional documents requested by the university, OCMA or Latvian Embassy in India"
   ],
 
   "partnerOperatingNotes": [
-    "Position Malta as an English-speaking EU study destination with specialised opportunities in business, finance, technology and hospitality.",
-    "Explain Schengen access as short-stay travel only, not automatic employment or residence rights in other countries.",
-    "Verify institutional licensing with MFHEA and programme recognition before submitting applications.",
-    "Flag seasonal accommodation costs and the relatively small local job market during student counselling."
+    "Position Latvia as a comparatively affordable EU study destination with English-taught programmes in IT, engineering, business and selected other disciplines.",
+    "Explain that employment opportunities depend on qualifications, employer requirements and Latvian language skills.",
+    "Clearly explain the different work-hour rules for Bachelor's, Master's and doctoral students.",
+    "Inform Bangladeshi applicants that residence permit and long-stay visa applications require the applicable process through the Latvian Embassy in India.",
+    "Explain that Schengen access is for eligible short stays and does not provide automatic employment or settlement rights in other countries.",
+    "Verify programme recognition, university accreditation, tuition fees and admission requirements before submitting applications.",
+    "Explain the post-study residence and EU long-term resident requirements without promising guaranteed employment or permanent residence."
   ],
-
   "practicalTips": [
-    "Sign a 12-month lease rather than a summer-season one; rates are far lower.",
-    "Use the Tallinja student bus card — transport is inexpensive across the island.",
-    "Network early in gaming and fintech; hiring here is relationship-driven.",
-    "Verify MFHEA licensing before paying any tuition.",
-    "Open a Maltese bank account within the first weeks; required for salary.",
-    "Apply for the appropriate residence permit through Identità and follow the official instructions after arrival."
+    "Riga's public transport and food costs are among the lowest in the EU — budget accordingly.",
+    "Look at IT and aviation programmes: these have the strongest local hiring.",
+    "Start document apostille at the application stage, not the visa stage.",
+    "Check local banking requirements and arrange a suitable account for everyday financial transactions and salary payments.",
+    "Register your address promptly after arrival to maintain legal status."
   ],
 
   "accommodation": {
@@ -397,8 +420,8 @@
       {
         "type": "University residence",
         "costRange": {
-          "low": 350,
-          "high": 550,
+          "low": 120,
+          "high": 250,
           "currency": "EUR",
           "period": "month"
         },
@@ -408,101 +431,102 @@
       {
         "type": "Private Shared apartment",
         "costRange": {
-          "low": 500,
-          "high": 700,
+          "low": 200,
+          "high": 400,
           "currency": "EUR",
           "period": "month"
         },
-        "details": "found on Facebook groups and PropertyMalta.",
+        "details": "in Riga; the standard option",
         "bestFor": "Budget-conscious students looking to share living expenses."
       },
       {
         "type": "Private studio",
         "costRange": {
-          "low": 600,
-          "high": 1000,
+          "low": 350,
+          "high": 550,
           "currency": "EUR",
           "period": "month"
         },
-        "details": "scarce in summer.",
+        "details": "",
         "bestFor": "Students preferring complete privacy."
       }
     ],
     "generalTips": [
-      "Sign a 12-month lease, not a summer-season one — rates are far lower.",
-      "Summer rents rise sharply with tourism; budget accordingly if arriving mid-year.",
-      "Sliema, St Julian's and Msida are the main student areas."
+      "Riga is the most expensive city; other cities are cheaper.",
+      "Find flats on SS.lv, City24 and Facebook groups.",
+      "Sign a registered lease — required for the residence permit address registration."
     ]
   },
 
   "partTimeWorkRulesOpportunitiesAndEarnings": {
-    "description": "Eligible non-EU students enrolled in recognised full-time higher education programmes at MQF Level 5 or above may work up to 20 hours per week from their first year of study, subject to obtaining the required Employment Licence from Jobsplus. Employment opportunities may include hospitality, retail, iGaming support and selected business or technology roles. Wages vary by role, experience and employer.",
+    "description": "International students in Latvia may work during their studies, with employment rights depending on their study level and residence status. Full-time Bachelor's students may generally work up to 20 hours per week during the academic term and up to 40 hours per week during official study holidays. Full-time Master's and doctoral students generally have broader employment rights. Potential employment sectors include information technology, shared services, hospitality, retail and customer support. Actual wages depend on the role, experience, employer and language skills.",
     "rules": [
-      "Allowance: Up to 20 hours/week for eligible students, subject to the applicable conditions.",
-      "Employment Licence: The employer must obtain the required authorisation from Jobsplus before the student starts working.",
-      "Higher education students: Eligible students enrolled in recognised MQF Level 5 or higher programmes may access part-time employment from their first year.",
-      "Wages: Indicative estimates of €7–12/hour; actual rates depend on the job and employer.",
-      "Gaming and fintech: Potential opportunities in customer support, compliance, technology and related roles.",
-      "Hospitality and retail: Opportunities may be available, including seasonal positions.",
-      "Financial planning: Students should not rely on part-time earnings as their primary source of tuition or living-cost funding."
+      "Bachelor's students: Up to 20 hours per week during the academic term.",
+      "Study holidays: Eligible Bachelor's students may generally work up to 40 hours per week during official study breaks.",
+      "Master's and PhD students: Full-time Master's and doctoral students generally have no equivalent weekly work-hour restriction.",
+      "Employment conditions: Students must comply with their residence permit conditions and applicable employment procedures.",
+      "Wages: Actual hourly and monthly earnings vary by employer, occupation, experience and working hours. Students should verify current job offers rather than rely on estimated earnings.",
+      "IT and shared services: Potential opportunities include software development, IT support, customer operations, finance support and business services.",
+      "Language requirements: Latvian language skills may expand local employment opportunities, while English-speaking roles are more common in IT and international business.",
+      "Financial planning: Students should not depend on part-time earnings as their primary source of tuition or living-cost funding.",
+      "Employment transition: If employment becomes the primary purpose of residence, the student may need to follow the appropriate employment-based residence permit procedure."
     ]
   },
-
   "careerOpportunitiesAndSalaryRanges": [
-    {
-      "field": "Gaming / iGaming",
-      "typicalStartingSalary": {
-        "low": 28000,
-        "high": 40000,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "demandLevel": "High",
-      "notes": "English-only roles; niche but well-paid"
-    },
-    {
-      "field": "Financial Services / Compliance",
-      "typicalStartingSalary": {
-        "low": 30000,
-        "high": 42000,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "demandLevel": "Medium-high",
-      "notes": "Fintech and compliance roles"
-    },
     {
       "field": "IT / Software",
       "typicalStartingSalary": {
-        "low": 26000,
-        "high": 38000,
+        "low": 18000,
+        "high": 28000,
         "currency": "EUR",
         "period": "year"
       },
       "demandLevel": "Medium-high",
-      "notes": "Growing tech sector"
+      "notes": "Strongest English-only roles"
     },
     {
-      "field": "Maritime / Logistics",
+      "field": "Shared Services / Finance",
       "typicalStartingSalary": {
-        "low": 26000,
-        "high": 36000,
+        "low": 16000,
+        "high": 24000,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "demandLevel": "Medium-high",
+      "notes": "International business centres"
+    },
+    {
+      "field": "Engineering",
+      "typicalStartingSalary": {
+        "low": 16000,
+        "high": 24000,
         "currency": "EUR",
         "period": "year"
       },
       "demandLevel": "Medium",
-      "notes": "Malta's maritime strength"
+      "notes": "Manufacturing niche"
     },
     {
-      "field": "Tourism / Hospitality",
+      "field": "Logistics",
       "typicalStartingSalary": {
-        "low": 22000,
-        "high": 30000,
+        "low": 16000,
+        "high": 22000,
         "currency": "EUR",
         "period": "year"
       },
       "demandLevel": "Medium",
-      "notes": "Seasonal; core sector"
+      "notes": "Transit trade hub"
+    },
+    {
+      "field": "Medicine",
+      "typicalStartingSalary": {
+        "low": 24000,
+        "high": 34000,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "demandLevel": "Medium",
+      "notes": "Medical practitioners must meet Latvian professional registration and language requirements. Physicians generally need Latvian C1 proficiency to practise."
     }
   ]
 }
