@@ -1,32 +1,32 @@
 {
-  "id": 6,
-  "slug": "finland",
-  "name": "Finland",
+  "id": 7,
+  "slug": "malta",
+  "name": "Malta",
   "region": "Europe",
   "flag": "",
   "image": "",
   "banner": "",
-  "shortDescription": "English-taught degrees, a paid post-study job-search permit and a fair PR track.",
-  "intakeOverview": "September (primary); select January intakes",
-  "tuitionFeesOverview": "€9,000–20,000 / year for non-EU/EEA students in English-taught Bachelor's and Master's programmes. Actual fees vary by university and programme; university-specific tuition waivers may be available.",
-  "workRightOverview": "30 hours/week part-time during studies. Post-study job-search permit up to 2 years.",
-  "postStudyOverview": "Graduates may apply for a job-search or business-starting residence permit for up to 2 years. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
-  "overview": "Finland is one of the quiet winners for Bangladeshi students in 2026. Universities offer a growing range of English-taught bachelor and master programmes. Eligible graduates can apply for a residence permit of up to two years to look for work or start a business. Finland also offers several permanent residence pathways, each with specific residence, work-history, income or language requirements.",
+  "shortDescription": "English-speaking EU island offering study opportunities in iGaming, fintech, hospitality and finance.",
+  "intakeOverview": "October, February, and select rolling intakes",
+  "tuitionFeesOverview": "€6,000–14,000 / year for non-EU students depending on institution and programme.",
+  "workRightOverview": "Eligible non-EU students may work up to 20 hours/week with the required employment authorisation. Eligible graduates may apply for a non-renewable post-study residence authorisation of up to 9 months.",
+  "postStudyOverview": "Eligible graduates may apply for a post-study residence authorisation of up to 9 months to seek employment or establish a related business. Employment-based residence and long-term residence require separate applications and eligibility conditions.",
+  "overview": "Malta is a compact, English-speaking EU member state offering international students access to English-taught higher education programmes. Its economy includes established iGaming, financial services, fintech, hospitality and maritime sectors, which may offer career opportunities to suitably qualified graduates. Eligible students can work part-time under the applicable employment conditions, while qualifying graduates may apply for a post-study residence authorisation of up to nine months. Long-term residence is subject to separate qualifying residence, financial, accommodation and integration requirements.",
   "featured": true,
 
   "tuitionFees": {
     "public": {
-      "low": 8000,
-      "typical": 13000,
-      "high": 18000,
+      "low": 6000,
+      "typical": 9000,
+      "high": 11000,
       "currency": "EUR",
       "period": "year",
       "notes": "Actual fees depend on the university, region, degree and student status."
     },
     "private": {
-      "low": 18000,
-      "typical": 22000,
-      "high": 25000,
+      "low": 7000,
+      "typical": 10000,
+      "high": 14000,
       "currency": "EUR",
       "period": "year",
       "notes": "Verify fees for each institution and programme."
@@ -34,72 +34,72 @@
   },
 
   "costOfLivingBreakdown": {
-    "description": "Approximately €900–1,200 / month for realistic budgeting; actual costs vary by city, accommodation and lifestyle.",
-    "underDescription": "Use the figure above as a planning baseline; actual spend varies by city and lifestyle."
+    "description": "Approximately €621–1,345 / month based on the listed accommodation, food, transport and insurance estimates. Actual expenses vary by location, accommodation type and lifestyle.",
+    "underDescription": "Use these figures as indicative planning estimates. Students should confirm current accommodation and living costs before applying."
   },
 
   "workRightsDuringAndAfterStudy": {
     "duringStudy": {
       "headline": "Work Rights During Study",
-      "opportunity": "Up to 30 hours/week on average with a student residence permit.",
-      "summary": "International students holding a valid residence permit for studies can work in paid employment in any field for an average of 30 hours per week. They may work full-time during holidays, provided the annual average remains within the permitted limit. Internships and practical training included in the degree may be exempt from this restriction when agreed as part of the studies.",
+      "opportunity": "Up to 20 hours/week with an Employment Licence issued by Jobsplus.",
+      "summary": "International students from non-EU countries holding a valid study residence permit may work part-time in Malta for up to 20 hours per week, subject to the applicable conditions and an Employment Licence issued by Jobsplus. Students enrolled in recognised higher education programmes at MQF Level 5 or above may generally access part-time employment from their first year of study. Students attending lower-level courses may face a 12-week waiting period and additional labour market test requirements.",
       "rules": [
-        "Work allowance: An average of 30 hours/week, or 1,560 hours/year.",
-        "Students may work full-time during holidays as long as the annual average does not exceed 30 hours/week.",
-        "Degree-related internships and practical training may be exempt from the working-hour limit when agreed in advance as part of the degree.",
-        "No separate work permit is required; the student residence permit provides the right to work.",
-        "A Finnish personal identity code may be needed for employment and administrative procedures."
+        "Work allowance: A maximum of 20 hours per week, subject to the conditions of the student's permit and employment licence.",
+        "Employment Licence: Students must obtain an Employment Licence from Jobsplus before starting paid employment.",
+        "Higher education students: Eligible students enrolled in recognised MQF Level 5 or higher programmes may work during their first year of study, subject to the required authorisation.",
+        "Lower-level courses: Students taking courses below MQF Level 5 that exceed 90 days may generally work after 12 weeks of study, subject to a labour market test and the applicable employment authorisation.",
+        "Study commitment: Students must continue to meet their course attendance and academic requirements while working part-time.",
+        "Employment conditions: The work authorisation is subject to the approved employment conditions and does not provide unrestricted access to the Maltese labour market."
       ]
     },
     "afterStudy": {
       "headline": "Post-Study Work Rights",
-      "opportunity": "Up to 2 years to look for work or start a business after completing a degree in Finland.",
-      "summary": "Graduates who have completed a degree in Finland can apply for a residence permit to look for work or start a business for up to two years. During this permit, they can work without restrictions. Graduates who secure qualifying employment may apply for a residence permit on the basis of a degree completed in Finland. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
+      "opportunity": "Up to 9 months to seek employment or set up a business after successfully completing an eligible course in Malta.",
+      "summary": "International students who successfully complete an eligible course in Malta may apply to Identità for a non-renewable residence authorisation of up to nine months to seek employment or establish a business related to their field of study. This authorisation does not automatically grant unrestricted full-time work rights. Graduates who secure qualifying employment must obtain the appropriate employment-based residence permit, usually through the Single Permit process. Long-term residence is a separate pathway subject to legal residence, financial, accommodation and integration requirements.",
       "rules": [
-        "Job-search period: A residence permit of up to 2 years is available after completing a degree in Finland.",
-        "Application period: Eligible graduates may apply within 5 years after their student residence permit expires.",
-        "Work rights: Holders of the job-search permit can work without restrictions, regardless of their field of study.",
-        "Employment transition: Graduates with a job may apply for a residence permit based on a degree completed in Finland.",
-        "Permanent residence: The general pathway requires 6 years of continuous residence, 2 years of Finnish work history and Finnish or Swedish language skills at B1 level.",
-        "Finnish degree pathway: Eligible graduates with a qualifying Finnish higher education degree may apply through a separate pathway without a residence-period requirement, subject to Finnish or Swedish language requirements."
+        "Post-study period: Eligible graduates may apply for a residence authorisation of up to 9 months to seek employment or establish a business.",
+        "Eligibility: Applicants must successfully complete their studies in Malta and meet the applicable requirements for the post-study authorisation.",
+        "Validity: The post-study authorisation is non-renewable and cannot exceed 9 months.",
+        "Work rights: The post-study authorisation does not automatically provide unrestricted employment rights or remove the requirement for appropriate work authorisation.",
+        "Employment transition: Graduates who secure qualifying employment must apply for the appropriate employment-based residence permit, such as a Single Permit, before starting work under that employment arrangement.",
+        "Long-term residence: Eligible third-country nationals may apply for long-term resident status after meeting the applicable 5-year qualifying legal residence requirement, along with financial, accommodation and integration conditions.",
+        "Student residence limitation: Time spent in Malta under a student residence permit is not counted towards the 5-year long-term residence requirement under Identità's current guidance."
       ]
     }
   },
 
   "intakesAndDeadlines": [
     {
-      "intake": "Autumn",
-      "starts": "August–September",
-      "applicationWindow": "Main joint application usually in January; separate application periods may vary.",
-      "notes": "Most English-taught Bachelor's and Master's programmes start in autumn. Check each programme's exact deadline."
+      "intake": "Autumn (primary)",
+      "starts": "October",
+      "applicationWindow": "March-July",
+      "notes": "Full programme catalogue"
     },
     {
-      "intake": "Spring",
-      "starts": "January",
-      "applicationWindow": "Usually August–September for selected programmes; separate application periods may vary.",
-      "notes": "Limited English-taught programmes are available for January entry."
+      "intake": "Spring (secondary)",
+      "starts": "February",
+      "applicationWindow": "September-November",
+      "notes": "Limited programmes; second chance"
     }
   ],
 
   "admissionRequirementsAndEligibility": {
     "academic": [
       "Relevant previous academic qualification.",
-      "60–65%+; consistent record; relevant bachelor's for the master's field.",
+      "55–60%+; relevant bachelor's for the master's field.",
       "Three-year and four-year bachelor's accepted for Master's.",
       "Apostille of academic documents required."
     ],
     "language": [
-      "IELTS 6.5 (no band below 6.0) or TOEFL 90; some programmes ask higher."
+      "IELTS 6.0–6.5 or equivalent; English is the medium of instruction."
     ],
     "financial": [
       "Proof of sufficient financial means (e.g., bank statement) to cover tuition fees and living expenses as required for university admission and visa application."
     ],
     "other": [
-      "Entrance exams or interviews for many programmes (Feb–April).",
-      "SOP, CV, LORs and sometimes a portfolio or motivation video.",
-      "No GMAT/GRE for most programmes; some business master's may ask.",
-      "Scholarship assessed automatically with the application.",
-      "Applicants to Master's programmes at universities of applied sciences (UAS) generally need at least two years of relevant work experience after completing their Bachelor's degree."
+      "SOP, CV and LORs; some programmes require work experience.",
+      "No GMAT/GRE for most programmes; MBA may ask.",
+      "Verify MFHEA licensing of the institution before applying."
     ],
     "notes": "Requirements vary by institution, degree level, program and applicant circumstances."
   },
@@ -108,105 +108,100 @@
     {
       "step": 1,
       "title": "Application",
-      "description": "Apply through Studyinfo.fi in the January window (programme-specific deadline)."
+      "description": "Apply directly to the institution (October or February intake)."
     },
     {
       "step": 2,
       "title": "Document Submission & Fee Payment",
-      "description": "Upload transcripts, IELTS, SOP, CV and LORs; pay any application fee."
+      "description": "Submit transcripts, IELTS, SOP and CV."
     },
     {
       "step": 3,
-      "title": "Entrance examination",
-      "description": "Attend entrance exams or interviews (Feb–April)."
+      "title": "Receive Admission Decision",
+      "description": "Receive offer; pay the deposit or tuition."
     },
     {
       "step": 4,
-      "title": "Receive Admission Decision",
-      "description": "Receive admission and scholarship receive admission and scholarship decisions according to the university's published schedule"
+      "title": "Accommodation confirmation",
+      "description": "Secure accommodation; build the visa file (proof of funds, insurance)."
     },
     {
       "step": 5,
       "title": "Accept Offer and Apply for Visa",
-      "description": "Accept the offer; apply for the residence permit via Enter Finland."
+      "description": "Accept the offer; Apply for the national D-visa at the Maltese mission or VFS."
     },
     {
       "step": 6,
-      "title": "Biometrics & Residence Permit Application and Biometrics",
-      "description": "Biometrics at VFS; decision in 4–8 weeks."
-    },
-    {
-      "step": 7,
       "title": "Arrival",
-      "description": "Arrive, register municipality of residence, get Finnish ID code."
+      "description": "Apply for the residence permit at Identità Malta."
     }
   ],
 
   "popularCourses": [
-    "MSc Computer Science and Software Engineering — Aalto, Helsinki, Tampere, Oulu.",
-    "MSc Game Design and Development — Aalto (Nordic gaming hub).",
-    "MSc Renewable Energy and Sustainability — LUT, Tampere.",
-    "MSc Data Science and AI — Helsinki, Aalto, Oulu.",
-    "MSc Industrial Engineering and Management — Aalto, LUT.",
-    "MSc Electrical and Wireless Engineering — Oulu (6G research).",
-    "MSc Environmental Science and Forestry — Eastern Finland, Helsinki."
+    "MSc Business Analytics and Finance — gaming and fintech employers.",
+    "MSc Computer Science and AI — growing tech sector.",
+    "MSc Maritime and Logistics — Malta's maritime strength.",
+    "MSc Tourism and Hospitality Management — core sector.",
+    "MSc Financial Services and Gaming Compliance — niche but well-paid.",
+    "MBA — general management for the Maltese and EU market."
   ],
 
   "scholarshipsAndFunding": {
-    "description": "Finnish universities offer competitive tuition fee waivers for eligible international students. Students should check scholarship availability, eligibility and renewal conditions for each university and programme before applying.",
-    "overview": "University-specific scholarships and tuition fee waivers may cover part or all of the tuition fee. They generally do not cover living expenses.",
+    "description": "Scholarship availability for international students in Malta depends on the institution, programme, academic performance and individual eligibility conditions. Students should verify current funding opportunities directly with their chosen institution before applying.",
+    "overview": "Institution-specific scholarships, tuition fee reductions and selected government-funded schemes may be available, but eligibility varies. Students should not assume that scholarships will cover both tuition and living expenses.",
     "fundingOptions": [
       {
-        "name": "University-specific tuition waivers",
-        "fundingAmount": "Partial or full tuition fee waiver",
-        "details": "Available at selected universities and universities of applied sciences for eligible international Bachelor's and Master's applicants.",
-        "eligibility": "Depends on the university, programme, academic performance and individual scholarship rules."
+        "name": "University of Malta Scholarships and Awards",
+        "fundingAmount": "Varies by scholarship and programme",
+        "details": "The University of Malta may offer specific scholarships or financial awards for eligible students. Availability depends on the programme and the relevant application call.",
+        "eligibility": "Applicants must meet the individual scholarship requirements, academic criteria and application deadlines."
       },
       {
-        "name": "Aalto University scholarships",
-        "fundingAmount": "University-specific tuition fee waiver",
-        "details": "Merit-based scholarships for eligible fee-paying international applicants.",
-        "eligibility": "Subject to Aalto University's programme-specific scholarship criteria."
+        "name": "Institution-Specific Tuition Discounts",
+        "fundingAmount": "Varies by institution",
+        "details": "Some licensed private higher education institutions may offer merit-based awards, tuition reductions or other promotional discounts.",
+        "eligibility": "Depends on the institution, programme, academic performance and current scholarship or discount policy."
       },
       {
-        "name": "University of Helsinki scholarships",
-        "fundingAmount": "Full or partial tuition fee waiver",
-        "details": "Available for selected eligible international Master's applicants.",
-        "eligibility": "Subject to the university's current scholarship criteria and programme rules."
+        "name": "Government-Funded Scholarship Schemes",
+        "fundingAmount": "Depends on the specific scheme and award",
+        "details": "Malta has government-funded postgraduate scholarship schemes, but some are restricted to applicants who already meet specific residence or nationality conditions.",
+        "eligibility": "International applicants must check the current scheme regulations. Some schemes may not be available to newly arriving non-EU students."
+      },
+      {
+        "name": "Erasmus+ Mobility Funding",
+        "fundingAmount": "Depends on the mobility programme",
+        "details": "Erasmus+ funding may support eligible exchange or mobility activities through participating institutions. It should not be treated as a standard scholarship for every full-degree international student.",
+        "eligibility": "Depends on the participating institution, mobility agreement, programme and individual eligibility conditions."
       }
     ]
   },
 
   "postStudyWorkAndPRPathway": {
-    "summary": "Graduates who have completed a degree in Finland can apply for a residence permit to look for work or start a business for up to two years. They may apply within five years after their student residence permit expires. During this permit, they can work without restrictions, regardless of their field of study. Graduates who have secured employment can apply for a residence permit on the basis of a degree completed in Finland. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
+    "summary": "Eligible international graduates who successfully complete an MQF Level 5 or higher course in Malta may apply for a non-renewable residence authorisation of up to 9 months to seek employment or establish a business related to their studies. Graduates who secure qualifying employment must obtain the appropriate employment-based residence permit. Long-term residence may be available after meeting the qualifying legal residence and other eligibility requirements.",
     "pathways": [
       {
-        "name": "Job-search / Business-starting Permit",
-        "description": "Up to 2 years to look for employment or start a business after completing a degree in Finland.",
-        "eligibility": "Applicants must have previously held a Finnish residence permit for studies, completed a degree in Finland and not yet found employment. They must also have sufficient financial resources. The application can be submitted within five years after the student residence permit expires."
+        "name": "Post-Study Job-Search Residence",
+        "description": "Eligible graduates may apply to remain in Malta for up to 9 months after successfully completing their studies to seek employment or establish a business related to their course.",
+        "eligibility": "Applicants must have held a valid student residence permit, successfully completed an eligible MQF Level 5 or higher course and apply while their current residence permission is still valid. The authorisation is non-renewable."
       },
       {
-        "name": "Residence Permit Based on a Degree Completed in Finland",
-        "description": "A work-based residence permit for graduates who have completed a degree in Finland and secured qualifying employment. It may be granted for up to 4 years.",
-        "eligibility": "Applicants must have completed a qualifying degree in Finland and hold an employment contract or binding job offer. They must also meet the applicable residence permit requirements."
+        "name": "Employment-Based Residence Permit",
+        "description": "Graduates who secure qualifying employment may apply for an employment-based residence permit, commonly through Malta's Single Permit system.",
+        "eligibility": "Applicants generally need a confirmed job offer from a Maltese employer. The employer must submit the required application, and the applicant must meet the applicable employment and residence conditions. Employment may only begin after the required authorisation is issued."
       },
       {
-        "name": "Permanent Residence – General Pathway",
-        "description": "Permanent residence may be available after 6 years of continuous residence in Finland under an eligible continuous residence permit.",
-        "eligibility": "Applicants generally need 6 years of continuous residence, at least 2 years of work history in Finland and Finnish or Swedish language skills at B1 level, along with other permit requirements."
+        "name": "Long-Term Residence",
+        "description": "Eligible third-country nationals may apply for long-term resident status after completing 5 years of qualifying continuous legal residence in Malta.",
+        "eligibility": "Applicants must meet the qualifying residence requirement, demonstrate stable and regular financial resources, have suitable accommodation and fulfil the required integration measures. Student residence permit periods do not count towards the 5-year requirement."
       },
       {
-        "name": "Permanent Residence – Finnish Higher Education Degree Pathway",
-        "description": "Eligible graduates with a qualifying Finnish higher education degree may apply for permanent residence without meeting the usual residence-period requirement.",
-        "eligibility": "Applicants must have completed a qualifying master's degree at a university or university of applied sciences, a bachelor's degree at a university, or a licentiate or doctoral degree in Finland. They must also demonstrate Finnish or Swedish language skills at A2 level or an accepted equivalent, and meet the other applicable permit requirements."
-      },
-      {
-        "name": "Specialist Residence Permit",
-        "description": "A work-based residence permit for highly qualified professionals taking up specialist-level employment in Finland.",
-        "eligibility": "Applicants must have a qualifying specialist job, meet the applicable salary threshold and fulfil the education or professional expertise requirements."
+        "name": "Schengen Short-Stay Travel",
+        "description": "Holders of a valid Maltese residence permit and passport may generally travel to other Schengen countries for short stays of up to 90 days within any 180-day period.",
+        "eligibility": "Travellers must meet the applicable entry conditions and comply with the 90/180-day rule. A Maltese residence permit does not grant the right to work or settle in another Schengen country."
       }
     ],
-    "prNotes": "The job-search or business-starting residence permit is available for a maximum of two years and can be used in up to three separate periods under the applicable conditions. Graduates can work without restrictions while holding this permit. If they secure employment, they may apply for a residence permit based on a degree completed in Finland. Since 8 January 2026, Finland's permanent residence rules have changed: the general pathway requires 6 years of continuous residence, 2 years of Finnish work history and B1-level Finnish or Swedish. However, eligible graduates with qualifying Finnish higher education degrees may use a separate pathway without the usual residence-period requirement, subject to language and other eligibility conditions."
+    "prNotes": "Malta's long-term residence status is separate from temporary student and employment residence permits. Time spent in Malta under a student residence permit does not count towards the 5-year qualifying residence requirement. Applicants must demonstrate stable and regular financial resources, suitable accommodation and fulfil the applicable integration requirements. These currently include completion of the 100-hour I Belong Cultural Orientation Course with at least 75% in the final examination, as well as a separate Maltese language examination at MQF Level 2 with at least 65%. Long-term residence is not automatic after graduation or simply because a graduate obtains employment."
   },
 
   "challengesAndHowWeHelp": [
@@ -229,114 +224,106 @@
   ],
 
   "whoThisDestinationSuitsBest": [
-    "Finland suits students who want an English-taught EU degree with a clear PR pathway and strong tech, gaming and sustainability hiring — especially CS, game design, environmental engineering and healthcare — provided they plan for non-EU tuition and scholarship alignment."
+    "Malta may suit students seeking English-taught higher education in an EU country, particularly those interested in business, finance, information technology, iGaming, hospitality and tourism. Students should be prepared for a relatively small job market and understand that post-study employment and long-term residence depend on separate eligibility requirements."
   ],
 
   "currentTrendsAndB2BOpportunities": {
-    "description": "Finland offers strong opportunities for international students in information and communication technology (ICT), software development, engineering and game development. Its technology industry faces significant demand for highly educated professionals, while the Finnish gaming industry continues to attract international talent. University-specific scholarships and tuition fee waivers help reduce study costs, and eligible graduates can apply for a residence permit of up to two years to look for work or start a business.",
+    "description": "Malta offers international graduates career opportunities in iGaming, fintech and hospitality, supported by its English-speaking environment and position within the European Union. These sectors continue to attract international talent, making Malta an attractive niche destination for students seeking industry-oriented education and employment opportunities. Its graduate residency and permanent residence options may provide an additional advantage for eligible graduates who secure qualifying employment and meet the relevant immigration requirements.",
     "trends": [
-      "Finland's technology industry expects substantial demand for skilled professionals, with an estimated need for 140,000 new professionals over the next ten years.",
-      "The Finnish gaming industry employed approximately 4,300 people by the end of 2024, with foreign citizens accounting for around 35% of employees working in Finnish studios in Finland.",
-      "ICT, software development, game development and engineering remain relevant study and career fields for international students seeking technology-focused opportunities.",
-      "Individual Finnish universities offer competitive scholarships and tuition fee waivers for eligible international students, generally covering part or all of tuition fees rather than living expenses.",
-      "Eligible graduates who have completed a degree in Finland can apply for a residence permit of up to two years to look for work or start a business.",
-      "Finland introduced new permanent residence permit requirements in January 2026, including different application pathways and a specific pathway for eligible graduates of Finnish higher education institutions."
+      "Malta's iGaming industry remains an important part of its economy, creating opportunities in software development, digital marketing, customer support, compliance and related technology roles.",
+      "The fintech and financial services sectors continue to develop, increasing opportunities in financial technology, digital payments, compliance, business analytics and technology-related positions.",
+      "Hospitality and tourism remain significant employment sectors, with opportunities in hotel management, tourism operations, food services and customer-facing roles.",
+      "Malta's English-speaking environment and EU membership make it an accessible destination for international students seeking English-taught education and European career exposure.",
+      "International graduates with qualifying employment may benefit from specific residence and permanent residence pathways, subject to the applicable employment, income, residence and eligibility requirements.",
+      "Malta's combination of iGaming, fintech and hospitality opportunities creates a specialised study-to-employment pathway for international students interested in business, technology, finance and tourism-related careers."
     ],
     "b2bOpportunities": [
-      "Build partnerships with Finnish universities and universities of applied sciences offering English-taught programmes in ICT, software engineering, game development and technology.",
-      "Promote university-specific scholarships, tuition fee waivers and early-bird discounts to eligible Bangladeshi applicants.",
-      "Develop specialised student recruitment channels for computer science, software development, cybersecurity, data science and engineering programmes.",
-      "Provide programme-selection guidance based on industry-related skills, academic eligibility and potential career opportunities.",
-      "Help students understand Finland's post-study residence options, including the two-year job-search or business-starting permit.",
+      "Build partnerships with Maltese universities and educational institutions offering English-taught programmes in business, finance, information technology, hospitality and tourism.",
+      "Develop specialised student recruitment channels for iGaming-related fields, including software development, cybersecurity, digital marketing and business management.",
+      "Promote fintech and financial services programmes to Bangladeshi applicants interested in financial technology, accounting, banking, compliance and business analytics.",
+      "Target students interested in hospitality, hotel management and tourism programmes by highlighting Malta's established tourism and service industries.",
+      "Provide career-oriented programme selection guidance by connecting students' academic backgrounds with relevant industry sectors and potential employment opportunities.",
+      "Educate prospective students about Malta's graduate employment and permanent residence options, ensuring that all pathways are explained according to current eligibility requirements.",
       "Strengthen post-admission support through residence permit guidance, accommodation arrangements, financial planning and pre-departure preparation."
     ],
-    "notes": "Technology industry skills demand is based on a 2025 workforce needs survey. Finnish gaming industry employment figures refer to 2024 data. Scholarships and tuition fee waivers are offered by individual universities and are competitive; they generally do not cover living expenses. The two-year job-search or business-starting residence permit and permanent residence pathways are subject to Migri eligibility requirements. B2B opportunities are strategic recommendations based on these findings, not confirmed recruitment-demand statistics."
+    "notes": "The iGaming, fintech and hospitality sectors are identified as key areas of potential employment and industry relevance in Malta. Specific hiring demand, vacancy numbers and graduate employment outcomes should be verified against current industry and labour-market information. Permanent residence and other residency pathways are subject to the applicable Maltese immigration rules and individual eligibility requirements; qualifying employment does not automatically guarantee permanent residence. B2B opportunities are strategic recommendations based on Malta's sector profile, not confirmed recruitment-demand statistics."
   },
 
   "faqs": [
     {
-      "question": "How long is the post-study work permit in Finland?",
-      "answer": "Graduates may receive a residence permit for up to two years to look for work or start a business. Permanent residence is not automatic: eligibility depends on the selected pathway, which may include residence duration, work history, income, a qualifying Finnish degree or language skills."
+      "question": "Is Malta a good route to EU residency?",
+      "answer": "Malta offers long-term residence opportunities for eligible non-EU nationals who meet the qualifying residence, financial, accommodation and integration requirements. However, student residence time does not count towards the five-year long-term residence requirement, and permanent residence is not guaranteed through graduation or employment alone."
     },
     {
-      "question": "Do I need Finnish language to study and work?",
-      "answer": "Programmes are English-taught, but Finnish helps for healthcare and public-sector roles and improves long-term settlement. Winter darkness and small-city life need honest counselling."
+      "question": "What sectors hire international graduates in Malta?",
+      "answer": "Malta has established iGaming, fintech, financial services, hospitality, aviation and maritime sectors. These industries may offer opportunities for suitably qualified international graduates, although actual hiring demand, language requirements and employment eligibility vary by role and employer."
     },
     {
-      "question": "Do I need to speak Finnish to study in Finland?",
-      "answer": "No — master's programmes are English-taught. But Finnish is required for healthcare, education and public-sector roles, and it accelerates permanent residence. Start free municipal Finnish classes in your first semester."
+      "question": "Is Malta a good budget EU destination?",
+      "answer": "Malta may be a suitable option for students seeking English-taught education in an EU country. Based on the listed estimates, monthly living costs range from approximately €621 to €1,345, while annual tuition is estimated at €6,000–14,000. Actual costs depend on the institution, accommodation and lifestyle."
     },
     {
-      "question": "How generous are Finnish scholarships?",
-      "answer": "Very — the Finland Scholarships programme offers 50–100% tuition plus €5,000 living for non-EU first-year master's applicants, assessed automatically with the application. University-specific awards add further coverage."
+      "question": "Do I need to learn a language to study in Malta?",
+      "answer": "No — English is an official language and the medium of instruction. Maltese is not required for study or most international-sector employment, though it helps for broader local integration."
     },
     {
-      "question": "When do I apply to Finnish universities?",
-      "answer": "Most English-taught master's programmes have a single January application window via Studyinfo.fi, with results in April. Plan lead generation six months earlier than for Germany."
+      "question": "Can I work while studying in Malta?",
+      "answer": "Yes — 20 hours/week with an employment licence, at €7–12/hour. Gaming, hospitality and retail are the common roles; networking matters in this small market."
     },
     {
-      "question": "How long can I stay after graduation?",
-      "answer": "Two years on the job-search residence permit. On securing qualifying employment. Permanent residence follows after six years, faster with Finnish language skills."
+      "question": "How do I verify a Maltese institution is legitimate?",
+      "answer": "Check MFHEA (Malta Further and Higher Education Authority) licensing before paying any tuition. We verify accreditation for every institution before submission."
     },
     {
-      "question": "Is the Finnish winter a real concern?",
-      "answer": "Yes — winter darkness and cold are a genuine adjustment. Budget €200–300 for winter clothing and start municipal Finnish classes early to build a social network, which is the strongest buffer."
+      "question": "Can I stay in Malta after graduation?",
+      "answer": "Eligible international graduates who successfully complete an MQF Level 5 or higher course in Malta may apply for a non-renewable post-study residence authorisation of up to 9 months to seek employment or establish a related business. They must apply while their current residence permission is valid. Graduates who secure qualifying employment must obtain the appropriate employment authorisation. Long-term residence has separate eligibility requirements, and student residence time does not count towards the five-year qualifying period."
     },
     {
-      "question": "How much proof of funds is required?",
-      "answer": "€9,600 for the first year, shown for the residence permit application. With a scholarship, this can be reduced; check the award letter terms."
+      "question": "Why do summer rents rise in Malta?",
+      "answer": "Tourism demand peaks in summer, pushing up short-let prices. Sign a 12-month lease rather than a summer-season one to lock in lower rates."
     }
   ],
 
   "completeBrief": [
-    "Finnish universities offer English-taught degree programmes and competitive university-specific tuition fee waivers. Eligible graduates can apply for a residence permit of up to two years to look for work or start a business. Permanent residence is subject to separate eligibility requirements under Finland's immigration rules.",
-    "The realistic caution is the labour market: technology, gaming, engineering and energy hire in English, but healthcare, education and public-sector roles require Finnish. Students who begin Finnish in their first semester have materially better outcomes than those who do not.",
-    "Finland's 2024 residency reform shortened the permanent-residence track for graduates with a Finnish degree and qualifying employment, making it one of the fastest predictable PR routes in the EU. The A-type permit (continuous) leads to permanent residence after six years, with reduced timelines for those with Finnish language skills.",
-    "For partners, Finland is a January-deadline market, which means lead generation must start six months earlier than for Germany. Scholarship probability should be assessed honestly before the family commits, because the budget changes entirely with the award."
+    "Malta is a small, English-speaking EU member state where international students can pursue recognised higher education programmes in an English-speaking environment. Its economy includes iGaming, financial services, fintech, maritime and tourism-related industries, which may offer career opportunities for suitably qualified graduates.",
+    "The main limitation is the size of the job market. Employment opportunities are concentrated in particular industries, and competition, qualifications, language requirements and employer demand can affect graduate outcomes. Students should not rely on part-time employment or guaranteed post-study jobs to finance their education.",
+    "Malta offers eligible international graduates a non-renewable post-study residence authorisation of up to nine months to seek employment or establish a related business. A valid Maltese residence permit also allows eligible short-stay travel within the Schengen Area, subject to the 90/180-day rule. It does not automatically provide employment or residence rights in other EU countries.",
+    "For partners, Malta can be positioned as an English-language EU study destination with specialised opportunities in business, finance, technology and hospitality. Verify institutional licensing and programme recognition through the Malta Further and Higher Education Authority (MFHEA) before submitting applications. Long-term residence and employment outcomes must be explained according to the applicable eligibility rules."
   ],
 
   "fullCostBreakdown": [
     {
-      "costItem": "Tuition (before scholarship)",
-      "low": 8000,
-      "typical": 13000,
-      "high": 18000,
+      "costItem": "Tuition",
+      "low": 6000,
+      "typical": 9000,
+      "high": 14000,
       "currency": "EUR",
       "period": "year",
-      "notes": "public"
+      "notes": ""
     },
     {
-      "costItem": "Typical scholarship offset",
-      "low": "50%",
-      "typical": "70%",
-      "high": "100%",
-      "currency": "%",
-      "period": "year",
-      "notes": "public"
-    },
-    {
-      "costItem": "Rent (HOAS / student housing)",
-      "low": 300,
-      "typical": 450,
-      "high": 700,
+      "costItem": "Rent",
+      "low": 350,
+      "typical": 550,
+      "high": 850,
       "currency": "EUR",
       "period": "month",
-      "notes": "in Helsinki"
+      "notes": ""
     },
     {
       "costItem": "Food and household",
       "low": 220,
-      "typical": 280,
+      "typical": 290,
       "high": 380,
       "currency": "EUR",
       "period": "month",
       "notes": ""
     },
     {
-      "costItem": "Transport (student pass)",
-      "low": 35,
-      "typical": 50,
-      "high": 70,
+      "costItem": "Transport",
+      "low": 21,
+      "typical": 26,
+      "high": 45,
       "currency": "EUR",
       "period": "month",
       "notes": ""
@@ -345,16 +332,16 @@
       "costItem": "Health Insurance",
       "low": 30,
       "typical": 45,
-      "high": 60,
+      "high": 70,
       "currency": "EUR",
       "period": "month",
       "notes": ""
     },
     {
       "costItem": "Monthly total (excl. tuition)",
-      "low": 585,
-      "typical": 825,
-      "high": 1210,
+      "low": 621,
+      "typical": 911,
+      "high": 1345,
       "currency": "EUR",
       "period": "month",
       "notes": ""
@@ -363,168 +350,159 @@
 
   "prosAndCons": {
     "advantages": [
-      "Scholarships of 50–100% of tuition are widely awarded to strong applicants.",
-      "Two-year post-study job-search permit and a shortened residency track.",
-      "Excellent student housing (HOAS and equivalents) at low cost.",
-      "Strong hiring in gaming, software, clean energy and industrial technology.",
-      "High quality of life, safety and student support services..",
-      "English-taught master's catalogue across research and applied universities."
+      "English is an official language and is widely used in higher education, although individual programmes may still require English proficiency evidence.",
+      "English-speaking EU study destination with short-stay travel access to other Schengen countries for eligible residence permit holders.",
+      "Established procedures for student residence and employment authorisation, subject to the applicable requirements.",
+      "Growing gaming, fintech, maritime and tourism employment.",
+      "Warm climate and a safe, compact environment.",
+      "Two intakes (October and February) for scheduling flexibility."
     ],
     "tradeOffsToDisclose": [
-      "Finnish is required outside technology and research roles.",
-      "Winter darkness and climate are a genuine adjustment for Bangladeshi students.",
-      "Applications close in January for September, far earlier than other destinations.",
-      "Proof of funds of €9,600 per year must be shown for the residence permit.",
-      "Smaller job market than Germany or the UK; networking matters."
+      "Small job market with limited large-employer depth.",
+      "Summer rents rise sharply with tourism demand.",
+      "Fewer programme choices than mainland Europe.",
+      "Institutional reputation is regional rather than global.",
+      "Career opportunities in other European countries require separate immigration and work authorisation where applicable."
     ]
   },
 
   "documentChecklist": [
-    "Studyinfo application and acceptance letter",
-    "Proof of funds of at least €9,600 for the first year",
-    "Comprehensive health insurance certificate",
-    "Academic transcripts and degree certificate",
-    "English proficiency evidence",
-    "Passport valid for the permit duration",
-    "Scholarship award letter where applicable"
+    "Acceptance letter from a licensed Maltese institution",
+    "Tuition receipt",
+    "Accommodation lease or residence confirmation",
+    "Proof of funds for living costs",
+    "Health insurance valid in Malta",
+    "Academic transcripts and English evidence",
+    "Passport and application forms"
   ],
 
   "partnerOperatingNotes": [
-    "Finland is a January-deadline market — plan lead generation six months earlier than Germany.",
-    "Scholarship probability should be assessed honestly before the family commits to the budget.",
-    "Position Finland as a PR-track destination for STEM students, not a general option.",
-    "Coach students on the climate adjustment; it is a real factor in first-year satisfaction."
+    "Position Malta as an English-speaking EU study destination with specialised opportunities in business, finance, technology and hospitality.",
+    "Explain Schengen access as short-stay travel only, not automatic employment or residence rights in other countries.",
+    "Verify institutional licensing with MFHEA and programme recognition before submitting applications.",
+    "Flag seasonal accommodation costs and the relatively small local job market during student counselling."
   ],
 
   "practicalTips": [
-    "Apply for student housing the same week the offer arrives; HOAS queues are long.",
-    "Start free municipal Finnish classes in the first semester.",
-    "Target internships (harjoittelu) in the second semester — most graduate offers originate there.",
-    "Budget for winter clothing in the first month; it is a real €200–300 outlay.",
-    "Open a Finnish bank account early; required for salary and permit registration.",
-    "Register your municipality of residence to access public healthcare and tax benefits."
+    "Sign a 12-month lease rather than a summer-season one; rates are far lower.",
+    "Use the Tallinja student bus card — transport is inexpensive across the island.",
+    "Network early in gaming and fintech; hiring here is relationship-driven.",
+    "Verify MFHEA licensing before paying any tuition.",
+    "Open a Maltese bank account within the first weeks; required for salary.",
+    "Apply for the appropriate residence permit through Identità and follow the official instructions after arrival."
   ],
 
   "accommodation": {
     "options": [
       {
-        "type": "HOAS / student housing",
+        "type": "University residence",
         "costRange": {
-          "low": 300,
-          "high": 500,
+          "low": 350,
+          "high": 550,
           "currency": "EUR",
           "period": "month"
         },
-        "details": "apply the week the offer arrives — queues are long.",
+        "details": "Limited places, apply early.",
         "bestFor": "Students wanting cheapest option."
       },
       {
         "type": "Private Shared apartment",
         "costRange": {
-          "low": 450,
+          "low": 500,
           "high": 700,
           "currency": "EUR",
           "period": "month"
         },
-        "details": "in Helsinki, €350–550 elsewhere",
+        "details": "found on Facebook groups and PropertyMalta.",
         "bestFor": "Budget-conscious students looking to share living expenses."
       },
       {
         "type": "Private studio",
         "costRange": {
           "low": 600,
-          "high": 900,
+          "high": 1000,
           "currency": "EUR",
           "period": "month"
         },
-        "details": "scarce in Helsinki.",
+        "details": "scarce in summer.",
         "bestFor": "Students preferring complete privacy."
       }
     ],
     "generalTips": [
-      "Student housing is generally excellent quality and well-managed.",
-      "Helsinki and Espoo are the most expensive; Tampere, Oulu, Lappeenranta are affordable.",
-      "Apply through HOAS (Helsinki region), TOAS (Tampere), PSOAS (Oulu) and equivalents."
+      "Sign a 12-month lease, not a summer-season one — rates are far lower.",
+      "Summer rents rise sharply with tourism; budget accordingly if arriving mid-year.",
+      "Sliema, St Julian's and Msida are the main student areas."
     ]
   },
 
   "partTimeWorkRulesOpportunitiesAndEarnings": {
-    "description": "Students may work an average of 30 hours/week with a residence permit for studies. Wages are high (€12–18/hour) but roles are competitive without Finnish in non-tech fields. Internships (harjoittelu) are the main career pipeline and are often embedded in the curriculum.",
+    "description": "Eligible non-EU students enrolled in recognised full-time higher education programmes at MQF Level 5 or above may work up to 20 hours per week from their first year of study, subject to obtaining the required Employment Licence from Jobsplus. Employment opportunities may include hospitality, retail, iGaming support and selected business or technology roles. Wages vary by role, experience and employer.",
     "rules": [
-      "Allowance: 30 hours/week average; flexible across the year.",
-      "Wages: €12–18/hour; €800–1,400/month typical.",
-      "Internship (harjoittelu): often paid €1,000–2,000/month; the main career entry route.",
-      "Tech and gaming roles hire in English; healthcare and public sector need Finnish.",
-      "Finnish personal identity code required before starting paid work."
+      "Allowance: Up to 20 hours/week for eligible students, subject to the applicable conditions.",
+      "Employment Licence: The employer must obtain the required authorisation from Jobsplus before the student starts working.",
+      "Higher education students: Eligible students enrolled in recognised MQF Level 5 or higher programmes may access part-time employment from their first year.",
+      "Wages: Indicative estimates of €7–12/hour; actual rates depend on the job and employer.",
+      "Gaming and fintech: Potential opportunities in customer support, compliance, technology and related roles.",
+      "Hospitality and retail: Opportunities may be available, including seasonal positions.",
+      "Financial planning: Students should not rely on part-time earnings as their primary source of tuition or living-cost funding."
     ]
   },
 
   "careerOpportunitiesAndSalaryRanges": [
     {
-      "field": "Software / Cloud / DevOps",
+      "field": "Gaming / iGaming",
       "typicalStartingSalary": {
-        "low": 42000,
-        "high": 55000,
+        "low": 28000,
+        "high": 40000,
         "currency": "EUR",
         "period": "year"
       },
       "demandLevel": "High",
-      "notes": "English often sufficient"
+      "notes": "English-only roles; niche but well-paid"
     },
     {
-      "field": "Game Development",
+      "field": "Financial Services / Compliance",
       "typicalStartingSalary": {
-        "low": 38000,
-        "high": 50000,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "demandLevel": "High",
-      "notes": "English sufficient"
-    },
-    {
-      "field": "Data / AI",
-      "typicalStartingSalary": {
-        "low": 40000,
-        "high": 52000,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "demandLevel": "High",
-      "notes": "English often sufficient"
-    },
-    {
-      "field": "Renewable Energy",
-      "typicalStartingSalary": {
-        "low": 38000,
-        "high": 48000,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "demandLevel": "Growing",
-      "notes": "English often sufficient"
-    },
-    {
-      "field": "Industrial Engineering",
-      "typicalStartingSalary": {
-        "low": 38000,
-        "high": 46000,
+        "low": 30000,
+        "high": 42000,
         "currency": "EUR",
         "period": "year"
       },
       "demandLevel": "Medium-high",
-      "notes": "Finnish preferred"
+      "notes": "Fintech and compliance roles"
     },
     {
-      "field": "Healthcare",
+      "field": "IT / Software",
       "typicalStartingSalary": {
-        "low": 34000,
-        "high": 44000,
+        "low": 26000,
+        "high": 38000,
         "currency": "EUR",
         "period": "year"
       },
-      "demandLevel": "High",
-      "notes": "Finnish B2 required"
+      "demandLevel": "Medium-high",
+      "notes": "Growing tech sector"
+    },
+    {
+      "field": "Maritime / Logistics",
+      "typicalStartingSalary": {
+        "low": 26000,
+        "high": 36000,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "demandLevel": "Medium",
+      "notes": "Malta's maritime strength"
+    },
+    {
+      "field": "Tourism / Hospitality",
+      "typicalStartingSalary": {
+        "low": 22000,
+        "high": 30000,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "demandLevel": "Medium",
+      "notes": "Seasonal; core sector"
     }
   ]
 }
