@@ -12,7 +12,7 @@ const BlogBanner = () => {
   const [ref, inView] = useInView(observerOptions);
   return (
     <>
-      <section className="py-6 lg:py-23 bg-linear-to-b from-white bg-[url(/src/assets/blogs/blog.jfif)] bg-cover bg-center bg-no-repeat">
+      <section className="py-6 lg:py-23 bg-linear-to-b from-white bg-[url(/src/assets/blogs/blog.webp)] bg-cover bg-center bg-no-repeat">
         <Container>
           <div className="md:flex items-center ">
             <div className="md:w-[50%]">

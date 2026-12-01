@@ -14,7 +14,7 @@ const RecruiterBanner = () => {
   return (
     <section>
       <div className="">
-        <div className="bg-[url(/src/assets/recruiter/recruiter-banner.jfif)] py-10 lg:py-20 bg-no-repeat bg-center bg-cover">
+        <div className="bg-[url(/src/assets/recruiter/recruiter-banner.webp)] py-10 lg:py-20 bg-no-repeat bg-center bg-cover">
           <Container>
             <div className="md:flex">
               <div ref={ref} className="md:w-1/2">
