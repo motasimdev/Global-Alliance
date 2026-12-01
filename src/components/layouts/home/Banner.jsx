@@ -131,7 +131,6 @@ const Banner = () => {
                     <div
                       ref={ref3}
                       style={{
-                        opacity: 0,
                         animation: inView3
                           ? `reveal 700ms ease-out 80ms both`
                           : "none",
