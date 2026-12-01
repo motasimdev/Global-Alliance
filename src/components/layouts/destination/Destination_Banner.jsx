@@ -1,6 +1,4 @@
-import { FaArrowRight } from "react-icons/fa6";
-import { Link } from "react-router";
-import flaghand from "/src/assets/destination/flaghand.jfif";
+
 import Container from "../../Container";
 import P18 from "../../P18";
 import { useInView } from "/src/hooks/useInView";
@@ -15,11 +13,11 @@ const Destination_Banner = () => {
   const [ref2, inView2] = useInView(observerOptions);
   return (
     <>
-      <section className="relative shadow-xl">
-        <div className="absolute inset-0 block bg-[url(/src/assets/destination/flags.jfif)] bg-no-repeat bg-center bg-cover"></div>
+      <section className="relative shadow-xl pb-20 lg:pb-35">
+        <div className="absolute inset-0 block bg-[url(/src/assets/destination/destination-banner1.jpg)] bg-no-repeat bg-center bg-cover"></div>
         <Container>
           <div className="relative md:flex z-10">
-            <div className="md:w-2/3 lg:w-1/2 m-auto text-center py-8 md:pt-10 md:pb-20 lg:pt-12 lg:pb-48">
+            <div className="md:w-2/3 lg:w-2/3 m-auto text-center pt-8 pb-2 md:pt-10 md:pb-0 lg:pt-12">
               <h4
                 ref={ref}
                 style={{
@@ -34,14 +32,11 @@ const Destination_Banner = () => {
               </h4>
             </div>
           </div>
-        </Container>
-      </section>
-      <section className="bg-[#E1E1E1] shadow-lg">
-        <div
+          <div
           ref={ref2}
           style={{
             opacity: 0,
-            animation: inView2 ? "reveal 700ms ease-out 0ms both" : "none",
+            animation: inView2 ? "reveal 700ms ease-out 120ms both" : "none",
           }}
           className="px-4 py-4 text-justify md:text-center md:w-2/3 mx-auto justify-center"
         >
@@ -52,6 +47,10 @@ const Destination_Banner = () => {
             className={"text-secondary font-bold"}
           />
         </div>
+        </Container>
+      {/* </section>
+      <section className="bg-[#E1E1E1] shadow-lg"> */}
+        
         <style jsx global>{`
           @keyframes reveal {
             from {
