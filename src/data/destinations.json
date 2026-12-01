@@ -2719,9 +2719,9 @@
     "banner": "",
     "shortDescription": "English-taught degrees, a paid post-study job-search permit and a fair PR track.",
     "intakeOverview": "September (primary); select January intakes",
-    "tuitionFeesOverview": "€9,000–20,000 / year for non-EU/EEA students in English-taught Bachelor's and Master's programmes. Actual fees vary by university and programme; university-specific tuition waivers may be available.",
+    "tuitionFeesOverview": "€9,000–20,000/year for non-EU/EEA students. Fees and scholarships vary by university and programme.",
     "workRightOverview": "30 hours/week part-time during studies. Post-study job-search permit up to 2 years.",
-    "postStudyOverview": "Graduates may apply for a job-search or business-starting residence permit for up to 2 years. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
+    "postStudyOverview": "Eligible graduates may apply for a residence permit of up to 2 years to seek work or start a business. PR follows separate eligibility rules.",
     "overview": "Finland is one of the quiet winners for Bangladeshi students in 2026. Universities offer a growing range of English-taught bachelor and master programmes. Eligible graduates can apply for a residence permit of up to two years to look for work or start a business. Finland also offers several permanent residence pathways, each with specific residence, work-history, income or language requirements.",
     "featured": true,
 
@@ -2752,27 +2752,27 @@
     "workRightsDuringAndAfterStudy": {
       "duringStudy": {
         "headline": "Work Rights During Study",
-        "opportunity": "Up to 30 hours/week on average with a student residence permit.",
-        "summary": "International students holding a valid residence permit for studies can work in paid employment in any field for an average of 30 hours per week. They may work full-time during holidays, provided the annual average remains within the permitted limit. Internships and practical training included in the degree may be exempt from this restriction when agreed as part of the studies.",
+        "opportunity": "An average of 30 hours/week.",
+        "summary": "Students can work an average of 30 hours/week with a valid study residence permit.",
         "rules": [
-          "Work allowance: An average of 30 hours/week, or 1,560 hours/year.",
-          "Students may work full-time during holidays as long as the annual average does not exceed 30 hours/week.",
-          "Degree-related internships and practical training may be exempt from the working-hour limit when agreed in advance as part of the degree.",
-          "No separate work permit is required; the student residence permit provides the right to work.",
-          "A Finnish personal identity code may be needed for employment and administrative procedures."
+          "Work limit: Average 30 hours/week or 1,560 hours/year.",
+          "Full-time work is allowed during holidays within the annual limit.",
+          "Degree-related internships may be exempt from the work limit.",
+          "No separate work permit is required.",
+          "A Finnish personal identity code may be needed for employment."
         ]
       },
       "afterStudy": {
         "headline": "Post-Study Work Rights",
-        "opportunity": "Up to 2 years to look for work or start a business after completing a degree in Finland.",
-        "summary": "Graduates who have completed a degree in Finland can apply for a residence permit to look for work or start a business for up to two years. During this permit, they can work without restrictions. Graduates who secure qualifying employment may apply for a residence permit on the basis of a degree completed in Finland. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
+        "opportunity": "Up to 2 years to seek work or start a business.",
+        "summary": "Eligible graduates can apply for a two-year permit and work without restrictions.",
         "rules": [
-          "Job-search period: A residence permit of up to 2 years is available after completing a degree in Finland.",
-          "Application period: Eligible graduates may apply within 5 years after their student residence permit expires.",
-          "Work rights: Holders of the job-search permit can work without restrictions, regardless of their field of study.",
-          "Employment transition: Graduates with a job may apply for a residence permit based on a degree completed in Finland.",
-          "Permanent residence: The general pathway requires 6 years of continuous residence, 2 years of Finnish work history and Finnish or Swedish language skills at B1 level.",
-          "Finnish degree pathway: Eligible graduates with a qualifying Finnish higher education degree may apply through a separate pathway without a residence-period requirement, subject to Finnish or Swedish language requirements."
+          "Duration: Up to 2 years.",
+          "Application: Within 5 years after the student permit expires.",
+          "Work rights: No field-specific work restrictions.",
+          "Employment: Graduates may switch to a work-based residence permit.",
+          "General PR: 6 years' residence, 2 years' Finnish work history and B1-level Finnish or Swedish.",
+          "Finnish degree pathway: Eligible graduates may apply without the usual residence-period requirement, subject to language and other conditions."
         ]
       }
     },
@@ -2889,36 +2889,36 @@
     },
 
     "postStudyWorkAndPRPathway": {
-      "summary": "Graduates who have completed a degree in Finland can apply for a residence permit to look for work or start a business for up to two years. They may apply within five years after their student residence permit expires. During this permit, they can work without restrictions, regardless of their field of study. Graduates who have secured employment can apply for a residence permit on the basis of a degree completed in Finland. Permanent residence is subject to separate eligibility pathways under Finland's rules effective from 8 January 2026.",
-      "pathways": [
-        {
-          "name": "Job-search / Business-starting Permit",
-          "description": "Up to 2 years to look for employment or start a business after completing a degree in Finland.",
-          "eligibility": "Applicants must have previously held a Finnish residence permit for studies, completed a degree in Finland and not yet found employment. They must also have sufficient financial resources. The application can be submitted within five years after the student residence permit expires."
-        },
-        {
-          "name": "Residence Permit Based on a Degree Completed in Finland",
-          "description": "A work-based residence permit for graduates who have completed a degree in Finland and secured qualifying employment. It may be granted for up to 4 years.",
-          "eligibility": "Applicants must have completed a qualifying degree in Finland and hold an employment contract or binding job offer. They must also meet the applicable residence permit requirements."
-        },
-        {
-          "name": "Permanent Residence – General Pathway",
-          "description": "Permanent residence may be available after 6 years of continuous residence in Finland under an eligible continuous residence permit.",
-          "eligibility": "Applicants generally need 6 years of continuous residence, at least 2 years of work history in Finland and Finnish or Swedish language skills at B1 level, along with other permit requirements."
-        },
-        {
-          "name": "Permanent Residence – Finnish Higher Education Degree Pathway",
-          "description": "Eligible graduates with a qualifying Finnish higher education degree may apply for permanent residence without meeting the usual residence-period requirement.",
-          "eligibility": "Applicants must have completed a qualifying master's degree at a university or university of applied sciences, a bachelor's degree at a university, or a licentiate or doctoral degree in Finland. They must also demonstrate Finnish or Swedish language skills at A2 level or an accepted equivalent, and meet the other applicable permit requirements."
-        },
-        {
-          "name": "Specialist Residence Permit",
-          "description": "A work-based residence permit for highly qualified professionals taking up specialist-level employment in Finland.",
-          "eligibility": "Applicants must have a qualifying specialist job, meet the applicable salary threshold and fulfil the education or professional expertise requirements."
-        }
-      ],
-      "prNotes": "The job-search or business-starting residence permit is available for a maximum of two years and can be used in up to three separate periods under the applicable conditions. Graduates can work without restrictions while holding this permit. If they secure employment, they may apply for a residence permit based on a degree completed in Finland. Since 8 January 2026, Finland's permanent residence rules have changed: the general pathway requires 6 years of continuous residence, 2 years of Finnish work history and B1-level Finnish or Swedish. However, eligible graduates with qualifying Finnish higher education degrees may use a separate pathway without the usual residence-period requirement, subject to language and other eligibility conditions."
+  "summary": "Eligible graduates can apply for a two-year job-search or business permit, with separate pathways to employment-based and permanent residence.",
+  "pathways": [
+    {
+      "name": "Job-search / Business-starting Permit",
+      "description": "Up to 2 years to seek employment or start a business.",
+      "eligibility": "Applicants must have completed a degree in Finland, held a study residence permit and have sufficient funds. Apply within 5 years after the student permit expires."
     },
+    {
+      "name": "Residence Permit Based on a Degree Completed in Finland",
+      "description": "A work-based permit for eligible graduates with qualifying employment, potentially up to 4 years.",
+      "eligibility": "Applicants need a qualifying Finnish degree and an employment contract or binding job offer."
+    },
+    {
+      "name": "Permanent Residence – General Pathway",
+      "description": "PR may be available after 6 years of continuous qualifying residence.",
+      "eligibility": "Generally requires 6 years' residence, 2 years' Finnish work history and B1-level Finnish or Swedish."
+    },
+    {
+      "name": "Permanent Residence – Finnish Higher Education Degree Pathway",
+      "description": "Eligible Finnish higher education graduates may apply without the usual residence-period requirement.",
+      "eligibility": "Requires a qualifying Finnish degree, A2-level Finnish or Swedish (or accepted equivalent) and other applicable conditions."
+    },
+    {
+      "name": "Specialist Residence Permit",
+      "description": "A work-based permit for highly qualified professionals.",
+      "eligibility": "Applicants need qualifying specialist employment, the required salary and relevant qualifications or expertise."
+    }
+  ],
+  "prNotes": "The two-year job-search permit may be used in up to three periods. PR requirements changed on 8 January 2026; eligibility depends on the applicable pathway."
+},
 
     "challengesAndHowWeHelp": [
       {
@@ -2944,25 +2944,25 @@
     ],
 
     "currentTrendsAndB2BOpportunities": {
-      "description": "Finland offers strong opportunities for international students in information and communication technology (ICT), software development, engineering and game development. Its technology industry faces significant demand for highly educated professionals, while the Finnish gaming industry continues to attract international talent. University-specific scholarships and tuition fee waivers help reduce study costs, and eligible graduates can apply for a residence permit of up to two years to look for work or start a business.",
-      "trends": [
-        "Finland's technology industry expects substantial demand for skilled professionals, with an estimated need for 140,000 new professionals over the next ten years.",
-        "The Finnish gaming industry employed approximately 4,300 people by the end of 2024, with foreign citizens accounting for around 35% of employees working in Finnish studios in Finland.",
-        "ICT, software development, game development and engineering remain relevant study and career fields for international students seeking technology-focused opportunities.",
-        "Individual Finnish universities offer competitive scholarships and tuition fee waivers for eligible international students, generally covering part or all of tuition fees rather than living expenses.",
-        "Eligible graduates who have completed a degree in Finland can apply for a residence permit of up to two years to look for work or start a business.",
-        "Finland introduced new permanent residence permit requirements in January 2026, including different application pathways and a specific pathway for eligible graduates of Finnish higher education institutions."
-      ],
-      "b2bOpportunities": [
-        "Build partnerships with Finnish universities and universities of applied sciences offering English-taught programmes in ICT, software engineering, game development and technology.",
-        "Promote university-specific scholarships, tuition fee waivers and early-bird discounts to eligible Bangladeshi applicants.",
-        "Develop specialised student recruitment channels for computer science, software development, cybersecurity, data science and engineering programmes.",
-        "Provide programme-selection guidance based on industry-related skills, academic eligibility and potential career opportunities.",
-        "Help students understand Finland's post-study residence options, including the two-year job-search or business-starting permit.",
-        "Strengthen post-admission support through residence permit guidance, accommodation arrangements, financial planning and pre-departure preparation."
-      ],
-      "notes": "Technology industry skills demand is based on a 2025 workforce needs survey. Finnish gaming industry employment figures refer to 2024 data. Scholarships and tuition fee waivers are offered by individual universities and are competitive; they generally do not cover living expenses. The two-year job-search or business-starting residence permit and permanent residence pathways are subject to Migri eligibility requirements. B2B opportunities are strategic recommendations based on these findings, not confirmed recruitment-demand statistics."
-    },
+  "description": "Finland offers opportunities in ICT, software development, engineering and game development. University scholarships and a two-year post-study permit add to its appeal for international students.",
+  "trends": [
+    "Finland expects demand for around 140,000 new skilled professionals over the next decade.",
+    "The gaming industry employed approximately 4,300 people by the end of 2024.",
+    "ICT, software, game development and engineering remain relevant career fields.",
+    "Universities offer competitive tuition scholarships and fee waivers.",
+    "Eligible graduates can apply for a two-year job-search or business-starting permit.",
+    "New PR requirements took effect in January 2026."
+  ],
+  "b2bOpportunities": [
+    "Partner with institutions offering English-taught technology programmes.",
+    "Promote university scholarships and tuition fee waivers.",
+    "Target applicants interested in ICT, software, cybersecurity and engineering.",
+    "Guide students towards programmes aligned with career goals.",
+    "Explain post-study residence options and eligibility.",
+    "Provide admission, accommodation and pre-departure support."
+  ],
+  "notes": "Industry figures refer to 2024–2025 data. Scholarships, employment and residence options depend on individual eligibility and current rules."
+},
 
     "faqs": [
       {
@@ -4276,6 +4276,523 @@
         },
         "demandLevel": "Medium",
         "notes": "Medical practitioners must meet Latvian professional registration and language requirements. Physicians generally need Latvian C1 proficiency to practise."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "greece",
+    "name": "Greece",
+    "region": "Europe",
+    "flag": "",
+    "image": "",
+    "banner": "",
+    "shortDescription": "Affordable EU degrees, English-taught programmes and one-year post-study residence option.",
+    "intakeOverview": "September (primary) and select February intakes",
+
+    "tuitionFeesOverview": "Indicative non-EU tuition: Bachelor's €5,000–15,000 and Master's €3,000–7,000/year. Fees vary by programme.",
+    "workRightOverview": "Up to 20 hours/week outside study hours.",
+    "postStudyOverview": "Eligible graduates may apply for a 12-month H.11 residence permit to seek employment or establish a business.",
+    "overview": "Greece offers English-taught programmes in shipping, tourism, business, engineering and other fields. Eligible graduates can apply for a one-year post-study residence permit. Tuition, living costs and employment opportunities vary by programme and location.",
+
+    "featured": true,
+
+    "tuitionFees": {
+      "public": {
+        "low": 3000,
+        "typical": 6000,
+        "high": 15000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Indicative non-EU range; varies by degree and programme."
+      },
+      "private": {
+        "low": 6000,
+        "typical": 9000,
+        "high": 15000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Planning estimate only; confirm directly with each institution."
+      }
+    },
+
+    "costOfLivingBreakdown": {
+      "description": "Approximately €700–1,200/month, depending on city and lifestyle.",
+      "underDescription": "Indicative estimates; confirm accommodation and living costs before applying."
+    },
+
+    "workRightsDuringAndAfterStudy": {
+      "duringStudy": {
+        "headline": "Work Rights During Study",
+        "opportunity": "Up to 20 hours/week during term, with wages around €5–9/hour.",
+        "summary": "International students may work up to 20 hours per week during the academic term, subject to applicable permit requirements. Part-time opportunities are available in hospitality, tourism, retail and selected technology or international business roles. Greek language skills can improve local employment opportunities.",
+        "rules": [
+          "Work limit: Up to 20 hours per week during the academic term.",
+          "Wages: Approximately €5–9/hour, or €400–700/month.",
+          "Shipping and tourism: Potential opportunities in English-speaking roles.",
+          "Hospitality and retail: Common part-time options, often requiring Greek.",
+          "Tax registration: Students need an AFM (Greek tax number) before starting paid work."
+        ]
+      },
+      "afterStudy": {
+        "headline": "Post-Study Work Rights",
+        "opportunity": "Eligible graduates may apply for a one-year H.11 residence permit to seek employment or establish a business.",
+        "summary": "Under Greece's 2024 reform, eligible international graduates may apply for a 12-month job-search residence permit before their student permit expires. After securing qualifying employment, they can transition to a work residence permit. EU long-term residence may be available after five years of continuous legal residence, subject to applicable requirements.",
+        "rules": [
+          "Job-search permit: Eligible graduates may apply for a 12-month residence permit to seek employment.",
+          "Application timing: Apply before the existing student residence permit expires.",
+          "Employment transition: Graduates securing qualifying employment may transition to a work residence permit.",
+          "Long-term residence: EU long-term residence may be available after five years of continuous legal residence, subject to eligibility.",
+          "Citizenship: Naturalisation may be possible after seven years of residence, subject to Greek language and integration requirements.",
+          "Employment conditions: Job eligibility depends on qualifications, employer requirements and applicable immigration rules.",
+          "Eligibility: Applicants must meet the applicable study completion, residence and immigration requirements."
+        ]
+      }
+    },
+
+    "intakesAndDeadlines": [
+      {
+        "intake": "Autumn",
+        "starts": "September",
+        "applicationWindow": "Varies by institution",
+        "notes": "Main intake; check programme deadlines."
+      },
+      {
+        "intake": "Spring",
+        "starts": "February",
+        "applicationWindow": "Varies by institution",
+        "notes": "Limited programmes; availability must be confirmed."
+      }
+    ],
+    "admissionRequirementsAndEligibility": {
+      "academic": [
+        "Recognised previous qualification relevant to the chosen programme.",
+        "Bachelor's and Master's entry requirements vary by institution.",
+        "Some programmes require specific subjects, grades or entrance tests."
+      ],
+      "language": [
+        "English requirements vary; IELTS, TOEFL or accepted alternatives may be required."
+      ],
+      "financial": [
+        "Proof of sufficient funds for tuition and living expenses."
+      ],
+      "other": [
+        "SOP, CV, recommendations or interview may be required.",
+        "Documents may need official translation, recognition or Apostille, depending on the application."
+      ],
+      "notes": "Always verify requirements with the selected university and programme."
+    },
+
+    "applicationProcessStepByStep": [
+      {
+        "step": 1,
+        "title": "Programme Selection",
+        "description": "Choose an eligible programme and check its entry requirements."
+      },
+      {
+        "step": 2,
+        "title": "Application",
+        "description": "Submit academic and required supporting documents."
+      },
+      {
+        "step": 3,
+        "title": "Admission",
+        "description": "Receive the offer and complete enrolment or tuition payment requirements."
+      },
+      {
+        "step": 4,
+        "title": "Prepare Visa Documents",
+        "description": "Arrange proof of funds, insurance and required legalised documents."
+      },
+      {
+        "step": 5,
+        "title": "National Visa Application",
+        "description": "Apply for the Type D student visa through the designated Greek visa application centre in Bangladesh."
+      },
+      {
+        "step": 6,
+        "title": "Arrival and Residence Permit",
+        "description": "Travel to Greece and complete the required student residence permit procedure."
+      }
+    ],
+    "popularCourses": [
+      "MSc Shipping and Maritime Business — Piraeus (global shipping hub).",
+      "MSc Computer Science and Data — AUEB, NKUA, Aristotle.",
+      "MSc Tourism and Hospitality Management — core Greek sector.",
+      "MSc Energy and Environmental Engineering — renewables and offshore.",
+      "MSc Business Administration and Finance — AUEB.",
+      "MSc Engineering (Mechanical, Electrical) — Patras, Aristotle, Crete."
+    ],
+
+    "scholarshipsAndFunding": {
+      "description": "Map eligibility at the shortlisting stage, not after the offer. The same student who looks expensive at headline tuition frequently becomes viable once one of these awards is secured.",
+      "overview": "Greek Government Scholarships (IKY), university merit awards, EU Erasmus+ mobility.",
+      "fundingOptions": [
+        {
+          "name": "IKY Greek State Scholarships",
+          "fundingAmount": "Tuition + stipend",
+          "details": "International students via the State Scholarships Foundation (IKY); annual.",
+          "eligibility": ""
+        },
+        {
+          "name": "University merit awards",
+          "fundingAmount": "10–30% tuition",
+          "details": "High-achieving applicants; varies by institution.",
+          "eligibility": ""
+        },
+        {
+          "name": "Erasmus+ mobility",
+          "fundingAmount": "€400–520/month for exchange",
+          "details": "Exchange students within the Erasmus programme.",
+          "eligibility": ""
+        },
+        {
+          "name": "Onassis Foundation scholarships",
+          "fundingAmount": "Full tuition + living",
+          "details": "Postgraduate research; highly competitive.",
+          "eligibility": ""
+        },
+        {
+          "name": "EU-funded research grants",
+          "fundingAmount": "Stipend + fees",
+          "details": "Research master's/PhD in EU-funded projects.",
+          "eligibility": ""
+        }
+      ]
+    },
+
+    "postStudyWorkAndPRPathway": {
+      "summary": "Eligible graduates may apply for a one-year H.11 residence permit to seek employment or establish a business related to their completed study level. Long-term residence and citizenship have separate requirements.",
+      "pathways": [
+        {
+          "name": "Job-search / Business Permit",
+          "description": "One-year H.11 residence permit.",
+          "eligibility": "Eligible graduates who meet the applicable requirements."
+        },
+        {
+          "name": "Work Residence Permit",
+          "description": "Residence based on qualifying employment.",
+          "eligibility": "Requires eligible employment and applicable authorisation."
+        },
+        {
+          "name": "EU Long-Term Residence",
+          "description": "Generally five years of qualifying legal residence.",
+          "eligibility": "Study periods generally count as half; other legal requirements apply."
+        },
+        {
+          "name": "Citizenship",
+          "description": "Generally seven years of qualifying residence.",
+          "eligibility": "Requires Greek language, integration and other legal conditions; student years do not count towards this period."
+        },
+        {
+          "name": "Schengen Travel",
+          "description": "Short stays up to 90 days within 180 days.",
+          "eligibility": "Valid residence permit and applicable entry conditions; no automatic work rights in other countries."
+        }
+      ],
+      "prNotes": "Residence permits and citizenship are not guaranteed. Confirm current eligibility and application rules with Greek authorities."
+    },
+    "challengesAndHowWeHelp": [
+      {
+        "challenge": "Choosing the right university",
+        "howWeHelp": "Help compare programs, entry requirements and study options."
+      },
+      {
+        "challenge": "Preparing application documents",
+        "howWeHelp": "Provide document checklists and application coordination."
+      },
+      {
+        "challenge": "Understanding visa requirements",
+        "howWeHelp": "Share current official guidance and help organize the required documents."
+      },
+      {
+        "challenge": "Planning the budget",
+        "howWeHelp": "Help students estimate tuition and living costs using institution-specific information."
+      }
+    ],
+
+    "whoThisDestinationSuitsBest": [
+      "Greece suits students interested in shipping, tourism, energy, business and English-taught European programmes, with a potential one-year post-study residence option."
+    ],
+
+    "currentTrendsAndB2BOpportunities": {
+      "description": "Greece offers growing opportunities in shipping, tourism, energy and other service industries. Its expanding range of English-taught programmes and one-year post-study job-search residence option make it an emerging choice for international students seeking European education and career opportunities.",
+      "trends": [
+        "Shipping and maritime activities remain important to Greece's economy, creating potential opportunities in logistics, port operations, maritime management and related fields.",
+        "Tourism and hospitality continue to support employment in hotels, travel services, food services and tourism management.",
+        "Renewable energy and energy transition projects are increasing the relevance of skills in engineering, energy management and environmental technology.",
+        "Greece is expanding its English-taught university programmes across business, engineering, IT, medicine, tourism and other disciplines.",
+        "Eligible non-EU graduates may apply for a residence permit of up to one year to seek employment or establish a business after completing their studies.",
+        "International students may work part-time during their studies, subject to applicable work-permit and employment conditions.",
+        "Career opportunities depend on qualifications, Greek language ability, employer requirements and current labour-market demand."
+      ],
+      "b2bOpportunities": [
+        "Build partnerships with Greek universities offering English-taught Bachelor's and Master's programmes.",
+        "Promote programmes in shipping, maritime management, logistics and port operations.",
+        "Target students interested in tourism, hospitality and international business.",
+        "Develop recruitment channels for engineering, renewable energy and environmental science programmes.",
+        "Promote English-taught programmes in IT, business, medicine and other available disciplines.",
+        "Guide students on part-time work rules and realistic employment expectations during their studies.",
+        "Explain the one-year post-study job-search residence option and its eligibility requirements.",
+        "Support students with university applications, documentation, visa guidance and pre-departure preparation."
+      ],
+      "notes": "Greece provides eligible graduates with an option to apply for a one-year residence permit to seek employment or establish a business after completing their studies. Approval and eligibility depend on applicable immigration requirements. Employment in shipping, tourism and energy is not guaranteed, and Greek language skills may be important for many roles. English-taught programme availability varies by university and intake. B2B opportunities are strategic recommendations, not confirmed recruitment or job-placement guarantees."
+    },
+
+    "faqs": [
+      {
+        "question": "Is Greece affordable for international students?",
+        "answer": "Costs vary by programme and city. Indicative living expenses are around €700–1,200/month."
+      },
+      {
+        "question": "What sectors offer career opportunities?",
+        "answer": "Shipping, tourism, hospitality, energy, IT and business offer potential opportunities."
+      },
+      {
+        "question": "Can graduates stay after studying?",
+        "answer": "Eligible graduates may apply for a one-year H.11 residence permit to seek employment or establish a business."
+      },
+      {
+        "question": "Can students work during studies?",
+        "answer": "Yes. Non-EU students may work part-time up to 20 hours/week outside study hours."
+      },
+      {
+        "question": "Do I need Greek to study?",
+        "answer": "Not necessarily for English-taught programmes, but Greek can improve local employment opportunities."
+      },
+      {
+        "question": "How much tuition should I budget?",
+        "answer": "Indicative non-EU tuition is €5,000–15,000/year for Bachelor's and €3,000–7,000/year for Master's programmes."
+      },
+      {
+        "question": "Can I obtain long-term residence?",
+        "answer": "Potentially, after five years of qualifying legal residence and meeting the applicable requirements. Study periods generally count as half."
+      }
+    ],
+    "completeBrief": [
+      "Greece offers English-taught programmes in shipping, tourism, business, engineering and other fields. Indicative non-EU tuition is €5,000–15,000/year for Bachelor's and €3,000–7,000/year for Master's programmes.",
+      "Living costs are estimated at €700–1,200/month, depending on location and lifestyle.",
+      "Eligible graduates may apply for a one-year H.11 residence permit to seek employment or establish a business, subject to immigration requirements.",
+      "For partners, position Greece around its maritime, tourism and energy sectors, programme options and post-study pathway. Verify fees, English-taught status and employment prospects before recruitment."
+    ],
+    "fullCostBreakdown": [
+      {
+        "costItem": "Tuition (non-EU, programme-dependent)",
+        "low": 3000,
+        "typical": 6000,
+        "high": 15000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": "Indicative range across Bachelor's and Master's programmes."
+      },
+      {
+        "costItem": "Tuition (private / international)",
+        "low": 6000,
+        "typical": 8000,
+        "high": 12000,
+        "currency": "EUR",
+        "period": "year",
+        "notes": ""
+      },
+      {
+        "costItem": "Rent (shared, Athens)",
+        "low": 250,
+        "typical": 400,
+        "high": 650,
+        "currency": "EUR",
+        "period": "month",
+        "notes": "Indicative shared rent; varies by area."
+      },
+      {
+        "costItem": "Food and household",
+        "low": 180,
+        "typical": 250,
+        "high": 330,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Transport",
+        "low": 15,
+        "typical": 25,
+        "high": 40,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Health Insurance",
+        "low": 25,
+        "typical": 40,
+        "high": 60,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      },
+      {
+        "costItem": "Monthly total (excl. tuition)",
+        "low": 470,
+        "typical": 715,
+        "high": 1080,
+        "currency": "EUR",
+        "period": "month",
+        "notes": ""
+      }
+    ],
+
+    "prosAndCons": {
+      "advantages": [
+        "English-taught programmes across several disciplines.",
+        "One-year post-study job-search residence option for eligible graduates.",
+        "Strong shipping, maritime and tourism industries.",
+        "Part-time work opportunities during studies.",
+        "Schengen short-stay travel for eligible residents."
+      ],
+      "tradeOffsToDisclose": [
+        "Limited international brand recognition.",
+        "Greek is needed for most local employment outside shipping and tourism.",
+        "Administrative processing can be slow.",
+        "English-taught programme choice is still narrower than in Western Europe.",
+        "Smaller job market; networking matters."
+      ]
+    },
+
+    "documentChecklist": [
+      "University admission confirmation",
+      "Valid passport and required copies",
+      "Academic certificates and transcripts",
+      "Official translations and legalisation/Apostille where required",
+      "Proof of sufficient financial resources",
+      "Health insurance",
+      "National Type D visa application documents",
+      "Police clearance and photographs, where required"
+    ],
+
+    "partnerOperatingNotes": [
+      "Promote Greece through its shipping, tourism, energy and English-taught programmes.",
+      "Verify tuition, programme language and admission requirements.",
+      "Explain the 20-hour weekly student work limit.",
+      "Present the one-year H.11 graduate permit with its eligibility conditions.",
+      "Avoid promising jobs, permanent residence or guaranteed scholarships."
+    ],
+    "practicalTips": [
+      "Shipping and maritime programmes in Piraeus have the strongest employment links.",
+      "Thessaloniki, Patras and Crete cost significantly less than Athens.",
+      "Keep the residence-permit receipt with you; it is your legal status while the card is processed.",
+      "Verify the English-taught status of each module before applying.",
+      "Open a Greek bank account early; required for salary and permit registration.",
+      "Apply for the AFM (tax number) on arrival — required for work and banking."
+    ],
+
+    "accommodation": {
+      "options": [
+        {
+          "type": "University residence",
+          "costRange": {
+            "low": 200,
+            "high": 400,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "Limited places, apply early.",
+          "bestFor": "Students wanting cheapest option."
+        },
+        {
+          "type": "Private Shared apartment",
+          "costRange": {
+            "low": 250,
+            "high": 550,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "Found on Spitogatos, XE and Facebook groups.",
+          "bestFor": "Budget-conscious students looking to share living expenses."
+        },
+        {
+          "type": "Private studio",
+          "costRange": {
+            "low": 450,
+            "high": 800,
+            "currency": "EUR",
+            "period": "month"
+          },
+          "details": "in central Athens",
+          "bestFor": "Students preferring complete privacy."
+        }
+      ],
+      "generalTips": [
+        "Thessaloniki, Patras and Crete cost significantly less than Athens.",
+        "Sign a registered lease — required for the residence permit address.",
+        "Athens central areas are pricier; suburbs and student areas are cheaper."
+      ]
+    },
+
+    "partTimeWorkRulesOpportunitiesAndEarnings": {
+      "description": "Students may work 20 hours/week during term with the appropriate permits. Wages run €5–9/hour, with hospitality, tourism, retail and some tech roles available. Greek helps considerably for local employment; English-only roles exist mainly in shipping, tourism and international business.",
+      "rules": [
+        "Allowance: 20 hours/week during term.",
+        "Wages: €5–9/hour; €400–700/month typical.",
+        "Shipping and tourism: strongest English-only roles.",
+        "Hospitality and retail: common, often Greek-required.",
+        "AFM (tax number) required before starting any paid work."
+      ]
+    },
+    "careerOpportunitiesAndSalaryRanges": [
+      {
+        "field": "Shipping / Maritime",
+        "typicalStartingSalary": {
+          "low": 24000,
+          "high": 34000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "Piraeus global shipping hub"
+      },
+      {
+        "field": "IT / Software",
+        "typicalStartingSalary": {
+          "low": 20000,
+          "high": 30000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium-high",
+        "notes": "Growing tech sector"
+      },
+      {
+        "field": "Tourism / Hospitality",
+        "typicalStartingSalary": {
+          "low": 18000,
+          "high": 26000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "High",
+        "notes": "Core Greek sector"
+      },
+      {
+        "field": "Energy / Renewables",
+        "typicalStartingSalary": {
+          "low": 22000,
+          "high": 30000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Growing",
+        "notes": "Offshore and solar"
+      },
+      {
+        "field": "Business / Finance",
+        "typicalStartingSalary": {
+          "low": 22000,
+          "high": 30000,
+          "currency": "EUR",
+          "period": "year"
+        },
+        "demandLevel": "Medium",
+        "notes": "Athens business centre"
       }
     ]
   }

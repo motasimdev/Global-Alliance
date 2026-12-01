@@ -20,7 +20,7 @@ const Destination_Details_SuitsBest = ({ destination }) => {
         <Container>
           <div
             ref={ref}
-            className="relative hover:shadow-xl hover:border-l hover:border-r hover:border-b hover:border-secondary/50 transition duration-200"
+            className="relative hover:shadow-xl border-l border-r border-transparent hover:border-l hover:border-r hover:border-b hover:border-secondary/50 transition duration-200"
           >
             <div className="absolute -top-14 md:-top-12 lg:-top-16 left-1/2 -translate-x-1/2 w-full text-center z-30">
               <p
