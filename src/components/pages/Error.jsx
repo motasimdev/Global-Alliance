@@ -1,17 +1,31 @@
 import React from "react";
-import error from "/src/assets/error/404 error.svg";
+import { Link } from "react-router";
+import error from "/src/assets/error/404 error2.svg";
 import Container from "../Container";
+import Breadcrumb from "../layouts/Breadcrumb";
 
 const Error = () => {
+  const breadcrumbItems = [
+    { to: "/", label: "Home" },
+    { to: "", label: "Page Not Found" },
+  ];
+
   return (
     <>
+      <Breadcrumb items={breadcrumbItems} />
       <section className="pt-10 md:pt-0">
         <Container>
           <div className="md:flex items-center">
             <div className="md:w-[50%]">
               <div className="text-center ">
-                <h1 className="text-6xl md:text-7xl lg:text-9xl font-bold text-secondary">Oops!</h1>
-                <h3 className="text-4xl md:text-5xl lg:text-6xl font-bold text-secondary">Page Not Found..</h3>
+                <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-secondary">Oops!</h1>
+                <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold text-secondary">Page Not Found..</h3>
+                <Link
+                  to="/"
+                  className="inline-block mt-8 px-6 py-3 text-sm md:text-base font-semibold text-white bg-primary rounded-xl hover:bg-primary/90 transition-colors duration-200"
+                >
+                  Go to Homepage
+                </Link>
               </div>
             </div>
             <div className="md:w-[50%]">

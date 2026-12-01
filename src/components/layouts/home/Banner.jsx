@@ -1,8 +1,8 @@
 import { useInView } from "../../../hooks/useInView";
 import Container from "../../Container";
-import Select from "react-select";
 import { PiGraduationCapFill } from "react-icons/pi";
 import P18 from "../../P18";
+import map from "/src/assets/home/map.webp";
 
 import Marquee from "react-fast-marquee";
 import CountUp from "react-countup";
@@ -26,22 +26,19 @@ const Banner = () => {
   const [ref6, inView6] = useInView(observerOptions);
   //counter up
 
-const university_logo = Object.entries(
-  import.meta.glob(
-    "/src/assets/university-logos/*.{png,jpg,jpeg,svg,webp}",
-    {
+  const university_logo = Object.entries(
+    import.meta.glob("/src/assets/university-logos/*.{png,jpg,jpeg,svg,webp}", {
       eager: true,
       import: "default",
-    },
-  ),
-).map(([path, logo]) => ({
-  name: path
-    .split("/")
-    .pop()
-    .replace(/\.[^/.]+$/, "")
-    .toUpperCase(),
-  logo,
-}));
+    }),
+  ).map(([path, logo]) => ({
+    name: path
+      .split("/")
+      .pop()
+      .replace(/\.[^/.]+$/, "")
+      .toUpperCase(),
+    logo,
+  }));
   return (
     <>
       <section className="relative bg-linear-to-b from-white to-[#e6e6ec] pt-10 pb-5 md:pb-20 lg:pt-15 lg:pb-30">
@@ -142,9 +139,7 @@ const university_logo = Object.entries(
                       className="w-full h-54 md:h-30 lg:h-40"
                     >
                       <img
-                        src={
-                          "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_800/v1794330223/map.png"
-                        }
+                        src={map}
                         alt="map"
                         className="w-full h-full rounded-xl"
                         loading="eager"
@@ -194,7 +189,7 @@ const university_logo = Object.entries(
                         ? `reveal 700ms ease-out 0ms both`
                         : "none",
                     }}
-                    className="bg-[url(/src/assets/home/oldest-university.jpg)] bg-cover bg-center rounded-xl h-76 md:h-42 lg:h-56 flex flex-col justify-end"
+                    className="bg-[url(/src/assets/home/oldest-university.webp)] bg-cover bg-center rounded-xl h-76 md:h-42 lg:h-56 flex flex-col justify-end"
                   >
                     <div className="w-full rounded-b-xl px-2 py-3 md:py-0 lg:py-3 bg-[#00000081]">
                       <p className="text-base md:text-xs lg:text-sm text-white">

@@ -2889,36 +2889,36 @@
     },
 
     "postStudyWorkAndPRPathway": {
-  "summary": "Eligible graduates can apply for a two-year job-search or business permit, with separate pathways to employment-based and permanent residence.",
-  "pathways": [
-    {
-      "name": "Job-search / Business-starting Permit",
-      "description": "Up to 2 years to seek employment or start a business.",
-      "eligibility": "Applicants must have completed a degree in Finland, held a study residence permit and have sufficient funds. Apply within 5 years after the student permit expires."
+      "summary": "Eligible graduates can apply for a two-year job-search or business permit, with separate pathways to employment-based and permanent residence.",
+      "pathways": [
+        {
+          "name": "Job-search / Business-starting Permit",
+          "description": "Up to 2 years to seek employment or start a business.",
+          "eligibility": "Applicants must have completed a degree in Finland, held a study residence permit and have sufficient funds. Apply within 5 years after the student permit expires."
+        },
+        {
+          "name": "Residence Permit Based on a Degree Completed in Finland",
+          "description": "A work-based permit for eligible graduates with qualifying employment, potentially up to 4 years.",
+          "eligibility": "Applicants need a qualifying Finnish degree and an employment contract or binding job offer."
+        },
+        {
+          "name": "Permanent Residence – General Pathway",
+          "description": "PR may be available after 6 years of continuous qualifying residence.",
+          "eligibility": "Generally requires 6 years' residence, 2 years' Finnish work history and B1-level Finnish or Swedish."
+        },
+        {
+          "name": "Permanent Residence – Finnish Higher Education Degree Pathway",
+          "description": "Eligible Finnish higher education graduates may apply without the usual residence-period requirement.",
+          "eligibility": "Requires a qualifying Finnish degree, A2-level Finnish or Swedish (or accepted equivalent) and other applicable conditions."
+        },
+        {
+          "name": "Specialist Residence Permit",
+          "description": "A work-based permit for highly qualified professionals.",
+          "eligibility": "Applicants need qualifying specialist employment, the required salary and relevant qualifications or expertise."
+        }
+      ],
+      "prNotes": "The two-year job-search permit may be used in up to three periods. PR requirements changed on 8 January 2026; eligibility depends on the applicable pathway."
     },
-    {
-      "name": "Residence Permit Based on a Degree Completed in Finland",
-      "description": "A work-based permit for eligible graduates with qualifying employment, potentially up to 4 years.",
-      "eligibility": "Applicants need a qualifying Finnish degree and an employment contract or binding job offer."
-    },
-    {
-      "name": "Permanent Residence – General Pathway",
-      "description": "PR may be available after 6 years of continuous qualifying residence.",
-      "eligibility": "Generally requires 6 years' residence, 2 years' Finnish work history and B1-level Finnish or Swedish."
-    },
-    {
-      "name": "Permanent Residence – Finnish Higher Education Degree Pathway",
-      "description": "Eligible Finnish higher education graduates may apply without the usual residence-period requirement.",
-      "eligibility": "Requires a qualifying Finnish degree, A2-level Finnish or Swedish (or accepted equivalent) and other applicable conditions."
-    },
-    {
-      "name": "Specialist Residence Permit",
-      "description": "A work-based permit for highly qualified professionals.",
-      "eligibility": "Applicants need qualifying specialist employment, the required salary and relevant qualifications or expertise."
-    }
-  ],
-  "prNotes": "The two-year job-search permit may be used in up to three periods. PR requirements changed on 8 January 2026; eligibility depends on the applicable pathway."
-},
 
     "challengesAndHowWeHelp": [
       {
@@ -2944,25 +2944,25 @@
     ],
 
     "currentTrendsAndB2BOpportunities": {
-  "description": "Finland offers opportunities in ICT, software development, engineering and game development. University scholarships and a two-year post-study permit add to its appeal for international students.",
-  "trends": [
-    "Finland expects demand for around 140,000 new skilled professionals over the next decade.",
-    "The gaming industry employed approximately 4,300 people by the end of 2024.",
-    "ICT, software, game development and engineering remain relevant career fields.",
-    "Universities offer competitive tuition scholarships and fee waivers.",
-    "Eligible graduates can apply for a two-year job-search or business-starting permit.",
-    "New PR requirements took effect in January 2026."
-  ],
-  "b2bOpportunities": [
-    "Partner with institutions offering English-taught technology programmes.",
-    "Promote university scholarships and tuition fee waivers.",
-    "Target applicants interested in ICT, software, cybersecurity and engineering.",
-    "Guide students towards programmes aligned with career goals.",
-    "Explain post-study residence options and eligibility.",
-    "Provide admission, accommodation and pre-departure support."
-  ],
-  "notes": "Industry figures refer to 2024–2025 data. Scholarships, employment and residence options depend on individual eligibility and current rules."
-},
+      "description": "Finland offers opportunities in ICT, software development, engineering and game development. University scholarships and a two-year post-study permit add to its appeal for international students.",
+      "trends": [
+        "Finland expects demand for around 140,000 new skilled professionals over the next decade.",
+        "The gaming industry employed approximately 4,300 people by the end of 2024.",
+        "ICT, software, game development and engineering remain relevant career fields.",
+        "Universities offer competitive tuition scholarships and fee waivers.",
+        "Eligible graduates can apply for a two-year job-search or business-starting permit.",
+        "New PR requirements took effect in January 2026."
+      ],
+      "b2bOpportunities": [
+        "Partner with institutions offering English-taught technology programmes.",
+        "Promote university scholarships and tuition fee waivers.",
+        "Target applicants interested in ICT, software, cybersecurity and engineering.",
+        "Guide students towards programmes aligned with career goals.",
+        "Explain post-study residence options and eligibility.",
+        "Provide admission, accommodation and pre-departure support."
+      ],
+      "notes": "Industry figures refer to 2024–2025 data. Scholarships, employment and residence options depend on individual eligibility and current rules."
+    },
 
     "faqs": [
       {
@@ -3250,8 +3250,8 @@
     "shortDescription": "English-speaking EU island offering study opportunities in iGaming, fintech, hospitality and finance.",
     "intakeOverview": "October, February, and select rolling intakes",
     "tuitionFeesOverview": "€6,000–14,000 / year for non-EU students depending on institution and programme.",
-    "workRightOverview": "Eligible non-EU students may work up to 20 hours/week with the required employment authorisation. Eligible graduates may apply for a non-renewable post-study residence authorisation of up to 9 months.",
-    "postStudyOverview": "Eligible graduates may apply for a post-study residence authorisation of up to 9 months to seek employment or establish a related business. Employment-based residence and long-term residence require separate applications and eligibility conditions.",
+    "workRightOverview": "Eligible non-EU students may work up to 20 hours/week with Jobsplus authorisation. Eligible graduates may apply for a non-renewable 9-month post-study permit.",
+    "postStudyOverview": "Eligible graduates may apply for a 9-month permit to seek work or start a related business. Employment and long-term residence require separate permits.",
     "overview": "Malta is a compact, English-speaking EU member state offering international students access to English-taught higher education programmes. Its economy includes established iGaming, financial services, fintech, hospitality and maritime sectors, which may offer career opportunities to suitably qualified graduates. Eligible students can work part-time under the applicable employment conditions, while qualifying graduates may apply for a post-study residence authorisation of up to nine months. Long-term residence is subject to separate qualifying residence, financial, accommodation and integration requirements.",
     "featured": true,
 
@@ -3275,36 +3275,36 @@
     },
 
     "costOfLivingBreakdown": {
-      "description": "Approximately €621–1,345 / month based on the listed accommodation, food, transport and insurance estimates. Actual expenses vary by location, accommodation type and lifestyle.",
+      "description": "Estimated living cost: €621–1,345/month. Actual expenses vary by location and lifestyle.",
       "underDescription": "Use these figures as indicative planning estimates. Students should confirm current accommodation and living costs before applying."
     },
 
     "workRightsDuringAndAfterStudy": {
       "duringStudy": {
         "headline": "Work Rights During Study",
-        "opportunity": "Up to 20 hours/week with an Employment Licence issued by Jobsplus.",
-        "summary": "International students from non-EU countries holding a valid study residence permit may work part-time in Malta for up to 20 hours per week, subject to the applicable conditions and an Employment Licence issued by Jobsplus. Students enrolled in recognised higher education programmes at MQF Level 5 or above may generally access part-time employment from their first year of study. Students attending lower-level courses may face a 12-week waiting period and additional labour market test requirements.",
+        "opportunity": "Up to 20 hours/week with a Jobsplus Employment Licence.",
+        "summary": "Eligible non-EU students may work up to 20 hours/week with Jobsplus authorisation. MQF Level 5+ students may qualify from their first year.",
         "rules": [
-          "Work allowance: A maximum of 20 hours per week, subject to the conditions of the student's permit and employment licence.",
-          "Employment Licence: Students must obtain an Employment Licence from Jobsplus before starting paid employment.",
-          "Higher education students: Eligible students enrolled in recognised MQF Level 5 or higher programmes may work during their first year of study, subject to the required authorisation.",
-          "Lower-level courses: Students taking courses below MQF Level 5 that exceed 90 days may generally work after 12 weeks of study, subject to a labour market test and the applicable employment authorisation.",
-          "Study commitment: Students must continue to meet their course attendance and academic requirements while working part-time.",
-          "Employment conditions: The work authorisation is subject to the approved employment conditions and does not provide unrestricted access to the Maltese labour market."
+          "Work limit: Maximum 20 hours/week.",
+          "Authorisation: Jobsplus Employment Licence is required.",
+          "MQF Level 5+: Eligible students may work from their first year.",
+          "Below MQF Level 5: Generally requires 12 weeks of study and a labour market test.",
+          "Study commitment: Attendance and academic requirements must be maintained.",
+          "Work rights: Limited to approved employment conditions."
         ]
       },
       "afterStudy": {
         "headline": "Post-Study Work Rights",
-        "opportunity": "Up to 9 months to seek employment or set up a business after successfully completing an eligible course in Malta.",
-        "summary": "International students who successfully complete an eligible course in Malta may apply to Identità for a non-renewable residence authorisation of up to nine months to seek employment or establish a business related to their field of study. This authorisation does not automatically grant unrestricted full-time work rights. Graduates who secure qualifying employment must obtain the appropriate employment-based residence permit, usually through the Single Permit process. Long-term residence is a separate pathway subject to legal residence, financial, accommodation and integration requirements.",
+        "opportunity": "Up to 9 months to seek employment or start a related business.",
+        "summary": "Eligible graduates may apply for a non-renewable 9-month residence authorisation. Qualifying employment requires a separate work permit.",
         "rules": [
-          "Post-study period: Eligible graduates may apply for a residence authorisation of up to 9 months to seek employment or establish a business.",
-          "Eligibility: Applicants must successfully complete their studies in Malta and meet the applicable requirements for the post-study authorisation.",
-          "Validity: The post-study authorisation is non-renewable and cannot exceed 9 months.",
-          "Work rights: The post-study authorisation does not automatically provide unrestricted employment rights or remove the requirement for appropriate work authorisation.",
-          "Employment transition: Graduates who secure qualifying employment must apply for the appropriate employment-based residence permit, such as a Single Permit, before starting work under that employment arrangement.",
-          "Long-term residence: Eligible third-country nationals may apply for long-term resident status after meeting the applicable 5-year qualifying legal residence requirement, along with financial, accommodation and integration conditions.",
-          "Student residence limitation: Time spent in Malta under a student residence permit is not counted towards the 5-year long-term residence requirement under Identità's current guidance."
+          "Duration: Up to 9 months, non-renewable.",
+          "Eligibility: Successful completion of an eligible course in Malta.",
+          "Purpose: Seek employment or establish a related business.",
+          "Work rights: Full-time employment requires appropriate authorisation.",
+          "Employment: Qualifying graduates may apply for a Single Permit.",
+          "Long-term residence: Requires 5 years of qualifying legal residence and other conditions.",
+          "Student years: Student residence periods do not count towards the 5-year requirement."
         ]
       }
     },
@@ -3419,30 +3419,30 @@
     },
 
     "postStudyWorkAndPRPathway": {
-      "summary": "Eligible international graduates who successfully complete an MQF Level 5 or higher course in Malta may apply for a non-renewable residence authorisation of up to 9 months to seek employment or establish a business related to their studies. Graduates who secure qualifying employment must obtain the appropriate employment-based residence permit. Long-term residence may be available after meeting the qualifying legal residence and other eligibility requirements.",
+      "summary": "Eligible graduates may apply for a 9-month post-study permit. Employment and long-term residence require separate applications and eligibility.",
       "pathways": [
         {
           "name": "Post-Study Job-Search Residence",
-          "description": "Eligible graduates may apply to remain in Malta for up to 9 months after successfully completing their studies to seek employment or establish a business related to their course.",
-          "eligibility": "Applicants must have held a valid student residence permit, successfully completed an eligible MQF Level 5 or higher course and apply while their current residence permission is still valid. The authorisation is non-renewable."
+          "description": "Up to 9 months to seek employment or start a related business.",
+          "eligibility": "Requires a valid student residence permit, successful completion of an eligible MQF Level 5+ course and application before current permission expires."
         },
         {
           "name": "Employment-Based Residence Permit",
-          "description": "Graduates who secure qualifying employment may apply for an employment-based residence permit, commonly through Malta's Single Permit system.",
-          "eligibility": "Applicants generally need a confirmed job offer from a Maltese employer. The employer must submit the required application, and the applicant must meet the applicable employment and residence conditions. Employment may only begin after the required authorisation is issued."
+          "description": "A Single Permit for graduates with qualifying employment.",
+          "eligibility": "Requires a confirmed job offer, employer application and relevant work and residence authorisation."
         },
         {
           "name": "Long-Term Residence",
-          "description": "Eligible third-country nationals may apply for long-term resident status after completing 5 years of qualifying continuous legal residence in Malta.",
-          "eligibility": "Applicants must meet the qualifying residence requirement, demonstrate stable and regular financial resources, have suitable accommodation and fulfil the required integration measures. Student residence permit periods do not count towards the 5-year requirement."
+          "description": "May be available after 5 years of qualifying continuous legal residence.",
+          "eligibility": "Requires qualifying residence, stable income, suitable accommodation and integration requirements. Student years are excluded."
         },
         {
           "name": "Schengen Short-Stay Travel",
-          "description": "Holders of a valid Maltese residence permit and passport may generally travel to other Schengen countries for short stays of up to 90 days within any 180-day period.",
-          "eligibility": "Travellers must meet the applicable entry conditions and comply with the 90/180-day rule. A Maltese residence permit does not grant the right to work or settle in another Schengen country."
+          "description": "Travel to other Schengen countries for up to 90 days within any 180-day period.",
+          "eligibility": "Requires a valid Maltese residence permit and passport. It does not grant work or settlement rights elsewhere."
         }
       ],
-      "prNotes": "Malta's long-term residence status is separate from temporary student and employment residence permits. Time spent in Malta under a student residence permit does not count towards the 5-year qualifying residence requirement. Applicants must demonstrate stable and regular financial resources, suitable accommodation and fulfil the applicable integration requirements. These currently include completion of the 100-hour I Belong Cultural Orientation Course with at least 75% in the final examination, as well as a separate Maltese language examination at MQF Level 2 with at least 65%. Long-term residence is not automatic after graduation or simply because a graduate obtains employment."
+      "prNotes": "Student residence years do not count towards Malta's 5-year long-term residence requirement; income, accommodation and integration conditions also apply."
     },
 
     "challengesAndHowWeHelp": [
@@ -3469,25 +3469,23 @@
     ],
 
     "currentTrendsAndB2BOpportunities": {
-      "description": "Malta offers international graduates career opportunities in iGaming, fintech and hospitality, supported by its English-speaking environment and position within the European Union. These sectors continue to attract international talent, making Malta an attractive niche destination for students seeking industry-oriented education and employment opportunities. Its graduate residency and permanent residence options may provide an additional advantage for eligible graduates who secure qualifying employment and meet the relevant immigration requirements.",
+      "description": "Malta offers opportunities in iGaming, fintech and hospitality, supported by its English-speaking environment and EU location. Eligible graduates may also access post-study residence options.",
       "trends": [
-        "Malta's iGaming industry remains an important part of its economy, creating opportunities in software development, digital marketing, customer support, compliance and related technology roles.",
-        "The fintech and financial services sectors continue to develop, increasing opportunities in financial technology, digital payments, compliance, business analytics and technology-related positions.",
-        "Hospitality and tourism remain significant employment sectors, with opportunities in hotel management, tourism operations, food services and customer-facing roles.",
-        "Malta's English-speaking environment and EU membership make it an accessible destination for international students seeking English-taught education and European career exposure.",
-        "International graduates with qualifying employment may benefit from specific residence and permanent residence pathways, subject to the applicable employment, income, residence and eligibility requirements.",
-        "Malta's combination of iGaming, fintech and hospitality opportunities creates a specialised study-to-employment pathway for international students interested in business, technology, finance and tourism-related careers."
+        "iGaming creates opportunities in software, marketing, support and compliance.",
+        "Fintech offers roles in digital payments, finance and business analytics.",
+        "Hospitality and tourism remain major employment sectors.",
+        "English-taught education and EU exposure attract international students.",
+        "Eligible graduates may access employment and residence pathways."
       ],
       "b2bOpportunities": [
-        "Build partnerships with Maltese universities and educational institutions offering English-taught programmes in business, finance, information technology, hospitality and tourism.",
-        "Develop specialised student recruitment channels for iGaming-related fields, including software development, cybersecurity, digital marketing and business management.",
-        "Promote fintech and financial services programmes to Bangladeshi applicants interested in financial technology, accounting, banking, compliance and business analytics.",
-        "Target students interested in hospitality, hotel management and tourism programmes by highlighting Malta's established tourism and service industries.",
-        "Provide career-oriented programme selection guidance by connecting students' academic backgrounds with relevant industry sectors and potential employment opportunities.",
-        "Educate prospective students about Malta's graduate employment and permanent residence options, ensuring that all pathways are explained according to current eligibility requirements.",
-        "Strengthen post-admission support through residence permit guidance, accommodation arrangements, financial planning and pre-departure preparation."
+        "Partner with institutions offering English-taught programmes.",
+        "Recruit students for IT, iGaming, fintech and cybersecurity courses.",
+        "Promote finance, business and accounting programmes.",
+        "Target hospitality and tourism students.",
+        "Guide students on programme selection and career options.",
+        "Provide admission, visa and pre-departure support."
       ],
-      "notes": "The iGaming, fintech and hospitality sectors are identified as key areas of potential employment and industry relevance in Malta. Specific hiring demand, vacancy numbers and graduate employment outcomes should be verified against current industry and labour-market information. Permanent residence and other residency pathways are subject to the applicable Maltese immigration rules and individual eligibility requirements; qualifying employment does not automatically guarantee permanent residence. B2B opportunities are strategic recommendations based on Malta's sector profile, not confirmed recruitment-demand statistics."
+      "notes": "Industry opportunities and residence pathways depend on current market conditions and individual eligibility."
     },
 
     "faqs": [
@@ -3677,15 +3675,14 @@
     },
 
     "partTimeWorkRulesOpportunitiesAndEarnings": {
-      "description": "Eligible non-EU students enrolled in recognised full-time higher education programmes at MQF Level 5 or above may work up to 20 hours per week from their first year of study, subject to obtaining the required Employment Licence from Jobsplus. Employment opportunities may include hospitality, retail, iGaming support and selected business or technology roles. Wages vary by role, experience and employer.",
+      "description": "Eligible non-EU students in MQF Level 5+ programmes may work up to 20 hours/week with Jobsplus authorisation. Opportunities include hospitality, retail, iGaming and technology.",
       "rules": [
-        "Allowance: Up to 20 hours/week for eligible students, subject to the applicable conditions.",
-        "Employment Licence: The employer must obtain the required authorisation from Jobsplus before the student starts working.",
-        "Higher education students: Eligible students enrolled in recognised MQF Level 5 or higher programmes may access part-time employment from their first year.",
-        "Wages: Indicative estimates of €7–12/hour; actual rates depend on the job and employer.",
-        "Gaming and fintech: Potential opportunities in customer support, compliance, technology and related roles.",
-        "Hospitality and retail: Opportunities may be available, including seasonal positions.",
-        "Financial planning: Students should not rely on part-time earnings as their primary source of tuition or living-cost funding."
+        "Work limit: Up to 20 hours/week.",
+        "Authorisation: Jobsplus Employment Licence required before starting work.",
+        "Eligibility: MQF Level 5+ students may qualify from their first year.",
+        "Wages: Indicative €7–12/hour, depending on the role.",
+        "Opportunities: Hospitality, retail, gaming and fintech sectors.",
+        "Financial planning: Part-time income should not be the primary funding source."
       ]
     },
 
@@ -3757,9 +3754,9 @@
     "banner": "",
     "shortDescription": "Affordable European study options, English-taught programmes and opportunities in IT, engineering and business.",
     "intakeOverview": "September (primary) and February",
-    "tuitionFeesOverview": "Tuition fees vary by university and programme. Indicative annual costs include €1,800–3,800 for Computer Science, €2,700–3,500 for Engineering, €2,000–6,000 for Business and €8,000–15,000 for Medicine.",
-    "workRightOverview": "Full-time Bachelor's students may generally work up to 20 hours/week during studies and 40 hours/week during holidays. Master's and doctoral students have broader work rights. Post-study residence options are available subject to eligibility.",
-    "postStudyOverview": "Eligible graduates may receive an additional residence period to seek employment after graduation. Long-term residence requires five years of qualifying legal residence, with only half of the study period counted.",
+    "tuitionFeesOverview": "Annual tuition: €1,800–3,800 for Computer Science, €2,700–3,500 for Engineering, €2,000–6,000 for Business and €8,000–15,000 for Medicine.",
+    "workRightOverview": "Bachelor's students may work 20 hours/week during term and 40 hours during holidays. Master's and PhD students generally have broader work rights.",
+    "postStudyOverview": "Eligible graduates may receive additional time to seek employment. PR generally requires 5 years of qualifying residence, with half of study time counted.",
     "overview": "Latvia is a Baltic country and a member of the European Union, offering international students English-taught programmes in information technology, engineering, business, medicine and other disciplines. Tuition fees and living expenses can be comparatively affordable depending on the institution and programme. Eligible students may work during their studies, while graduates may have additional residence options to seek employment. Latvia's Schengen membership also allows eligible short-stay travel within the Schengen Area. Long-term residence is subject to specific legal residence, financial and Latvian language requirements.",
     "featured": true,
 
@@ -3790,33 +3787,31 @@
     "workRightsDuringAndAfterStudy": {
       "duringStudy": {
         "headline": "Work Rights During Study",
-        "opportunity": "Up to 20 hours/week for full-time Bachelor's students, while full-time Master's and PhD students generally have unrestricted work-hour rights.",
-        "summary": "International students holding the appropriate Latvian study visa or residence permit may work during their studies, subject to the conditions applicable to their study level. Full-time Bachelor's students may generally work up to 20 hours per week during the academic term and up to 40 hours per week during study holidays. Full-time Master's and doctoral students generally have broader employment rights and may work without the same weekly hour restriction. Students must continue to meet their academic and residence permit requirements while working.",
+        "opportunity": "Bachelor's: 20 hours/week during term; Master's and PhD: broader work rights.",
+        "summary": "Bachelor's students may work 20 hours/week during term and 40 hours during holidays. Master's and PhD students generally have broader work rights.",
         "rules": [
-          "Bachelor's students: Full-time Bachelor's students may work up to 20 hours per week during the academic term.",
-          "Study holidays: Bachelor's students may generally work full-time, up to 40 hours per week, during official study breaks.",
-          "Master's and PhD students: Full-time Master's and doctoral students generally have the right to work without the same weekly hour restriction applicable to Bachelor's students.",
-          "Study requirements: Students must remain enrolled in an eligible full-time programme and comply with the conditions of their study visa or residence permit.",
-          "Employment authorisation: Students should follow the applicable employment and residence procedures. If employment becomes their primary purpose of stay, a separate employment-based residence permit may be required.",
-          "Job opportunities: Potential part-time opportunities include IT support, software development, shared services, hospitality, retail and customer service.",
-          "Language requirements: Latvian or Russian language skills may improve access to local employment, while English-speaking opportunities are more common in IT and international business environments.",
-          "Financial planning: Students should not rely on part-time employment as their primary source of tuition fees or living expenses."
+          "Bachelor's: Up to 20 hours/week during term.",
+          "Holidays: Up to 40 hours/week.",
+          "Master's and PhD: Generally broader work rights.",
+          "Conditions: Students must maintain valid study and residence status.",
+          "Employment: A separate permit may be required if work becomes the main purpose of residence.",
+          "Opportunities: IT, shared services, hospitality and retail.",
+          "Language: Latvian may improve local job prospects; English roles are common in IT."
         ]
       },
       "afterStudy": {
         "headline": "Post-Study Work Rights",
-        "opportunity": "Eligible graduates may receive additional time to seek employment after graduation, with Master's and PhD graduates able to request an additional extension of up to 9 months.",
-        "summary": "International graduates may have an opportunity to remain in Latvia after completing their studies and seek employment or establish a business, subject to their study level and immigration conditions. Bachelor's graduates generally receive an additional four-month residence period after the end of their studies. Master's and doctoral graduates may apply for a further residence extension of up to nine months to look for employment, provided they meet the applicable requirements and submit their application before their existing residence permit expires. Graduates who secure qualifying employment must obtain the appropriate employment-based residence authorisation. Long-term residence is a separate pathway requiring qualifying legal residence, stable financial resources and Latvian language proficiency.",
+        "opportunity": "Bachelor's: 4 additional months; Master's and PhD: may request up to 9 more months.",
+        "summary": "Eligible graduates may stay temporarily to seek employment. Qualifying jobs require appropriate work-based residence authorisation.",
         "rules": [
-          "Bachelor's graduates: Eligible full-time Bachelor's graduates generally receive an additional four-month residence period after completing their studies, which may be used to seek employment or apply for further studies.",
-          "Master's and PhD graduates: Graduates may request an additional residence extension of up to 9 months to seek employment. Approval is subject to an individual assessment by the Office of Citizenship and Migration Affairs (OCMA).",
-          "Application timing: Applicants should submit the required extension application before their existing residence permit expires.",
-          "Employment transition: Graduates who secure qualifying employment must follow the applicable employment-based residence permit procedure, usually with the cooperation of their prospective employer.",
-          "Work authorisation: The post-study job-search period does not automatically provide unrestricted employment rights. Graduates must obtain the required authorisation before starting employment where applicable.",
-          "Long-term residence: Eligible third-country nationals may apply for EU long-term resident status after completing five years of qualifying continuous legal residence in Latvia and meeting the applicable requirements.",
-          "Study period calculation: Only half of the period spent in Latvia for study purposes generally counts towards the five-year qualifying residence period.",
-          "Language requirement: Applicants for EU long-term resident status must demonstrate Latvian language proficiency at a minimum A2 level.",
-          "Financial requirements: Applicants must demonstrate stable and sufficient financial resources and meet the applicable residence and documentation requirements."
+          "Bachelor's: Generally 4 additional months after studies.",
+          "Master's and PhD: May request an extension of up to 9 months.",
+          "Application: Apply before the current permit expires.",
+          "Approval: Extensions are subject to OCMA assessment.",
+          "Employment: A work-based residence permit may be required.",
+          "Long-term residence: Generally requires 5 years of qualifying residence.",
+          "Study period: Only half of the study period generally counts.",
+          "Language: Latvian A2 is generally required for EU long-term residence."
         ]
       }
     },
@@ -3943,30 +3938,30 @@
       ]
     },
     "postStudyWorkAndPRPathway": {
-      "summary": "Eligible international graduates may remain in Latvia for an additional period after completing their studies to seek employment or pursue further opportunities. Bachelor's graduates generally receive an additional four-month residence period, while Master's and doctoral graduates may request a further extension of up to nine months under the applicable conditions. Graduates who secure qualifying employment must obtain the appropriate employment-based residence authorisation. EU long-term resident status may be available after five years of qualifying legal residence, with only half of the study period counted towards this requirement.",
+      "summary": "Eligible graduates may stay temporarily to seek work. Long-term residence generally requires 5 years of qualifying residence, with half of study time counted.",
       "pathways": [
         {
           "name": "Post-Study Job-Search Residence",
-          "description": "Eligible graduates may remain in Latvia for an additional period after completing their studies to seek employment or apply for further studies. Bachelor's graduates generally receive an additional four-month residence period. Master's and doctoral graduates may request a further extension of up to nine months.",
-          "eligibility": "Applicants must successfully complete their studies and comply with the applicable residence conditions. Master's and doctoral graduates must request the additional extension before their existing residence permit expires. Approval is subject to individual assessment by the Office of Citizenship and Migration Affairs (OCMA)."
+          "description": "Bachelor's graduates generally receive 4 additional months; Master's and PhD graduates may request up to 9 months.",
+          "eligibility": "Requires successful study completion and valid residence status. Extensions are subject to OCMA approval."
         },
         {
           "name": "Employment-Based Residence Permit",
-          "description": "Graduates who secure qualifying employment may apply for the appropriate employment-based residence authorisation to continue living and working in Latvia.",
-          "eligibility": "Applicants generally need a qualifying employment opportunity and must fulfil the applicable immigration and employment requirements. The prospective employer may need to participate in the application process. A student or job-search residence period does not automatically provide unrestricted employment rights."
+          "description": "A residence permit for graduates securing qualifying employment in Latvia.",
+          "eligibility": "Requires a qualifying job and compliance with employment and immigration rules."
         },
         {
           "name": "EU Long-Term Resident Status",
-          "description": "Eligible third-country nationals may apply for EU long-term resident status after completing five years of qualifying continuous legal residence in Latvia.",
-          "eligibility": "Applicants must meet the five-year qualifying residence requirement, demonstrate stable and sufficient financial resources, have a registered place of residence and prove Latvian language proficiency at a minimum A2 level. Only half of the period spent in Latvia for study purposes generally counts towards the five-year requirement."
+          "description": "Available after 5 years of qualifying continuous legal residence.",
+          "eligibility": "Requires sufficient income, accommodation and Latvian A2 proficiency. Only half of study time counts."
         },
         {
           "name": "Schengen Short-Stay Travel",
-          "description": "Holders of a valid Latvian residence permit and passport may generally travel to other Schengen countries for short stays of up to 90 days within any 180-day period.",
-          "eligibility": "Travellers must comply with the applicable Schengen entry conditions and the 90/180-day rule. A Latvian residence permit does not automatically grant the right to work or settle in another Schengen country."
+          "description": "Travel within other Schengen countries for up to 90 days in any 180-day period.",
+          "eligibility": "Requires a valid Latvian residence permit and passport. It does not grant work rights elsewhere."
         }
       ],
-      "prNotes": "Latvia's EU long-term resident status is separate from temporary student and employment residence permits. Five years of qualifying continuous legal residence are generally required. However, only half of the period spent in Latvia for study purposes counts towards this requirement. Applicants must demonstrate stable and regular financial resources, have a place of residence and fulfil the Latvian language requirement at a minimum A2 level. The status is not automatic after graduation or simply because a graduate obtains employment. Applications are assessed by the Office of Citizenship and Migration Affairs (OCMA)."
+      "prNotes": "Study time counts only half towards Latvia's 5-year long-term residence requirement; Latvian A2 and other conditions apply."
     },
     "challengesAndHowWeHelp": [
       {
@@ -3992,31 +3987,27 @@
     ],
 
     "currentTrendsAndB2BOpportunities": {
-      "description": "Latvia offers international students and graduates opportunities in information technology, engineering and other developing sectors. Its growing digital economy, demand for specialised technical skills and position within the European Union make it an option for students seeking industry-oriented education and European career exposure. Latvia also provides pathways for eligible international graduates to remain in the country and seek employment after completing their studies. Its EU membership offers short-stay access to the wider Schengen Area, while long-term residence remains subject to specific residence, language and eligibility requirements.",
+      "description": "Latvia offers opportunities in IT, engineering and digital services. Its EU location, study options and graduate residence pathways attract international students.",
       "trends": [
-        "Latvia's information technology sector continues to develop, creating potential opportunities in software development, programming, cybersecurity, data analytics, cloud computing and IT support.",
-        "Engineering and technical industries offer potential career opportunities in mechanical engineering, electrical engineering, electronics, manufacturing, construction and related fields.",
-        "Digitalisation and technology adoption across Latvian businesses are increasing the relevance of skills in software engineering, information systems, automation and digital services.",
-        "Latvia's demand for specialised technical skills may create opportunities for suitably qualified international graduates, although hiring requirements, language expectations and work eligibility vary by employer and role.",
-        "International students can generally work part-time during their studies, with work-hour limits depending on their study level. Eligible bachelor's students may work up to 20 hours per week, while master's and doctoral students have broader employment rights.",
-        "Eligible graduates may have opportunities to remain in Latvia after completing their studies and seek employment. Master's and doctoral graduates may request an additional residence extension of up to 9 months, subject to individual assessment and approval.",
-        "Latvia offers access to the Schengen Area for eligible short-stay travel. A valid Latvian residence permit generally allows travel to other Schengen countries for up to 90 days within any 180-day period, subject to applicable entry conditions.",
-        "Latvia's comparatively accessible study options and living-cost positioning may appeal to budget-conscious international students considering an EU destination, although actual affordability depends on tuition fees, accommodation and personal expenses.",
-        "Eligible international graduates may pursue long-term residence in Latvia after meeting the qualifying residence period and other legal requirements. Study periods generally count as only half of the required five-year period, and Latvian language proficiency is required."
+        "IT opportunities include software development, cybersecurity and data analytics.",
+        "Engineering sectors include electronics, manufacturing and construction.",
+        "Digitalisation is increasing demand for technology-related skills.",
+        "English-speaking jobs are more common in IT and international businesses.",
+        "Eligible Bachelor's graduates may receive 4 additional months to seek opportunities.",
+        "Master's and PhD graduates may request an extension of up to 9 months.",
+        "Latvia provides Schengen short-stay travel access.",
+        "Long-term residence requires qualifying residence and Latvian language skills."
       ],
       "b2bOpportunities": [
-        "Build partnerships with Latvian universities and educational institutions offering English-taught programmes in information technology, computer science, engineering, business and related disciplines.",
-        "Develop specialised student recruitment channels for IT-related programmes, including software development, computer science, cybersecurity, data science and information systems.",
-        "Promote engineering and technical programmes to Bangladeshi students interested in mechanical engineering, electrical engineering, electronics, manufacturing and industrial technology.",
-        "Target students seeking comparatively affordable European education by presenting Latvia's tuition fees, living costs and available study options with realistic financial guidance.",
-        "Provide career-oriented programme selection guidance by connecting students' academic backgrounds and career goals with relevant IT, engineering and technology-related programmes.",
-        "Educate prospective students about part-time work opportunities during studies, clearly explaining the different employment conditions for bachelor's, master's and doctoral students.",
-        "Provide accurate post-study guidance by explaining graduate residence options, employment-based residence procedures and the requirements for long-term residence.",
-        "Highlight Latvia's Schengen membership as an advantage for eligible short-stay travel while clarifying that a Latvian residence permit does not automatically provide employment or settlement rights in other Schengen countries.",
-        "Strengthen post-admission support through university application assistance, residence permit guidance, accommodation arrangements, financial planning and pre-departure preparation.",
-        "Develop recruitment partnerships focused on students interested in building technical skills and pursuing potential career opportunities in Latvia's developing digital and engineering sectors."
+        "Partner with institutions offering English-taught IT and engineering programmes.",
+        "Recruit students for computer science, cybersecurity and data science.",
+        "Promote mechanical, electrical and electronics engineering courses.",
+        "Target students seeking comparatively affordable European education.",
+        "Guide applicants on programme selection and career options.",
+        "Explain student work rights and post-study residence pathways.",
+        "Provide admission, visa and pre-departure support."
       ],
-      "notes": "Information technology and engineering are identified as important areas of potential career and industry relevance in Latvia. Specific hiring demand, vacancy numbers, salary levels and international graduate employment outcomes should be verified against current labour-market information and individual employer requirements. Employment opportunities are not guaranteed. Graduate residence extensions are subject to the applicable study level, application conditions and approval by the Latvian immigration authorities. For EU long-term resident status, five years of qualifying legal residence are generally required; only half of the study period is counted towards this period. Applicants must also meet the applicable financial, accommodation and Latvian language requirements, including the required A2 language proficiency. A Latvian residence permit generally allows short-stay travel within the Schengen Area for up to 90 days in any 180-day period, but it does not grant automatic work or long-term residence rights in other Schengen countries. B2B opportunities are strategic recommendations based on Latvia's education and industry profile, not confirmed recruitment-demand statistics."
+      "notes": "Employment opportunities are not guaranteed; residence pathways depend on current rules and individual eligibility."
     },
 
     "faqs": [
@@ -4208,17 +4199,16 @@
     },
 
     "partTimeWorkRulesOpportunitiesAndEarnings": {
-      "description": "International students in Latvia may work during their studies, with employment rights depending on their study level and residence status. Full-time Bachelor's students may generally work up to 20 hours per week during the academic term and up to 40 hours per week during official study holidays. Full-time Master's and doctoral students generally have broader employment rights. Potential employment sectors include information technology, shared services, hospitality, retail and customer support. Actual wages depend on the role, experience, employer and language skills.",
+      "description": "Work rights depend on study level. Bachelor's students may work 20 hours/week during term and 40 hours during holidays; Master's and PhD students generally have broader rights.",
       "rules": [
-        "Bachelor's students: Up to 20 hours per week during the academic term.",
-        "Study holidays: Eligible Bachelor's students may generally work up to 40 hours per week during official study breaks.",
-        "Master's and PhD students: Full-time Master's and doctoral students generally have no equivalent weekly work-hour restriction.",
-        "Employment conditions: Students must comply with their residence permit conditions and applicable employment procedures.",
-        "Wages: Actual hourly and monthly earnings vary by employer, occupation, experience and working hours. Students should verify current job offers rather than rely on estimated earnings.",
-        "IT and shared services: Potential opportunities include software development, IT support, customer operations, finance support and business services.",
-        "Language requirements: Latvian language skills may expand local employment opportunities, while English-speaking roles are more common in IT and international business.",
-        "Financial planning: Students should not depend on part-time earnings as their primary source of tuition or living-cost funding.",
-        "Employment transition: If employment becomes the primary purpose of residence, the student may need to follow the appropriate employment-based residence permit procedure."
+        "Bachelor's: Up to 20 hours/week during term.",
+        "Holidays: Up to 40 hours/week.",
+        "Master's and PhD: Generally broader work rights.",
+        "Wages: Indicative €7–10/hour gross for basic roles; varies by job.",
+        "Opportunities: IT, customer support, hospitality and retail.",
+        "Language: Latvian helps with local jobs; English roles are common in IT.",
+        "Work conditions: Follow residence and employment requirements.",
+        "Finance: Do not rely on part-time income as the main funding source."
       ]
     },
     "careerOpportunitiesAndSalaryRanges": [

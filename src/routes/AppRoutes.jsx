@@ -3,7 +3,6 @@ import Home from "../components/pages/Home";
 import Root from "../components/layouts/Root";
 import About from "../components/pages/About";
 import University from "../components/pages/University";
-import OurServices from "../components/pages/OurServices";
 import Blog from "../components/pages/Blog";
 import Contact from "../components/pages/Contact";
 import BlogDetails from "../components/layouts/blog/BlogDetails";
@@ -46,10 +45,6 @@ const AppRoutes = createBrowserRouter([
         path: "destination/:slug",
         Component: Destination_Details,
       },
-      // {
-      //   path: "our-services",
-      //   Component: OurServices,
-      // },
       {
         path: "recruiter",
         Component: Recruiter,
