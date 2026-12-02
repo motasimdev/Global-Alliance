@@ -41,8 +41,9 @@ const Navbar = () => {
               src={logo}
               alt="Global Alliance"
               className="w-full h-full"
-              loading="lazy"
+              loading="eager"
               decoding="async"
+              fetchPriority="high"
             />
           </NavLink>
           {/* Logo */}
@@ -166,8 +167,9 @@ const Navbar = () => {
               src={logo}
               alt="Global Alliance"
               className="w-full h-full"
-              loading="lazy"
+              loading="eager"
               decoding="async"
+              fetchPriority="high"
             />
           </NavLink>
           {/* Logo */}
