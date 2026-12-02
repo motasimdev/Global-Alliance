@@ -127,16 +127,17 @@ const Banner = () => {
                   {/* ==============box one======== */}
 
                   {/* ==============box two======== */}
-                  <div className="bg-[#b5b5f8] pt-2 md:pt-2.5 px-2 md:px-3 lg:px-4 pb-3 md:pb-5 rounded-xl flex flex-col gap-y-2 shadow-[0px_5px_8px_-2px_rgba(0,0,0,0.3)]">
-                    <div
-                      ref={ref3}
-                      style={{
-                        animation: inView3
-                          ? `reveal 700ms ease-out 80ms both`
-                          : "none",
-                      }}
-                      className="w-full h-54 md:h-30 lg:h-40"
-                    >
+                  <div
+                    ref={ref3}
+                    style={{
+                      opacity: 0,
+                      animation: inView3
+                        ? `reveal 700ms ease-out 80ms both`
+                        : "none",
+                    }}
+                    className="bg-[#b5b5f8] pt-2 md:pt-2.5 px-2 md:px-3 lg:px-4 pb-3 md:pb-5 rounded-xl flex flex-col gap-y-2 shadow-[0px_5px_8px_-2px_rgba(0,0,0,0.3)]"
+                  >
+                    <div className="w-full h-54 md:h-30 lg:h-40">
                       <img
                         src={map}
                         alt="map"
