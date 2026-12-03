@@ -35,3 +35,17 @@ Preferred Destinations	Multi-select বা checkbox
 Message	Textarea
 Organisation Type-এর উদাহরণ: Education Agency, Independent Recruiter, Institutional Partner, Other।
 Submit button-এর text হতে পারে Submit Partnership Enquiry।
+
+University logos ও images optimize
+প্রথম কাজ
+সবচেয়ে বেশি download size এখানেই।
+
+
+Google Fonts optimization
+
+দ্বিতীয় কাজ
+Preconnect, crossorigin, font-display পরীক্ষা।
+Render-blocking CSS
+CSS ও font loading আরও ভালো করা।
+Forced Reflow
+JavaScript-এর layout recalculation কোথা থেকে হচ্ছে, সেটা identify করা।

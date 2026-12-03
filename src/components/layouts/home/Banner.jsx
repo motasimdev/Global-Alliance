@@ -20,17 +20,19 @@ const Banner = () => {
 
   const [ref, isInView] = useInView(observerOptions);
   const [ref2, inView2] = useInView(observerOptions);
-  const [ref3, inView3] = useInView(observerOptions);
   const [ref4, inView4] = useInView(observerOptions);
   const [ref5, inView5] = useInView(observerOptions);
   const [ref6, inView6] = useInView(observerOptions);
   //counter up
 
-  const university_logo = Object.entries(
-    import.meta.glob("/src/assets/university-logos/*.{png,jpg,jpeg,svg,webp}", {
-      eager: true,
-      import: "default",
-    }),
+  const mobileLogos = Object.entries(
+    import.meta.glob(
+      "/src/assets/university-logos/mobile/*.{png,jpg,jpeg,svg,webp}",
+      {
+        eager: true,
+        import: "default",
+      },
+    ),
   ).map(([path, logo]) => ({
     name: path
       .split("/")
@@ -39,8 +41,28 @@ const Banner = () => {
       .toUpperCase(),
     logo,
   }));
+
+  const desktopLogos = Object.fromEntries(
+    Object.entries(
+      import.meta.glob(
+        "/src/assets/university-logos/desktop/*.{png,jpg,jpeg,svg,webp}",
+        {
+          eager: true,
+          import: "default",
+        },
+      ),
+    ).map(([path, logo]) => [
+      path
+        .split("/")
+        .pop()
+        .replace(/\.[^/.]+$/, "")
+        .toUpperCase(),
+      logo,
+    ]),
+  );
   return (
     <>
+      <link rel="preload" as="image" href={map} fetchPriority="high" />
       <section className="relative bg-linear-to-b from-white to-[#e6e6ec] pt-10 pb-5 md:pb-20 lg:pt-15 lg:pb-30">
         <Container>
           <div className="relative md:flex justify-between items-center md:gap-x-8 lg:gap-x-0">
@@ -128,14 +150,10 @@ const Banner = () => {
 
                   {/* ==============box two======== */}
                   <div
-                    ref={ref3}
-                    style={{
-                      opacity: 0,
-                      animation: inView3
-                        ? `reveal 700ms ease-out 80ms both`
-                        : "none",
-                    }}
                     className="bg-[#b5b5f8] pt-2 md:pt-2.5 px-2 md:px-3 lg:px-4 pb-3 md:pb-5 rounded-xl flex flex-col gap-y-2 shadow-[0px_5px_8px_-2px_rgba(0,0,0,0.3)]"
+                    style={{
+                      animation: "reveal 700ms ease-out 80ms both",
+                    }}
                   >
                     <div className="w-full h-54 md:h-30 lg:h-40">
                       <img
@@ -257,15 +275,23 @@ const Banner = () => {
       </section>
       <div className="bg-[#e6e6ece0] py-2 lg:py-6">
         <Marquee speed={80} gradient={false} pauseOnHover={true}>
-          {university_logo.map((uni, index) => (
-            <div key={index} className="mx-10 flex items-center justify-center">
-              <div className="h-12">
+          {mobileLogos.map((uni) => (
+            <div
+              key={uni.name}
+              className="mx-10 flex shrink-0 items-center justify-center"
+            >
+              <picture className="flex h-12 shrink-0 items-center lg:h-[72px]">
+                <source
+                  media="(min-width: 1024px)"
+                  srcSet={desktopLogos[uni.name] || uni.logo}
+                />
+
                 <img
                   src={uni.logo}
                   alt={uni.name}
-                  className={`h-full object-contain`}
+                  className="block h-full w-auto max-w-none object-contain"
                 />
-              </div>
+              </picture>
             </div>
           ))}
         </Marquee>
