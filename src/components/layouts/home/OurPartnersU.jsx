@@ -13,21 +13,19 @@ import { FaChevronLeft, FaChevronRight } from "react-icons/fa6";
 import Kicker from "../../Kicker";
 import SubHeading from "../../SubHeading";
 import { useInView } from "/src/hooks/useInView";
-import universitiesData from "/src/data/universities.json";
+import universitiesData from "/src/data/featuredUniversities.json";
 
-const universities = universitiesData.universities
-  .filter((uni) => uni.featured)
-  .map((uni) => ({
-    image: uni.image,
-    name: uni.name || uni.shortname,
-    heading: uni.name,
-    country: uni.country,
-    city: uni.city,
-    description: uni.description,
-    studyLevels: uni.studyLevels?.join(", ") || "",
-    type: uni.type,
-    to: uni.website,
-  }));
+const universities = universitiesData.map((uni) => ({
+  image: uni.image,
+  name: uni.name || uni.shortName,
+  heading: uni.name,
+  country: uni.country,
+  city: uni.city,
+  description: uni.description,
+  studyLevels: uni.studyLevels?.join(", ") || "",
+  type: uni.type,
+  to: uni.website,
+}));
 
 const OurPartnersU = () => {
   const observerOptions = {
