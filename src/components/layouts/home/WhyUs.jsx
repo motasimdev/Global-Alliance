@@ -53,9 +53,8 @@ const WhyUs = () => {
                     src={
                       "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_800/v1794330839/why-us-section.png"
                     }
-                    loading="eager"
+                    loading="lazy"
                     decoding="async"
-                    fetchPriority="high"
                     alt="Why you choose us"
                     className="w-125 shadow-lg md:shadow-2xl shadow-gray-500 transition-all duration-700 group-hover:scale-105"
                   />
