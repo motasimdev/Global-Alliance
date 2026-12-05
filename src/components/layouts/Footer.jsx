@@ -15,7 +15,11 @@ const Footer = () => {
         <Container>
           <div className="">
             {/* Logo */}
-            <NavLink to={"/"} className="flex justify-center">
+            <NavLink
+              to={"/"}
+              className="flex justify-center"
+              
+            >
               <img
                 src={logo}
                 alt="Global Alliance"
@@ -27,13 +31,13 @@ const Footer = () => {
             {/* Logo */}
 
             {/* menu list  */}
-            <ul className="flex flex-col md:flex-row items-center space-y-1 md:space-x-8 justify-center my-4 lg:my-10">
+            <ul className="flex flex-row flex-wrap items-center md:space-x-8 justify-center my-4 lg:my-10">
               <li>
                 <NavLink to="/">
                   <PBase
                     text={"Home"}
                     className={
-                      "font-semibold text-secondary hover:text-primary transition duration-300"
+                      "font-semibold py-1.5 px-2 text-secondary hover:text-primary transition duration-300"
                     }
                   />
                 </NavLink>
@@ -43,7 +47,7 @@ const Footer = () => {
                   <PBase
                     text={"About Us"}
                     className={
-                      "font-semibold text-secondary hover:text-primary transition duration-300"
+                      "font-semibold py-1.5 px-2 text-secondary hover:text-primary transition duration-300"
                     }
                   />
                 </NavLink>
@@ -53,7 +57,7 @@ const Footer = () => {
                   <PBase
                     text={"Destination"}
                     className={
-                      "font-semibold text-secondary hover:text-primary transition duration-300"
+                      "font-semibold py-1.5 px-2 text-secondary hover:text-primary transition duration-300"
                     }
                   />
                 </NavLink>
@@ -63,7 +67,7 @@ const Footer = () => {
                   <PBase
                     text={"Universities"}
                     className={
-                      "font-semibold text-secondary hover:text-primary transition duration-300"
+                      "font-semibold py-1.5 px-2 text-secondary hover:text-primary transition duration-300"
                     }
                   />
                 </NavLink>
@@ -73,7 +77,7 @@ const Footer = () => {
                   <PBase
                     text={"Recruiter"}
                     className={
-                      "font-semibold text-secondary hover:text-primary transition duration-300"
+                      "font-semibold py-1.5 px-2 text-secondary hover:text-primary transition duration-300"
                     }
                   />
                 </NavLink>
@@ -83,7 +87,7 @@ const Footer = () => {
                   <PBase
                     text={"Blog"}
                     className={
-                      "font-semibold text-secondary hover:text-primary transition duration-300"
+                      "font-semibold py-1.5 px-2 text-secondary hover:text-primary transition duration-300"
                     }
                   />
                 </NavLink>
@@ -93,7 +97,7 @@ const Footer = () => {
                   <PBase
                     text={"Contact"}
                     className={
-                      "font-semibold text-secondary hover:text-primary transition duration-300"
+                      "font-semibold py-1.5 px-2 text-secondary hover:text-primary transition duration-300"
                     }
                   />
                 </NavLink>
@@ -106,22 +110,23 @@ const Footer = () => {
               <NavLink
                 to={"https://www.facebook.com/"}
                 target="_blank"
+                aria-label="Facebook Page"
               >
                 <div className="group hover:bg-gray-300 hover:-translate-y-1 transition duration-300 py-3 px-3 bg-secondary rounded-full ">
                   <FaFacebookF className="text-white group-hover:text-primary transition duration-300" />
                 </div>
               </NavLink>
-              <NavLink to={"/"} target="_blank">
+              <NavLink to={"/"} target="_blank" aria-label="Youtube Channel">
                 <div className="group hover:bg-gray-300 hover:-translate-y-1 transition duration-300 py-3 px-3 bg-secondary rounded-full ">
                   <IoLogoYoutube className="text-white group-hover:text-primary transition duration-300" />
                 </div>
               </NavLink>
-              <NavLink to={"/"} target="_blank">
+              <NavLink to={"/"} target="_blank" aria-label="Instagram Account">
                 <div className="group hover:bg-gray-300 hover:-translate-y-1 transition duration-300 py-3 px-3 bg-secondary rounded-full ">
                   <FaInstagram className="text-white group-hover:text-primary transition duration-300" />
                 </div>
               </NavLink>
-              <NavLink to={"/"} target="_blank">
+              <NavLink to={"/"} target="_blank" aria-label="Linkedin Account">
                 <div className="group hover:bg-gray-300 hover:-translate-y-1 transition duration-300 py-3 px-3 bg-secondary rounded-full ">
                   <FaLinkedin className="text-white group-hover:text-primary transition duration-300" />
                 </div>
@@ -132,9 +137,7 @@ const Footer = () => {
         </Container>
         <div className="py-3 bg-secondary w-full text-center">
           <Psm
-            text={
-              " ©2026 All Rights Reserved By Global Alliance"
-            }
+            text={" ©2026 All Rights Reserved By Global Alliance"}
             className={"text-white"}
           />
         </div>

@@ -13,7 +13,7 @@ const AboutHeader = () => {
   const [ref, inView] = useInView(observerOptions);
   return (
     <>
-      <section className="bg-[url(/src/assets/about-us/bg.jfif)] bg-cover bg-center bg-no-repeat">
+      <section className="bg-[url(/src/assets/about-us/bg.webp)] bg-cover bg-center bg-no-repeat">
         <div className="bg-[#00000025] pt-10 md:pt-15 pb-5 md:pb-20 lg:pt-15 lg:pb-15 ">
           <Container>
             <div className="text-center">

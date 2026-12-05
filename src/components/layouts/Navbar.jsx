@@ -13,7 +13,11 @@ const Navbar = () => {
       <Container>
         <div className="hidden lg:flex justify-between items-center">
           {/* Logo */}
-          <NavLink to={"/"} className="w-45 h-12.5">
+          <NavLink
+            to={"/"}
+            className="w-45 h-12.5"
+            aria-label="Global Alliance Homepage"
+          >
             <img
               src={logo}
               alt="Global Alliance"
@@ -139,7 +143,7 @@ const Navbar = () => {
       <div className={`lg:hidden py-2 px-3 md:px-5 bg-white z-50`}>
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <NavLink to={"/"} className="max-w-32 flex">
+          <NavLink to={"/"} className="max-w-32 flex" aria-label="Home">
             <img
               src={logo}
               alt="Global Alliance"
@@ -153,7 +157,8 @@ const Navbar = () => {
 
           <div className="flex items-center gap-x-3 ">
             <button
-              className="lg:hidden "
+              className="lg:hidden"
+              aria-label="Toggle navigation menu"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
               {isMobileMenuOpen ? (

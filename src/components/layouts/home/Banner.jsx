@@ -159,7 +159,7 @@ const Banner = () => {
                       <img
                         src={map}
                         alt="map"
-                        className="w-full h-full rounded-xl"
+                        className="w-full h-full rounded-xl object-cover"
                         loading="eager"
                         decoding="async"
                         fetchPriority="high"
@@ -176,7 +176,10 @@ const Banner = () => {
                       className="lg:flex justify-center py-4 md:py-5 md:px-5 lg:px-8 text-center lg:text-left bg-primary rounded-xl shadow-[0px_5px_8px_-2px_rgba(0,0,0,0.3)]"
                     >
                       <div className="size-9 md:size-11 lg:size-14 rounded-full bg-white grid place-items-center shrink-0 mx-auto">
-                        <SiOrganicmaps className="text-secondary text-2xl md:text-3xl lg:text-4xl" />
+                        <SiOrganicmaps
+                          aria-hidden="true"
+                          className="text-secondary text-2xl md:text-3xl lg:text-4xl"
+                        />
                       </div>
                       <div className="lg:ml-5 mt-3 lg:mt-0">
                         <P18
@@ -289,7 +292,7 @@ const Banner = () => {
                 <img
                   src={uni.logo}
                   alt={uni.name}
-                  className="block h-full w-auto max-w-none object-contain"
+                  className="block h-full w-auto max-w-40 object-contain"
                 />
               </picture>
             </div>

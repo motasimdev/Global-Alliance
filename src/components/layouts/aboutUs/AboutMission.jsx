@@ -35,7 +35,7 @@ const AboutMission = () => {
               <div className="relative aspect-3/2 md:aspect-4/2 lg:aspect-2/2 rounded-2xl overflow-hidden bg-tertiary/50 shadow-xl transition-all  duration-400 group-hover:scale-[1.02] group-hover:shadow-[0_0_60px_rgba(67,67,137,0.3)]">
                 <img
                   src={
-                    "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_800/v1794124584/handshake.jpg"
+                    "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_600/v1794124584/handshake.jpg"
                   }
                   alt="Global partnership and collaboration"
                   className="w-full h-full object-cover transition-all  duration-400 group-hover:scale-105"
@@ -82,7 +82,7 @@ const AboutMission = () => {
               <div className="relative aspect-3/2 md:aspect-4/2 lg:aspect-2/2 rounded-2xl overflow-hidden bg-tertiary/50 shadow-xl transition-all  duration-400 group-hover:scale-[1.02] group-hover:shadow-[0_0_60px_rgba(67,67,137,0.3)]">
                 <img
                   src={
-                    "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_800/v1794124585/world-wide.jpg"
+                    "https://res.cloudinary.com/wppvfo9v/image/upload/f_auto,q_auto,w_600/v1794124585/world-wide.jpg"
                   }
                   alt="Global education connectivity map"
                   className="w-full h-full object-cover transition-all  duration-400 group-hover:scale-105"
