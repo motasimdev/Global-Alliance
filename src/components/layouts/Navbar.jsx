@@ -1,35 +1,12 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import Container from "../Container";
 import { NavLink } from "react-router";
 import logo from "/src/assets/logo/logo.svg";
-import {
-  FaRegCircleUser,
-  FaUserGraduate,
-  FaUserTie,
-  FaXmark,
-} from "react-icons/fa6";
-import { FaSortDown } from "react-icons/fa";
-import PBase from "../PBase";
+import { FaXmark } from "react-icons/fa6";
 import { HiBars3 } from "react-icons/hi2";
 
 const Navbar = () => {
-  // const [isScrolled, setIsScrolled] = useState(false);
-  const [login, setLogin] = useState(false);
-  // const [login, setlogin] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  // const toggelActive = () => {
-  //   setlogin(!login);
-  // };
-
-  //scroll behave
-  // useEffect(() => {
-  //   const handleScroll = () => {
-  //     setIsScrolled(window.scrollY > 50);
-  //   };
-  //   window.addEventListener("scroll", handleScroll);
-  //   return () => window.removeEventListener("scroll", handleScroll);
-  // }, []);
-  //scroll behave
 
   return (
     <nav className={`lg:py-3 shadow-sm sticky w-full top-0 z-1000 bg-white`}>
