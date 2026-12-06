@@ -10,7 +10,7 @@ const Heading = ({ className = "", text, style }) => {
   });
 
   return (
-    <h3
+    <h2
       ref={ref}
       className={`text-3xl md:text-4xl lg:text-[40px] font-bold
         transition-all duration-700 ease-out
@@ -23,7 +23,7 @@ const Heading = ({ className = "", text, style }) => {
         style={style}
     >
       {text}
-    </h3>
+    </h2>
   );
 };
 

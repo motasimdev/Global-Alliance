@@ -158,7 +158,7 @@ const Banner = () => {
                     <div className="w-full h-54 md:h-30 lg:h-40">
                       <img
                         src={map}
-                        alt="map"
+                        alt="Global map showing study abroad destinations"
                         className="w-full h-full rounded-xl object-cover"
                         loading="eager"
                         decoding="async"

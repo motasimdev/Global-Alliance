@@ -55,7 +55,7 @@ const WhyUs = () => {
                     }
                     loading="lazy"
                     decoding="async"
-                    alt="Why you choose us"
+                    alt="Illustration representing why students choose Global Alliance"
                     className="w-125 shadow-lg md:shadow-2xl shadow-gray-500 transition-all duration-700 group-hover:scale-105"
                   />
                 </div>
