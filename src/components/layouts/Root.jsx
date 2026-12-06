@@ -55,10 +55,10 @@ const Root = () => {
               <button
               type="button"
                 onClick={scrollTop}
-                className="w-7 h-7 bg-white dark:bg-zinc-800 text-secondary rounded-full flex items-center justify-center shadow-lg cursor-pointer transition-transform duration-200 hover:scale-110 active:scale-95 border border-gray-100 dark:border-zinc-700"
+                className="w-7 h-7 rounded-full flex items-center justify-center shadow-lg cursor-pointer transition-transform duration-200 hover:scale-110 active:scale-95 border border-gray-200"
                 aria-label="Scroll to top"
               >
-                <FaChevronCircleUp className="text-2xl text-white pointer-events-none" />
+                <FaChevronCircleUp className="text-2xl text-secondary pointer-events-none" />
               </button>
             )}
 

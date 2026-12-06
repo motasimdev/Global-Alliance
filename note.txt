@@ -36,16 +36,32 @@ Message	Textarea
 Organisation Type-এর উদাহরণ: Education Agency, Independent Recruiter, Institutional Partner, Other।
 Submit button-এর text হতে পারে Submit Partnership Enquiry।
 
-University logos ও images optimize
-প্রথম কাজ
-সবচেয়ে বেশি download size এখানেই।
+#Page Title	প্রতিটি page-এর unique title
+#Meta Description-	প্রতিটি page-এর unique description
+#Canonical URL-	প্রতিটি page-এর সঠিক canonical
+#Open Graph-	Facebook/LinkedIn share preview
+#Twitter Cards-	Social sharing preview
+#Heading Structure-	সঠিক H1, H2, H3 hierarchy
+#Image SEO-	Meaningful alt text
+#Structured Data-	Organization, Breadcrumb, Article ইত্যাদি
+#Sitemap-	sitemap.xml তৈরি
+#Robots.txt-	Search engine crawling নির্দেশনা
+#Internal Links-	Page-গুলোর মধ্যে relevant linking
 
+#Production preview-তে website পরীক্ষা করা হয়েছে।
 
-Google Fonts optimization
+#Google Apps Script URL ও form submission production-এ কাজ করছে কি না।
+#কোনো API key, password বা secret frontend code-এ আছে কি না।
+#External links ও social media links সঠিক কি না।
+#Privacy Policy এবং Terms & Conditions page আছে কি না।
+#Website-এর contact information সঠিক কি না।
 
-দ্বিতীয় কাজ
-Preconnect, crossorigin, font-display পরীক্ষা।
-Render-blocking CSS
-CSS ও font loading আরও ভালো করা।
-Forced Reflow
-JavaScript-এর layout recalculation কোথা থেকে হচ্ছে, সেটা identify করা।
+#product vercel e hosted ase
+
+#Live হওয়ার পর
+- Google Search Console-এ domain verify করবে।
+- Sitemap submit করবে।
+- robots.txt পরীক্ষা করবে।
+- Homepage ও গুরুত্বপূর্ণ page URL Inspection দিয়ে check করবে।
+- Google Analytics 4 চাইলে setup করবে।
+- Bing Webmaster Tools-এও site submit করতে পারো।
