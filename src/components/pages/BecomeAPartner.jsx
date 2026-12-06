@@ -39,18 +39,6 @@ const BecomeAPartner = () => {
     }));
   };
 
-  // checkbox handler
-  // const handleCheckboxChange = (e) => {
-  //   const { value, checked } = e.target;
-
-  //   setFormData((prev) => ({
-  //     ...prev,
-  //     universities: checked
-  //       ? [...prev.universities, value]
-  //       : prev.universities.filter((item) => item !== value),
-  //   }));
-  // };
-
   // file handler
   const handleFileChange = (e) => {
     const { name, files } = e.target;
@@ -86,10 +74,6 @@ const BecomeAPartner = () => {
       });
       return;
     }
-    // if (formData.universities.length === 0) {
-    //   toast.error("Select at least one university");
-    //   return;
-    // }
 
     // file validation
     if (!formData.nid_passport || !formData.company_license) {
@@ -158,11 +142,6 @@ const BecomeAPartner = () => {
         },
       );
 
-      //   if (res.data.success) {
-      //     toast.success(res.data.message || "Successfully Submited!");
-      //   } else {
-      //     toast.error(res.data.message || "Something went wrong!");
-      //   }
 
       toast.success("Successfully Submited!", {
         position: "top-center",
@@ -213,7 +192,6 @@ const BecomeAPartner = () => {
                 src={partnerImage}
                 alt="Become a partner"
                 className="w-full h-full object-cover"
-                loading="lazy"
                 decoding="async"
               />
             </div>
@@ -336,32 +314,6 @@ const BecomeAPartner = () => {
                       ></textarea>
                     </div>
 
-                    {/* =========== university checkbox ====== */}
-                    {/* <div className="flex flex-col gap-y-3 lg:my-15">
-                      <label className="text-sm font-medium text-gray-700 lg:mb-3">
-                        Choose University{" "}
-                        <span className="text-red-500">*</span>
-                      </label>
-
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                        {Universities.map((uni) => (
-                          <label
-                            key={uni.id}
-                            className="flex items-center gap-2 text-sm"
-                          >
-                            <input
-                              type="checkbox"
-                              value={uni.name}
-                              checked={formData.universities.includes(uni.name)}
-                              onChange={handleCheckboxChange}
-                              className="accent-secondary cursor-pointer"
-                            />
-                            {uni.name}
-                          </label>
-                        ))}
-                      </div>
-                    </div> */}
-                    {/* =========== university checkbox ====== */}
                     {/* =====field====== */}
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                       {/* NID / Passport */}
