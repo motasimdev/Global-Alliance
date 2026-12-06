@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import error from "/src/assets/error/404 error2.svg";
 import Container from "../Container";
 import Breadcrumb from "../layouts/Breadcrumb";
+import SEO from "../layouts/SEO";
 
 const Error = () => {
   const breadcrumbItems = [
@@ -12,6 +13,11 @@ const Error = () => {
 
   return (
     <>
+      <SEO
+        title="Page Not Found (404) | Global Alliance"
+        description="The page you are looking for could not be found. Visit the Global Alliance homepage to explore international study opportunities and education services."
+        noindex={true}
+      />
       <Breadcrumb items={breadcrumbItems} />
       <section className="pt-10 md:pt-0">
         <Container>

@@ -9,10 +9,13 @@ import UniversityDetails_TuitionFees from "./UniversityDetails_TuitionFees";
 import UniversityDetails_Intakes from "./UniversityDetails_Intakes";
 import UniversityDetails_Scholarships from "./UniversityDetails_Scholarships";
 import UniversityDetails_Courses from "./UniversityDetails_Courses";
+import SEO from "../SEO";
 
 const UniversityDetails = () => {
   const { slug } = useParams();
-  const universities = universitiedData.universities.find((b) => b.slug === slug);
+  const universities = universitiedData.universities.find(
+    (b) => b.slug === slug,
+  );
 
   if (!universities) return <p>University not found</p>;
 
@@ -24,15 +27,19 @@ const UniversityDetails = () => {
 
   return (
     <>
+      <SEO
+        title={`${universities.name} | Courses, Fees & Admissions | Global Alliance`}
+        description={`Explore ${universities.name} in ${universities.city}, ${universities.country}. Discover courses, admission requirements, tuition fees, intakes and scholarships with Global Alliance.`}
+      />
       <Breadcrumb items={breadcrumbItems} />
-      <UniversityDetails_Banner university={universities}/>
-      <UniversityDetails_About university={universities}/>
-      <UniversityDetails_Accreditation university={universities}/>
-      <UniversityDetails_Admission university={universities}/>
-      <UniversityDetails_TuitionFees university={universities}/>
-      <UniversityDetails_Intakes university={universities}/>
-      <UniversityDetails_Scholarships university={universities}/>
-      <UniversityDetails_Courses university={universities}/>
+      <UniversityDetails_Banner university={universities} />
+      <UniversityDetails_About university={universities} />
+      <UniversityDetails_Accreditation university={universities} />
+      <UniversityDetails_Admission university={universities} />
+      <UniversityDetails_TuitionFees university={universities} />
+      <UniversityDetails_Intakes university={universities} />
+      <UniversityDetails_Scholarships university={universities} />
+      <UniversityDetails_Courses university={universities} />
     </>
   );
 };

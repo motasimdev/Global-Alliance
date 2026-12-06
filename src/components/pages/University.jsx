@@ -7,6 +7,7 @@ import Select from "react-select";
 import makeAnimated from "react-select/animated";
 import { Link, useNavigate } from "react-router";
 import { useInView } from "/src/hooks/useInView";
+import SEO from "../layouts/SEO";
 
 const animatedComponents = makeAnimated();
 const PER_PAGE = 10;
@@ -25,8 +26,6 @@ const University = ({ id }) => {
   const navigate = useNavigate();
 
   const filteredUniversities = useMemo(() => {
-    // if (!searchText) return universitiesandcourses.universitiesandcourses;
-
     return universitiesData.universities.filter((item) => {
       //university name search
       if (searchType === "name" && searchText) {
@@ -96,6 +95,10 @@ const University = ({ id }) => {
   ];
   return (
     <>
+      <SEO
+        title="Explore Universities Worldwide | Global Alliance"
+        description="Explore international universities, compare study options and find courses across multiple countries with Global Alliance. Discover university details and opportunities for international students."
+      />
       <section className="py-5 lg:py-1">
         <Container>
           <div className="lg:py-4">

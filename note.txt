@@ -65,3 +65,33 @@ Submit button-এর text হতে পারে Submit Partnership Enquiry।
 - Homepage ও গুরুত্বপূর্ণ page URL Inspection দিয়ে check করবে।
 - Google Analytics 4 চাইলে setup করবে।
 - Bing Webmaster Tools-এও site submit করতে পারো।
+
+আমার প্রস্তাবিত কাজের ক্রম
+1. SEO component উন্নত করা — Open Graph, Twitter Card, Noindex।
+2. robots.txt তৈরি করা।
+3. sitemap.xml তৈরি করা।
+4. Prerendering প্রয়োজন কি না পরীক্ষা করা।
+5. Google Search Console সেটআপ করা।
+6. Final SEO audit।
+
+=========future e kono kisu add krle ei part kheal krte hbe=======
+Final Summary & Report
+
+1. Exact file created: public/sitemap.xml
+2. Total number of static URLs: 8
+   - Homepage (https://globalalliance.my)
+   - About Us (https://globalalliance.my/about-us)
+   - Destination Listing (https://globalalliance.my/destination)
+   - University Listing (https://globalalliance.my/university)
+   - Recruiter (https://globalalliance.my/recruiter)
+   - Blog Listing (https://globalalliance.my/blogs)
+   - Contact (https://globalalliance.my/contact)
+   - Become a Partner (https://globalalliance.my/become-a-partner)
+3. Total number of destination detail URLs: 9 (extracted from src/data/destinations.json)
+4. Total number of university detail URLs: 60 (extracted from src/data/universities.json)
+5. Total number of blog detail URLs: 6 (extracted from src/data/blog.json)
+6. Total number of URLs in the sitemap: 83
+7. Whether XML validation passed: Yes (well-formed XML format with correct XML declaration and standard http://www.sitemaps.org/schemas/sitemap/0.9 namespace).
+8. Whether all dynamic slugs were verified: Yes (every single slug from destinations.json, universities.json, and blog.json was verified against its dataset and mapped correctly to /destination/{slug}, /university-details/{slug}, and /blog/{slug} matching AppRoutes.jsx).
+9. Any missing, invalid, or ambiguous records found: None. All 75 dynamic records (9 destinations, 60 universities, 6 blogs) contained valid, non-empty slug fields and were fully included without duplicates or excluded routes (such as login, signup, error pages, or wildcards).
+=========future e kono kisu add krle ei part kheal krte hbe=======

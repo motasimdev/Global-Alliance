@@ -6,6 +6,7 @@ import { FaAngleRight } from "react-icons/fa6";
 import Container from "../../Container";
 import Breadcrumb from "../Breadcrumb";
 import { useInView } from "/src/hooks/useInView";
+import SEO from "../SEO";
 
 const BlogDetails = () => {
   // .... animation
@@ -32,6 +33,15 @@ const BlogDetails = () => {
 
   return (
     <>
+     <SEO
+      title={`${blog.title} | Global Alliance`}
+      description={
+        blog.content
+          .replace(/\s+/g, " ")
+          .trim()
+          .slice(0, 155)
+      }
+    />
       <Breadcrumb items={breadcrumbItems} />
 
       <section className="lg:pt-5 lg:pb-10">

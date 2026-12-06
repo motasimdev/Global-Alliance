@@ -4,6 +4,7 @@ import { Flip, toast } from "react-toastify";
 import PBase from "../PBase";
 import Heading from "../Heading";
 import partnerImage from "/src/assets/become-a-partner/become-partner.svg";
+import SEO from "../layouts/SEO";
 
 // ====Apps Script=======
 const convertFileToBase64 = (file) =>
@@ -142,7 +143,6 @@ const BecomeAPartner = () => {
         },
       );
 
-
       toast.success("Successfully Submited!", {
         position: "top-center",
         autoClose: 1000,
@@ -184,6 +184,10 @@ const BecomeAPartner = () => {
   };
   return (
     <>
+      <SEO
+        title="Become a Partner | Global Alliance – Education Recruitment"
+        description="Join Global Alliance as an international education recruitment partner. Submit your agency details and explore opportunities to collaborate with universities and expand your student recruitment network."
+      />
       <section className="py-5 lg:py-10 ">
         <Container>
           <div className="flex flex-col gap-y-5 md:flex-row justify-between">

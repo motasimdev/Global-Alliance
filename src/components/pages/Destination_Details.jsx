@@ -28,6 +28,7 @@ import Destination_Details_B2bOpportunities from "../layouts/destinationDetails/
 import Destination_Details_PartnerOperatingGuide from "../layouts/destinationDetails/Destination_Details_PartnerOperatingGuide";
 import Destination_Details_HowWeHelpStudents from "../layouts/destinationDetails/Destination_Details_HowWeHelpStudents";
 import Destination_Details_PracticalTips from "../layouts/destinationDetails/Destination_Details_PracticalTips";
+import SEO from "../layouts/SEO";
 
 const Destination_Details = () => {
   const { slug } = useParams();
@@ -60,6 +61,10 @@ const Destination_Details = () => {
 
   return (
     <>
+      <SEO
+        title={`Study in ${destination.name} | Tuition Fees, Visa & Work Rights | Global Alliance`}
+        description={`Explore study opportunities in ${destination.name} with Global Alliance. Discover tuition fees, universities, admission requirements, scholarships, student visa options, work rights and post-study opportunities.`}
+      />
       <Breadcrumb items={breadcrumbItems} />
       <Destinaion_Details_Banner destination={destination} />
       <Destination_Details_Menu />
@@ -73,18 +78,20 @@ const Destination_Details = () => {
       <Destination_Details_CareerOpportunities destination={destination} />
       <Destination_Details_PopularCourses destination={destination} />
       <Destination_Details_AdmissionReqEligibility destination={destination} />
-      <Destination_Details_IntakesAndDeadlines destination={destination}/>
-      <Destination_Details_ScholarshipsFunding destination={destination}/>
-      <Destination_Details_ApplicationProcess destination={destination}/>
-      <Destination_Details_DocumentChecklist destination={destination}/>
-      <Destination_Details_HowWeHelpStudents destination={destination}/>
-      <Destination_Details_PracticalTips destination={destination}/>
-      <Destination_Details_PartTimeWork destination={destination}/>
-      <Destination_Details_WorkRightsDuringAfter destination={destination}/>
-      <Destination_Details_WorkRightsPostStudyWorkPr destination={destination}/>
-      <Destination_Details_B2bOpportunities destination={destination}/>
-      <Destination_Details_PartnerOperatingGuide destination={destination}/>
-      <Destination_Details_Faq destination={destination}/>
+      <Destination_Details_IntakesAndDeadlines destination={destination} />
+      <Destination_Details_ScholarshipsFunding destination={destination} />
+      <Destination_Details_ApplicationProcess destination={destination} />
+      <Destination_Details_DocumentChecklist destination={destination} />
+      <Destination_Details_HowWeHelpStudents destination={destination} />
+      <Destination_Details_PracticalTips destination={destination} />
+      <Destination_Details_PartTimeWork destination={destination} />
+      <Destination_Details_WorkRightsDuringAfter destination={destination} />
+      <Destination_Details_WorkRightsPostStudyWorkPr
+        destination={destination}
+      />
+      <Destination_Details_B2bOpportunities destination={destination} />
+      <Destination_Details_PartnerOperatingGuide destination={destination} />
+      <Destination_Details_Faq destination={destination} />
     </>
   );
 };
