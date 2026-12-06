@@ -51,7 +51,7 @@ const RecruiterBanner = () => {
           </Container>
         </div>
       </div>
-      <style jsx global>{`
+      <style>{`
         @keyframes reveal {
           from {
             opacity: 0;

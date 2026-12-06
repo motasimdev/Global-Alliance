@@ -124,7 +124,7 @@ const FeatureCard = ({ feature, index }) => {
         <div className="absolute top-4 left-4 w-24 h-24 md:w-32 md:h-32 rounded-full border-2 border-secondary/20" />
         <div className="absolute bottom-8 right-8 w-16 h-16 md:w-20 md:h-20 rounded-full border border-secondary/20" />
       </div>
-      <style jsx global>{`
+      <style>{`
         @keyframes reveal {
           from {
             opacity: 0;

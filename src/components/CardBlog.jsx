@@ -85,14 +85,14 @@ const CardBlog = ({
 
             <div className="relative">
              
-              <button
+              <div
                 className=" hover:text-secondary rounded cursor-pointer transition p-1"
                 onClick={handleCopy}
                 aria-label="Copy Blog Link"
               >
                 <FaShareAlt size={16} />
 
-              </button>
+              </div>
               {copied && (
                 <span className="absolute bottom-5 right-0 ml-2 text-xs text-gray-400">
                   Copied!

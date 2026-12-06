@@ -71,7 +71,6 @@ const Recruiter_OurOffer = () => {
               opacity: 0,
               animation: inView ? "reveal 700ms ease-out 300ms both" : "none",
             }}
-            F
             className="relative aspect-7/5 lg:aspect-5/4 rounded-2xl overflow-hidden bg-tertiary/50 shadow-xl group"
           >
             <img
@@ -116,7 +115,7 @@ const Recruiter_OurOffer = () => {
           </div>
         </div>
       </Container>
-      <style jsx global>{`
+      <style>{`
         @keyframes reveal {
           from {
             opacity: 0;

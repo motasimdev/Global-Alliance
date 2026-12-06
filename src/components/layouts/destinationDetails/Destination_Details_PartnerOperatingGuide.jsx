@@ -41,7 +41,7 @@ const Destination_Details_PartnerOperatingGuide = ({ destination }) => {
             ))}
           </div>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

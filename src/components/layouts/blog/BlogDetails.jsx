@@ -95,7 +95,7 @@ const BlogDetails = () => {
             </aside>
           </div>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

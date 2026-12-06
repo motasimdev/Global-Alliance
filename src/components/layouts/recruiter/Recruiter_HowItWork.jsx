@@ -44,13 +44,18 @@ const Recruiter_HowItWork = () => {
     <section className="relative py-15 md:py-20 lg:py-24 bg-tertiary/30 mb-10 lg:mb-16">
       <Container>
         <div className="text-center mb-12 md:mb-16">
-          <Kicker style={{ transitionDelay: "0ms" }} text={"HOW IT WORKS"}/> 
+          <Kicker style={{ transitionDelay: "0ms" }} text={"HOW IT WORKS"} />
           <Heading
-          style={{ transitionDelay: "120ms" }}
+            style={{ transitionDelay: "120ms" }}
             text={"How It Works"}
             className={"text-secondary pt-1 pb-1 md:pb-2 lg:pb-4"}
           />
-          <SubHeading style={{ transitionDelay: "240ms" }} text={"Becoming a recruitment partner involves a simple, structured process. We guide you through each step to ensure a smooth and successful collaboration."}/>
+          <SubHeading
+            style={{ transitionDelay: "240ms" }}
+            text={
+              "Becoming a recruitment partner involves a simple, structured process. We guide you through each step to ensure a smooth and successful collaboration."
+            }
+          />
         </div>
 
         <div className="relative">
@@ -93,7 +98,7 @@ const Recruiter_HowItWork = () => {
           </div>
         </div>
       </Container>
-      <style jsx global>{`
+      <style>{`
         @keyframes reveal {
           from {
             opacity: 0;

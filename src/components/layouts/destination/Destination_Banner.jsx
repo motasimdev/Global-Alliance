@@ -12,12 +12,6 @@ const Destination_Banner = () => {
   const [ref2, inView2] = useInView(observerOptions);
   return (
     <>
-      <link
-        rel="preload"
-        as="image"
-        href="/src/assets/destination/destination-banner.webp"
-        fetchpriority="high"
-      />
       <section className="relative shadow-xl pb-20 lg:pb-35">
         <div className="absolute inset-0 block bg-[url(/src/assets/destination/destination-banner.webp)] bg-no-repeat bg-center bg-cover"></div>
         <Container>
@@ -56,7 +50,7 @@ const Destination_Banner = () => {
         {/* </section>
       <section className="bg-[#E1E1E1] shadow-lg"> */}
 
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

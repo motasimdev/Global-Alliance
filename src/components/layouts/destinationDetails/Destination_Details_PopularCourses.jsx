@@ -64,7 +64,7 @@ const Destination_Details_PopularCourses = ({ destination = {} }) => {
             })}
           </div>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

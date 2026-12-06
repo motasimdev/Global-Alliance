@@ -118,7 +118,7 @@ const Destination_Card = ({ destination = {}, index }) => {
           </div>
         </div>
       </div>
-      <style jsx global>{`
+      <style>{`
         @keyframes reveal {
           from {
             opacity: 0;

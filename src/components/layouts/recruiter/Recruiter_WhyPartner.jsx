@@ -78,7 +78,7 @@ const Recruiter_WhyPartner = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {benefits.map((benefit, index) => (
-            <BenefitCard key={index} benefit={benefit} index={index}/>
+            <BenefitCard key={index} benefit={benefit} index={index} />
           ))}
         </div>
       </Container>
@@ -97,10 +97,12 @@ const BenefitCard = ({ benefit, index }) => {
 
   return (
     <div
-    ref={ref}
+      ref={ref}
       style={{
         opacity: 0,
-        animation: inView ? `reveal 700ms ease-out ${index * 100}ms both` : "none",
+        animation: inView
+          ? `reveal 700ms ease-out ${index * 100}ms both`
+          : "none",
       }}
       className="relative group bg-white rounded-2xl border border-secondary/10 shadow-lg hover:shadow-2xl transition hover:-translate-y-1 duration-300 p-6 md:p-8"
     >
@@ -116,7 +118,7 @@ const BenefitCard = ({ benefit, index }) => {
         text={benefit.description}
         className="text-secondary/80 leading-relaxed"
       />
-      <style jsx global>{`
+      <style>{`
         @keyframes reveal {
           from {
             opacity: 0;

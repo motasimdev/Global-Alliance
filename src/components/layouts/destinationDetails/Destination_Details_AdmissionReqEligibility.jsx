@@ -113,7 +113,7 @@ const Destination_Details_AdmissionReqEligibility = ({ destination = {} }) => {
                   </div>
                   <ul className="space-y-2 pl-7">
                     {items.map((item, index) => (
-                      <li 
+                      <li
                         key={index}
                         className="text-sm md:text-base text-secondary/80 flex items-start gap-2 transition-all duration-200 hover:pl-1 group"
                       >
@@ -148,7 +148,7 @@ const Destination_Details_AdmissionReqEligibility = ({ destination = {} }) => {
             )}
           </div>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

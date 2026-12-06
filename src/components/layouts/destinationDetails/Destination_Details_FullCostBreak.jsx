@@ -132,7 +132,7 @@ const Destination_Details_FullCostBreak = ({ destination = {} }) => {
             </div>
           </div>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

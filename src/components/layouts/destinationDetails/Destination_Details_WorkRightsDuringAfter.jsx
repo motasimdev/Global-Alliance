@@ -17,7 +17,10 @@ const Card = ({ icon, data }) => {
   // ....animation
   const d = data || {};
   return (
-    <div ref={ref} className="bg-white rounded-2xl border border-secondary/10 shadow-sm p-5 md:p-6 transition-all duration-300 hover:shadow-md hover:-translate-y-1 hover:border-primary/30 group">
+    <div
+      ref={ref}
+      className="bg-white rounded-2xl border border-secondary/10 shadow-sm p-5 md:p-6 transition-all duration-300 hover:shadow-md hover:-translate-y-1 hover:border-primary/30 group"
+    >
       <div className="flex flex-col items-center gap-2 mb-3">
         <div className="text-primary/90 text-5xl transition-transform duration-300 group-hover:scale-110">
           {icon}
@@ -111,7 +114,7 @@ const Destination_Details_WorkRightsDuringAfter = ({ destination }) => {
             <Card icon={<FaBriefcase />} data={data.afterStudy} />
           </div>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

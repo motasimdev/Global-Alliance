@@ -78,7 +78,7 @@ const Destination_Details_WorkRightsPostStudyWorkPr = ({ destination }) => {
 
           {prNotes && (
             <div
-            ref={ref2}
+              ref={ref2}
               style={{
                 opacity: 0,
                 animation: inView2 ? `reveal 700ms ease-out 80ms both` : "none",
@@ -94,7 +94,7 @@ const Destination_Details_WorkRightsPostStudyWorkPr = ({ destination }) => {
             </div>
           )}
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

@@ -64,7 +64,9 @@ const Destination_Details_WhyStudy = ({ destination }) => {
               <div
                 style={{
                   opacity: 0,
-                  animation: inView ? `reveal 700ms ease-out 120ms both` : "none",
+                  animation: inView
+                    ? `reveal 700ms ease-out 120ms both`
+                    : "none",
                 }}
                 className=""
               >
@@ -76,7 +78,7 @@ const Destination_Details_WhyStudy = ({ destination }) => {
             </div>
           </section>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

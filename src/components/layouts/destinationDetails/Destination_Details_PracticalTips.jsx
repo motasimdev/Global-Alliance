@@ -167,7 +167,7 @@ const Destination_Details_PracticalTips = ({ destination }) => {
                   style={{
                     opacity: 0,
                     animation: inView
-                      ? `reveal 700ms ease-out ${index*100}ms both`
+                      ? `reveal 700ms ease-out ${index * 100}ms both`
                       : "none",
                   }}
                   className="text-sm md:text-base text-secondary/80 leading-relaxed flex-1"
@@ -178,7 +178,7 @@ const Destination_Details_PracticalTips = ({ destination }) => {
             ))}
           </div>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

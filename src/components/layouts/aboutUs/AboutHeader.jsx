@@ -43,7 +43,7 @@ const AboutHeader = () => {
             </div>
           </Container>
         </div>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;

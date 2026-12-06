@@ -123,7 +123,7 @@ const Destination_Details_PartTimeWork = ({ destination }) => {
             </Block>
           </div>
         </Container>
-        <style jsx global>{`
+        <style>{`
           @keyframes reveal {
             from {
               opacity: 0;
