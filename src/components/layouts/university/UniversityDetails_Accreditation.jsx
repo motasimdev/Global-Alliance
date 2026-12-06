@@ -32,9 +32,9 @@ const UniversityDetails_Accreditation = ({ university }) => {
             }}
             className="text-center"
           >
-            <h3 className="text-3xl font-bold tracking-tight text-secondary md:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-secondary md:text-4xl">
               Accreditation & Recognition
-            </h3>
+            </h2>
             {/* decorative divider line */}
             <div className="mx-auto my-4 h-1 w-16 rounded-full bg-primary md:my-5" />
           </div>

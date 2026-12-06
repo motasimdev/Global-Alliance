@@ -49,7 +49,7 @@ const UniversityDetails_Admission = ({ university }) => {
               <FaGraduationCap className="text-primary text-base" />
               Admissions & Requirements
             </span>
-            <h3
+            <h2
               ref={ref2}
               style={{
                 opacity: 0,
@@ -58,7 +58,7 @@ const UniversityDetails_Admission = ({ university }) => {
               className="mt-4 text-3xl font-bold tracking-tight text-secondary md:text-4xl"
             >
               Admission Criteria & English Proficiency
-            </h3>
+            </h2>
             <div className="mx-auto my-4 h-1 w-16 rounded-full bg-primary" />
             <p
               ref={ref3}

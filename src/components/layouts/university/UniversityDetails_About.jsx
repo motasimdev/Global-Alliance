@@ -45,7 +45,7 @@ const UniversityDetails_About = ({ university }) => {
           </div>
 
           {/* heading */}
-          <h3
+          <h2
             ref={ref2}
             style={{
               opacity: 0,
@@ -54,7 +54,7 @@ const UniversityDetails_About = ({ university }) => {
             className="text-center text-3xl font-bold tracking-tight text-secondary md:text-4xl lg:text-[40px]"
           >
             Overview of <span className="text-primary">{university.name}</span>
-          </h3>
+          </h2>
 
           {/* decorative divider line */}
           <div className="mx-auto my-6 h-1 w-20 rounded-full bg-primary md:my-8" />

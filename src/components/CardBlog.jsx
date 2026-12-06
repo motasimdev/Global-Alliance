@@ -79,15 +79,6 @@ const CardBlog = ({
           {/* Meta Info */}
           <div className="mb-3 flex items-center justify-between text-xs text-gray-500">
             <div className="flex items-center gap-2">
-              {/* <div className="h-10 w-10 ">
-                <img
-                  src={miniLogo}
-                  alt="logo"
-                  className="h-full w-full rounded-full"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div> */}
               <FaCalendarAlt size={14} />
               <span>{date}</span>
             </div>
@@ -95,8 +86,9 @@ const CardBlog = ({
             <div className="relative">
              
               <button
-                className=" hover:text-secondary rounded cursor-pointer transition"
+                className=" hover:text-secondary rounded cursor-pointer transition p-1"
                 onClick={handleCopy}
+                aria-label="Copy Blog Link"
               >
                 <FaShareAlt size={16} />
 

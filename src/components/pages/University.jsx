@@ -158,7 +158,6 @@ const University = ({ id }) => {
               </div>
               {/* ======= search coures ======== */}
 
-
               {/* ========== dropdown menus ===== */}
 
               <div className="md:w-1/3">
@@ -171,6 +170,7 @@ const University = ({ id }) => {
                   isMulti
                   options={degreeOptions}
                   isSearchable={false}
+                  aria-label="Select degree level"
                 />
               </div>
               {/* ========== dropdown menus ===== */}

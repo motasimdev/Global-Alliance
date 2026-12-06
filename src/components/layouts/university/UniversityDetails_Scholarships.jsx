@@ -39,7 +39,7 @@ const UniversityDetails_Scholarships = ({ university }) => {
               <FaAward className="text-primary text-base" />
               Financial Aid & Scholarships
             </span>
-            <h3
+            <h2
               ref={ref2}
               style={{
                 opacity: 0,
@@ -48,7 +48,7 @@ const UniversityDetails_Scholarships = ({ university }) => {
               className="mt-4 text-3xl font-bold tracking-tight text-secondary md:text-4xl"
             >
               Scholarships & Funding Opportunities
-            </h3>
+            </h2>
             <div className="mx-auto my-4 h-1 w-16 rounded-full bg-primary" />
             <p
               ref={ref3}
@@ -98,16 +98,18 @@ const ScholarshipCard = ({ scholarship, index }) => {
   const [ref, inView] = useInView(observerOptions);
 
   return (
+    <ul>
+
     <li
       ref={ref}
       style={{
         opacity: 0,
         animation: inView
-          ? `uda-reveal 700ms ease-out ${index * 100}ms both`
-          : "none",
+        ? `uda-reveal 700ms ease-out ${index * 100}ms both`
+        : "none",
       }}
       className="flex items-start gap-4 rounded-3xl border border-gray-200 bg-gray-50/60 p-6 md:p-8 shadow-xs transition-all duration-200 hover:border-primary/40 hover:bg-white hover:shadow-md"
-    >
+      >
       <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-tertiary/40 text-primary mt-0.5">
         <HiOutlineCheckCircle className="text-2xl" />
       </div>
@@ -121,6 +123,7 @@ const ScholarshipCard = ({ scholarship, index }) => {
         </p>
       </div>
     </li>
+      </ul>
   );
 };
 
