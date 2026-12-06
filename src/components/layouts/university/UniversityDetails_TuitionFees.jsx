@@ -112,9 +112,9 @@ const UniversityDetails_TuitionFees = ({ university }) => {
                       animation: inView4 ? `uda-reveal 700ms 0ms both` : "none",
                     }}
                   >
-                    <h4 className="text-2xl font-bold text-secondary">
+                    <h3 className="text-2xl font-bold text-secondary">
                       Undergraduate Fees
-                    </h4>
+                    </h3>
                     <p className="text-sm text-gray-500">
                       Bachelor's degree fee structure
                     </p>
@@ -161,9 +161,9 @@ const UniversityDetails_TuitionFees = ({ university }) => {
                 {undergraduate.additionalFees &&
                   undergraduate.additionalFees.length > 0 && (
                     <div className="mb-6">
-                      <h5 className="text-sm font-bold uppercase tracking-wider text-secondary mb-3">
+                      <h4 className="text-sm font-bold uppercase tracking-wider text-secondary mb-3">
                         Additional Fees
-                      </h5>
+                      </h4>
                       <div className="overflow-x-auto">
                         <table className="w-full text-left border-collapse rounded-xl overflow-hidden border border-gray-100">
                           <thead>
@@ -212,10 +212,10 @@ const UniversityDetails_TuitionFees = ({ university }) => {
                 {/* Notes List */}
                 {undergraduate.notes && undergraduate.notes.length > 0 && (
                   <div className="rounded-2xl bg-gray-50 p-5 border border-gray-100">
-                    <h5 className="text-xs font-bold uppercase tracking-wider text-secondary mb-2 flex items-center gap-1.5">
+                    <p className="text-xs font-bold uppercase tracking-wider text-secondary mb-2 flex items-center gap-1.5">
                       <HiOutlineInformationCircle className="text-primary text-base" />
                       Undergraduate Notes
-                    </h5>
+                    </p>
                     <ul className="list-disc list-inside space-y-1 text-sm text-gray-600">
                       {undergraduate.notes.map((noteText, idx) => (
                         <FeeNote key={idx} note={noteText} index={idx} />
@@ -240,9 +240,9 @@ const UniversityDetails_TuitionFees = ({ university }) => {
                       animation: inView5 ? `uda-reveal 700ms 0ms both` : "none",
                     }}
                   >
-                    <h4 className="text-2xl font-bold text-secondary">
+                    <h3 className="text-2xl font-bold text-secondary">
                       Postgraduate Fees
-                    </h4>
+                    </h3>
                     <p className="text-sm text-gray-500">
                       Master's & PhD fee structure
                     </p>
@@ -289,9 +289,9 @@ const UniversityDetails_TuitionFees = ({ university }) => {
                 {postgraduate.additionalFees &&
                   postgraduate.additionalFees.length > 0 && (
                     <div className="mb-6">
-                      <h5 className="text-sm font-bold uppercase tracking-wider text-secondary mb-3">
+                      <h4 className="text-sm font-bold uppercase tracking-wider text-secondary mb-3">
                         Additional Fees
-                      </h5>
+                      </h4>
                       <div className="overflow-x-auto">
                         <table className="w-full text-left border-collapse rounded-xl overflow-hidden border border-gray-100">
                           <thead>
@@ -340,10 +340,10 @@ const UniversityDetails_TuitionFees = ({ university }) => {
                 {/* Notes List */}
                 {postgraduate.notes && postgraduate.notes.length > 0 && (
                   <div className="rounded-2xl bg-gray-50 p-5 border border-gray-100">
-                    <h5 className="text-xs font-bold uppercase tracking-wider text-secondary mb-2 flex items-center gap-1.5">
+                    <p className="text-xs font-bold uppercase tracking-wider text-secondary mb-2 flex items-center gap-1.5">
                       <HiOutlineInformationCircle className="text-primary text-base" />
                       Postgraduate Notes
-                    </h5>
+                    </p>
                     <ul className="list-disc list-inside space-y-1 text-sm text-gray-600">
                       {postgraduate.notes.map((noteText, idx) => (
                         <FeeNote key={idx} note={noteText} index={idx} />

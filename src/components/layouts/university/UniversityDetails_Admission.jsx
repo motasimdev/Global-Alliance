@@ -88,9 +88,9 @@ const UniversityDetails_Admission = ({ university }) => {
                       animation: inView4 ? `uda-reveal 700ms 0ms both` : "none",
                     }}
                   >
-                    <h4 className="text-2xl font-bold text-secondary">
+                    <h3 className="text-2xl font-bold text-secondary">
                       Undergraduate Admission
-                    </h4>
+                    </h3>
                     <p className="text-sm text-gray-500">
                       Bachelor's degree entry requirements
                     </p>
@@ -119,9 +119,9 @@ const UniversityDetails_Admission = ({ university }) => {
                       animation: inView7 ? `uda-reveal 700ms 0ms both` : "none",
                     }}
                   >
-                    <h4 className="text-2xl font-bold text-secondary">
+                    <h3 className="text-2xl font-bold text-secondary">
                       Postgraduate Admission
-                    </h4>
+                    </h3>
                     <p className="text-sm text-gray-500">
                       Master's & PhD entry requirements
                     </p>
@@ -153,9 +153,9 @@ const UniversityDetails_Admission = ({ university }) => {
                     <FaLanguage className="text-2xl" />
                   </div>
                   <div>
-                    <h4 className="text-2xl font-bold">
+                    <h3 className="text-2xl font-bold">
                       English Language Requirements
-                    </h4>
+                    </h3>
                     <p className="text-white/80 text-sm mt-1">
                       Accepted minimum test scores for international students
                     </p>

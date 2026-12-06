@@ -108,9 +108,9 @@ const CourseCard = ({ course, index }) => {
       <div>
         {/* top row: name & study level badges */}
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
-          <h4 className="text-xl font-bold text-secondary group-hover:text-primary transition-colors duration-200">
+          <h3 className="text-xl font-bold text-secondary group-hover:text-primary transition-colors duration-200">
             {course.name}
-          </h4>
+          </h3>
           {course.studyLevels && course.studyLevels.length > 0 && (
             <div className="flex flex-wrap gap-1.5 shrink-0">
               {course.studyLevels.map((level, idx) => (

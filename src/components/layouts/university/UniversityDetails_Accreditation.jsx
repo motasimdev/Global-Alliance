@@ -94,7 +94,7 @@ const AccreditationCard = ({ item, index }) => {
         <FaAward className="text-2xl" />
       </div>
 
-      <h4 className="text-xl font-bold text-secondary">{item}</h4>
+      <p className="text-xl font-bold text-secondary">{item}</p>
 
       <p className="mt-2 text-sm text-gray-600">
         Officially accredited and recognized for academic excellence.

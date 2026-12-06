@@ -112,7 +112,7 @@ const IntakeCard = ({ intake, index }) => {
           <FaRegCalendarAlt className="text-2xl" />
         </div>
         <div>
-          <h4 className="text-xl font-bold text-secondary">{intake} Intake</h4>
+          <h3 className="text-xl font-bold text-secondary">{intake} Intake</h3>
           <p className="text-sm text-gray-500">Main Academic Term</p>
         </div>
       </div>
