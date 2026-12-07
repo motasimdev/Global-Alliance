@@ -1,4 +1,3 @@
-
 import { useEffect } from "react";
 import { useLocation } from "react-router";
 
@@ -12,6 +11,7 @@ const SEO = ({
   image = DEFAULT_IMAGE,
   noindex = false,
   type = "website",
+  schema,
 }) => {
   const { pathname } = useLocation();
 
@@ -71,7 +71,64 @@ const SEO = ({
     setMeta("name", "twitter:description", description);
     setMeta("name", "twitter:image", image);
 
-  }, [title, description, image, noindex, type, pathname]);
+    // JSON-LD Structured Data
+    const scriptId = "seo-json-ld";
+    let scriptElement = document.getElementById(scriptId);
+
+    const baseGraph = [
+      {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        "name": "Global Alliance",
+        "url": SITE_URL,
+        "logo": `${SITE_URL}/logo.png`
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        "url": SITE_URL,
+        "name": "Global Alliance",
+        "publisher": {
+          "@id": `${SITE_URL}/#organization`
+        }
+      }
+    ];
+
+    let finalSchema = null;
+    if (schema) {
+      finalSchema = {
+        "@context": "https://schema.org",
+        "@graph": [
+          ...baseGraph,
+          ...(Array.isArray(schema) ? schema : [schema])
+        ]
+      };
+    } else {
+      finalSchema = {
+        "@context": "https://schema.org",
+        "@graph": baseGraph
+      };
+    }
+
+    if (finalSchema) {
+      if (!scriptElement) {
+        scriptElement = document.createElement("script");
+        scriptElement.id = scriptId;
+        scriptElement.type = "application/ld+json";
+        document.head.appendChild(scriptElement);
+      }
+      scriptElement.textContent = JSON.stringify(finalSchema);
+    } else if (scriptElement) {
+      scriptElement.remove();
+    }
+
+    return () => {
+      const el = document.getElementById(scriptId);
+      if (el) {
+        el.remove();
+      }
+    };
+  }, [title, description, image, noindex, type, pathname, schema]);
 
   return null;
 };

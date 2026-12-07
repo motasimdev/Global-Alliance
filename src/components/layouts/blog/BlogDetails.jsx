@@ -1,8 +1,6 @@
 import { useParams, Link } from "react-router";
 import { FaCalendarAlt } from "react-icons/fa";
 import blogs from "/src/data/blog.json";
-import PBase from "../../PBase";
-import { FaAngleRight } from "react-icons/fa6";
 import Container from "../../Container";
 import Breadcrumb from "../Breadcrumb";
 import { useInView } from "/src/hooks/useInView";
@@ -18,7 +16,7 @@ const BlogDetails = () => {
   const [ref, inView] = useInView(observerOptions);
   const [ref2, inView2] = useInView(observerOptions);
   // .... animation
-  
+
   const { slug } = useParams();
   const blog = blogs.find((b) => b.slug === slug);
   const relatedBlogs = blogs.filter((b) => b.slug !== slug);
@@ -31,17 +29,71 @@ const BlogDetails = () => {
     { to: "", label: blog.title },
   ];
 
+  // Safely parse date string like "20 Feb 2026" to "2026-02-20"
+  let parsedDatePublished;
+
+  if (blog.date) {
+    const months = {
+      Jan: "01",
+      Feb: "02",
+      Mar: "03",
+      Apr: "04",
+      May: "05",
+      Jun: "06",
+      Jul: "07",
+      Aug: "08",
+      Sep: "09",
+      Oct: "10",
+      Nov: "11",
+      Dec: "12",
+    };
+
+    const match = blog.date
+      .trim()
+      .match(/^(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})$/);
+
+    if (match) {
+      const [, day, month, year] = match;
+      const monthNumber = months[month];
+
+      if (monthNumber) {
+        const date = new Date(
+          Date.UTC(Number(year), Number(monthNumber) - 1, Number(day)),
+        );
+
+        if (
+          date.getUTCFullYear() === Number(year) &&
+          date.getUTCMonth() === Number(monthNumber) - 1 &&
+          date.getUTCDate() === Number(day)
+        ) {
+          parsedDatePublished = `${year}-${monthNumber}-${day.padStart(2, "0")}`;
+        }
+      }
+    }
+  }
+
+  const blogPostingSchema = {
+    "@type": "BlogPosting",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `https://globalalliance.my/blog/${blog.slug}`,
+    },
+    headline: blog.title,
+    description: blog.description,
+    image: blog.image,
+    ...(parsedDatePublished && { datePublished: parsedDatePublished }),
+    publisher: {
+      "@id": "https://globalalliance.my/#organization",
+    },
+  };
+
   return (
     <>
-     <SEO
-      title={`${blog.title} | Global Alliance`}
-      description={
-        blog.content
-          .replace(/\s+/g, " ")
-          .trim()
-          .slice(0, 155)
-      }
-    />
+      <SEO
+        title={`${blog.title} | Global Alliance`}
+        description={blog.description}
+        schema={blogPostingSchema}
+      />
       <Breadcrumb items={breadcrumbItems} />
 
       <section className="lg:pt-5 lg:pb-10">

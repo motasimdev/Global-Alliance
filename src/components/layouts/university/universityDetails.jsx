@@ -25,11 +25,28 @@ const UniversityDetails = () => {
     { to: "", label: universities.name },
   ];
 
+  const universitySchema = {
+    "@type": "CollegeOrUniversity",
+    ...(universities.name && { "name": universities.name }),
+    ...(universities.website && { "url": universities.website }),
+    ...(universities.description && { "description": universities.description }),
+    ...(universities.logo && { "logo": universities.logo }),
+    ...(universities.image && { "image": universities.image }),
+    ...((universities.city || universities.country) && {
+      "address": {
+        "@type": "PostalAddress",
+        ...(universities.city && { "addressLocality": universities.city }),
+        ...(universities.country && { "addressCountry": universities.country })
+      }
+    })
+  };
+
   return (
     <>
       <SEO
         title={`${universities.name} | Courses, Fees & Admissions | Global Alliance`}
         description={`Explore ${universities.name} in ${universities.city}, ${universities.country}. Discover courses, admission requirements, tuition fees, intakes and scholarships with Global Alliance.`}
+        schema={universitySchema}
       />
       <Breadcrumb items={breadcrumbItems} />
       <UniversityDetails_Banner university={universities} />
