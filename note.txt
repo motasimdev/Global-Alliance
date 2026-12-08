@@ -36,19 +36,6 @@ Message	Textarea
 Organisation Type-এর উদাহরণ: Education Agency, Independent Recruiter, Institutional Partner, Other।
 Submit button-এর text হতে পারে Submit Partnership Enquiry।
 
-#Page Title	প্রতিটি page-এর unique title
-#Meta Description-	প্রতিটি page-এর unique description
-#Canonical URL-	প্রতিটি page-এর সঠিক canonical
-#Open Graph-	Facebook/LinkedIn share preview
-#Twitter Cards-	Social sharing preview
-#Heading Structure-	সঠিক H1, H2, H3 hierarchy
-#Image SEO-	Meaningful alt text
-#Structured Data-	Organization, Breadcrumb, Article ইত্যাদি
-#Sitemap-	sitemap.xml তৈরি
-#Robots.txt-	Search engine crawling নির্দেশনা
-#Internal Links-	Page-গুলোর মধ্যে relevant linking
-
-#Production preview-তে website পরীক্ষা করা হয়েছে।
 
 #Google Apps Script URL ও form submission production-এ কাজ করছে কি না।
 #কোনো API key, password বা secret frontend code-এ আছে কি না।
@@ -66,15 +53,8 @@ Submit button-এর text হতে পারে Submit Partnership Enquiry।
 - Google Analytics 4 চাইলে setup করবে।
 - Bing Webmaster Tools-এও site submit করতে পারো।
 
-আমার প্রস্তাবিত কাজের ক্রম
-1. SEO component উন্নত করা — Open Graph, Twitter Card, Noindex।
-2. robots.txt তৈরি করা।
-3. sitemap.xml তৈরি করা।
-4. Prerendering প্রয়োজন কি না পরীক্ষা করা।
-5. Google Search Console সেটআপ করা।
-6. Final SEO audit।
-
 =========future e kono kisu add krle ei part kheal krte hbe=======
+
 Final Summary & Report
 
 1. Exact file created: public/sitemap.xml
@@ -94,4 +74,33 @@ Final Summary & Report
 7. Whether XML validation passed: Yes (well-formed XML format with correct XML declaration and standard http://www.sitemaps.org/schemas/sitemap/0.9 namespace).
 8. Whether all dynamic slugs were verified: Yes (every single slug from destinations.json, universities.json, and blog.json was verified against its dataset and mapped correctly to /destination/{slug}, /university-details/{slug}, and /blog/{slug} matching AppRoutes.jsx).
 9. Any missing, invalid, or ambiguous records found: None. All 75 dynamic records (9 destinations, 60 universities, 6 blogs) contained valid, non-empty slug fields and were fully included without duplicates or excluded routes (such as login, signup, error pages, or wildcards).
+
 =========future e kono kisu add krle ei part kheal krte hbe=======
+
+SEO Roadmap — পরবর্তী ধাপ
+1. এখন করব
+    Keyword Research
+   
+   কোন Search Term দিয়ে বাংলাদেশের শিক্ষার্থীরা Study Abroad Consultancy, University ও Admission Information খোঁজে, সেগুলো বের করব।
+2. On-Page SEO Audit
+   
+   Homepage, Destination, University ও Blog পেজের Title, Description, H1/H2 এবং Content পরীক্ষা করব।
+3. Internal Linking
+   
+   এক পেজ থেকে অন্য প্রাসঙ্গিক পেজে Link তৈরি করব।
+4. Content Optimization
+   
+   বিদ্যমান ৯টি Destination, ৬০টি University এবং Blog Content SEO-friendly করব।
+5. Google Search Console
+   
+   Hostinger Login ঠিক হলে Domain Verification ও Sitemap Submit করব।
+
+
+   1	Keyword Research	প্রায় শেষ
+2	Keyword Mapping	এখন
+3	On-Page SEO	Mapping-এর পর
+4	Content Optimization	On-Page-এর সঙ্গে
+5	Internal Linking	এরপর
+6	Technical SEO Audit	এরপর
+7	Search Console & Indexing	Domain live হলে
+8	Monitoring	নিয়মিত

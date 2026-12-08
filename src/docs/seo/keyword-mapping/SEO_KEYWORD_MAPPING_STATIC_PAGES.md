@@ -1,0 +1,556 @@
+# Global Alliance: SEO Keyword Mapping (8 Static Pages)
+
+Source document: [SEO_KEYWORD_RESEARCH.md](../keyword-research/SEO_KEYWORD_RESEARCH.md)
+Audience: Students and parents in Bangladesh, plus B2B recruitment partners and partner institutions.
+Mapping date: 8 December 2026.
+
+> **Important Evidence & Demand Note:**
+> Per `SEO_KEYWORD_RESEARCH.md`, search volume and keyword difficulty are **Not available** for all keywords.
+>
+> - **`E` (Evidenced wording):** Phrase observed in live titles, headings, or body copy of competitors/institutions. Indicates real-world usage, **not** proven search demand.
+> - **`S` (Suggested):** Hypothesis built from search patterns and Bangladeshi student vocabulary; **not** verified search demand. Validate all mapped keywords in Google Keyword Planner (Bangladesh) and Google Search Console after launch.
+> - **`[Conditional]`:** Keyword must only be used on the live page if Global Alliance factually meets the stated business condition (office location, certification, authorisation, platform, or service).
+
+---
+
+## 1. Home
+
+- **Page Name:** Home
+- **Primary Keyword:** `study abroad consultancy in Bangladesh`
+- **Secondary Keywords:** `study abroad consultants in Bangladesh`, `education consultancy firm in Bangladesh`, `international education consultancy Bangladesh`, `student visa consultancy in Bangladesh`, `study abroad admission and visa assistance`, `study abroad counselling Bangladesh`, `free study abroad counselling Bangladesh`, `study abroad pre-departure support`, `study abroad from Bangladesh`, `study abroad for Bangladeshi students`, `study abroad application support`, `study abroad guidance for parents`, `study abroad after HSC`, `Global Alliance education consultancy`, `Global Alliance study abroad`
+- **Dominant Search Intent:** Commercial (broad service discovery + brand navigation)
+
+| Keyword                                        | Role (Primary/Secondary) | Search Intent            | Recommended Placement                                                | Basis (E/S) |
+| ---------------------------------------------- | ------------------------ | ------------------------ | -------------------------------------------------------------------- | ----------- |
+| study abroad consultancy in Bangladesh         | Primary                  | Commercial               | SEO Title, Meta Description, H1, Intro paragraph                     | E           |
+| study abroad consultants in Bangladesh         | Secondary                | Commercial               | H2 (Services overview), Main content                                 | E           |
+| education consultancy firm in Bangladesh       | Secondary                | Commercial               | Main content (Who we help / Overview)                                | E           |
+| international education consultancy Bangladesh | Secondary                | Commercial               | Meta Description, H2/H3, Main content                                | E           |
+| student visa consultancy in Bangladesh         | Secondary                | Commercial/Transactional | H2/H3 (Visa support section), Main content                           | E           |
+| study abroad admission and visa assistance     | Secondary                | Commercial               | H2/H3 (Core services), Main content                                  | E           |
+| study abroad counselling Bangladesh            | Secondary                | Commercial               | H2/H3 (Counselling section), Main content                            | E           |
+| free study abroad counselling Bangladesh       | Secondary                | Transactional            | CTA / Counselling block `[Conditional: only if counselling is free]` | E           |
+| study abroad pre-departure support             | Secondary                | Commercial               | H3 (Process steps), Main content `[Conditional: only if offered]`    | E           |
+| study abroad from Bangladesh                   | Secondary                | Informational/Commercial | Main content (Intro / Hero subcopy)                                  | E           |
+| study abroad for Bangladeshi students          | Secondary                | Informational/Commercial | H2, Main content                                                     | E           |
+| study abroad application support               | Secondary                | Commercial               | H3 (Application process), Main content                               | S           |
+| study abroad guidance for parents              | Secondary                | Commercial               | H3 / Audience section, Main content                                  | S           |
+| study abroad after HSC                         | Secondary                | Informational/Commercial | H3 / Student pathways section, Main content                          | S           |
+| Global Alliance education consultancy          | Secondary                | Navigational             | SEO Title (brand suffix), Main content                               | S           |
+| Global Alliance study abroad                   | Secondary                | Navigational             | Meta Description, Footer/Brand intro                                 | S           |
+
+### Keyword Placement (Home)
+
+- **SEO Title:** `study abroad consultancy in Bangladesh`, `Global Alliance education consultancy`
+- **Meta Description:** `study abroad consultancy in Bangladesh`, `international education consultancy Bangladesh`, `Global Alliance study abroad`
+- **H1:** `study abroad consultancy in Bangladesh`
+- **H2/H3 Headings:** `study abroad consultants in Bangladesh`, `study abroad admission and visa assistance`, `student visa consultancy in Bangladesh`, `study abroad counselling Bangladesh`, `study abroad for Bangladeshi students`, `study abroad pre-departure support` `[Conditional]`, `study abroad application support`, `study abroad guidance for parents`, `study abroad after HSC`
+- **Main Content:** `education consultancy firm in Bangladesh`, `study abroad from Bangladesh`, `free study abroad counselling Bangladesh` `[Conditional]`, `Global Alliance education consultancy`
+
+### Excluded Keywords (Home)
+
+- **Local / office-specific terms** (`study abroad consultancy near me`, `study abroad consultants in Dhaka`, `study abroad consultants in Chattogram`, `study abroad consultants in Sylhet`, etc.) -> Belong to **Contact**.
+- **Trust & credential verification terms** (`trusted study abroad consultancy in Bangladesh`, `trustworthy study abroad consultant`, `authorised education agent in Bangladesh`, `British Council certified education agent Bangladesh`, `visa success rate of study abroad consultancy`) -> Belong to **About Us**.
+- **Destination & country terms** (`best countries to study abroad for Bangladeshi students`, `study in Malaysia from Bangladesh`, `study in Spain from Bangladesh`, `study in France from Bangladesh`) -> Belong to **Destination** and destination detail pages.
+- **University listing / filter terms** (`universities abroad for Bangladeshi students`, `English-taught universities for Bangladeshi students`) -> Belong to **University**.
+- **B2B recruiter & institutional partner terms** (`study abroad recruiter in Bangladesh`, `international student recruitment in Bangladesh`) -> Belong to **Recruiter** and **Become a Partner**.
+- **Informational guide / blog terms** (`study abroad guide for Bangladeshi students`, `how to choose a study abroad consultant`) -> Belong to **Blogs** and individual blog posts.
+
+---
+
+## 2. About Us
+
+- **Page Name:** About Us
+- **Primary Keyword:** `trusted study abroad consultancy in Bangladesh`
+- **Secondary Keywords:** `trustworthy study abroad consultant`, `reliable education consultancy in Bangladesh`, `authorised education agent in Bangladesh`, `British Council certified education agent Bangladesh`, `visa success rate of study abroad consultancy`, `experienced study abroad consultants Bangladesh`, `ethical study abroad consultancy`, `transparent study abroad consultancy fees`, `education consultancy company in Bangladesh`, `study abroad consultancy with global network`, `how study abroad consultants help students`, `are study abroad consultants worth it`, `about Global Alliance education`, `Global Alliance Bangladesh`, `Global Alliance international education consultancy`, `Global Alliance team`
+- **Dominant Search Intent:** Commercial (trust & credibility verification)
+
+| Keyword                                              | Role (Primary/Secondary) | Search Intent            | Recommended Placement                                                       | Basis (E/S) |
+| ---------------------------------------------------- | ------------------------ | ------------------------ | --------------------------------------------------------------------------- | ----------- |
+| trusted study abroad consultancy in Bangladesh       | Primary                  | Commercial (trust)       | SEO Title, Meta Description, H1, Intro paragraph                            | E           |
+| trustworthy study abroad consultant                  | Secondary                | Commercial (trust)       | H2 (Why trust us), Main content                                             | E           |
+| education consultancy company in Bangladesh          | Secondary                | Commercial/Navigational  | Meta Description, Main content (Company overview)                           | E           |
+| authorised education agent in Bangladesh             | Secondary                | Commercial (trust)       | H2/H3 (Accreditations & authorisations) `[Conditional: only if authorised]` | E           |
+| British Council certified education agent Bangladesh | Secondary                | Commercial (trust)       | H3 / Credentials block `[Conditional: only if certified]`                   | E           |
+| visa success rate of study abroad consultancy        | Secondary                | Informational/Commercial | H2/H3 / Proof block `[Conditional: only if verified data exists]`           | E           |
+| study abroad consultancy with global network         | Secondary                | Commercial (trust)       | H2/H3, Main content `[Conditional: only if network exists]`                 | E           |
+| reliable education consultancy in Bangladesh         | Secondary                | Commercial (trust)       | Main content (Trust pillars)                                                | S           |
+| experienced study abroad consultants Bangladesh      | Secondary                | Commercial (trust)       | H2/H3 (Experience / Team), Main content                                     | S           |
+| ethical study abroad consultancy                     | Secondary                | Commercial (trust)       | H3 (Values / Standards), Main content                                       | S           |
+| transparent study abroad consultancy fees            | Secondary                | Commercial (trust)       | H3 / FAQ block `[Conditional: only if fee policy is transparent/published]` | S           |
+| how study abroad consultants help students           | Secondary                | Informational            | H3 (FAQ block), Main content                                                | S           |
+| are study abroad consultants worth it                | Secondary                | Informational            | H3 (FAQ block), Main content                                                | S           |
+| about Global Alliance education                      | Secondary                | Navigational             | SEO Title (brand context), H2                                               | S           |
+| Global Alliance Bangladesh                           | Secondary                | Navigational             | Meta Description, Main content                                              | S           |
+| Global Alliance international education consultancy  | Secondary                | Navigational             | Main content (Company profile)                                              | S           |
+| Global Alliance team                                 | Secondary                | Navigational             | H2/H3 (Leadership & counsellors section)                                    | S           |
+
+### Keyword Placement (About Us)
+
+- **SEO Title:** `trusted study abroad consultancy in Bangladesh`, `about Global Alliance education`
+- **Meta Description:** `trusted study abroad consultancy in Bangladesh`, `education consultancy company in Bangladesh`, `Global Alliance Bangladesh`
+- **H1:** `trusted study abroad consultancy in Bangladesh`
+- **H2/H3 Headings:** `trustworthy study abroad consultant`, `experienced study abroad consultants Bangladesh`, `Global Alliance team`, `ethical study abroad consultancy`, `authorised education agent in Bangladesh` `[Conditional]`, `British Council certified education agent Bangladesh` `[Conditional]`, `visa success rate of study abroad consultancy` `[Conditional]`, `how study abroad consultants help students` (FAQ), `are study abroad consultants worth it` (FAQ)
+- **Main Content:** `reliable education consultancy in Bangladesh`, `study abroad consultancy with global network` `[Conditional]`, `transparent study abroad consultancy fees` `[Conditional]`, `Global Alliance international education consultancy`
+
+### Excluded Keywords (About Us)
+
+- **Broad service head terms & "best/top" listicle terms** (`study abroad consultancy in Bangladesh`, `study abroad consultants in Bangladesh`, `top study abroad consultants in Bangladesh`, `best study abroad consultancy in Bangladesh`) -> Belong to **Home** (Cannibalization map explicitly excludes service terms and "best consultancy" lists from About Us).
+- **B2B university representation / recruitment partner terms** (`university representative in Bangladesh`, `university agent in Bangladesh`, `international student recruitment in Bangladesh`) -> Belong to **Become a Partner** (keep About Us student-facing; note `official university representative in Bangladesh` is left unused to prevent overlap).
+- **Local office & consultation booking terms** (`study abroad consultancy near me`, `study abroad consultants in Dhaka`, `free study abroad consultation`) -> Belong to **Contact**.
+- **Informational blog articles on trust/fraud** (`how to know if a study abroad consultancy is genuine`, `study abroad consultancy fraud Bangladesh`, `how to choose a study abroad consultant`) -> Belong to **Blogs** (individual blog posts).
+
+---
+
+## 3. University
+
+- **Page Name:** University
+- **Primary Keyword:** `universities abroad for Bangladeshi students`
+- **Secondary Keywords:** `university and course finder for Bangladeshi students`, `English-taught universities for Bangladeshi students`, `English-taught bachelor's programmes abroad`, `bachelor's degree abroad for Bangladeshi students`, `university admission requirements for Bangladeshi students`, `universities with intakes for Bangladeshi students`, `scholarships at universities for Bangladeshi students`, `public universities abroad for international students`, `partner universities for study abroad`, `QS ranked universities for Bangladeshi students`, `credit transfer programme for Bangladeshi students`, `best universities abroad for Bangladeshi students`, `affordable universities abroad for Bangladeshi students`, `universities accepting HSC students`, `postgraduate programmes abroad for Bangladeshi students`, `engineering universities abroad for Bangladeshi students`, `business and BBA universities abroad for Bangladeshi students`, `computer science universities abroad for Bangladeshi students`, `foundation programme abroad after HSC`
+- **Dominant Search Intent:** Informational/Commercial (country-neutral university & programme discovery)
+
+| Keyword                                                       | Role (Primary/Secondary) | Search Intent               | Recommended Placement                                                                           | Basis (E/S) |
+| ------------------------------------------------------------- | ------------------------ | --------------------------- | ----------------------------------------------------------------------------------------------- | ----------- |
+| universities abroad for Bangladeshi students                  | Primary                  | Informational/Commercial    | SEO Title, Meta Description, H1, Intro paragraph                                                | S           |
+| university and course finder for Bangladeshi students         | Secondary                | Informational/Transactional | H2 (Directory / Filter section), Main content                                                   | E           |
+| English-taught universities for Bangladeshi students          | Secondary                | Informational               | H2/H3 (Language filter / section), Main content                                                 | E           |
+| English-taught bachelor's programmes abroad                   | Secondary                | Informational               | H3 (Study level filter), Main content                                                           | E           |
+| bachelor's degree abroad for Bangladeshi students             | Secondary                | Informational               | H3, Main content                                                                                | E           |
+| university admission requirements for Bangladeshi students    | Secondary                | Informational               | H2/H3 (Entry criteria overview), Main content                                                   | E           |
+| universities with intakes for Bangladeshi students            | Secondary                | Informational               | H3 (Intake filter / notes), Main content                                                        | E           |
+| scholarships at universities for Bangladeshi students         | Secondary                | Informational               | H2/H3 (Scholarships overview), Main content `[Conditional: only if scholarship info is shown]`  | E           |
+| public universities abroad for international students         | Secondary                | Informational               | H3 (Institution type filter), Main content                                                      | E           |
+| partner universities for study abroad                         | Secondary                | Informational/Commercial    | H2/H3, Main content `[Conditional: only if listed institutions are actual partners]`            | E           |
+| QS ranked universities for Bangladeshi students               | Secondary                | Informational               | H3, Main content `[Conditional: only if verified QS-ranked universities are listed]`            | E           |
+| credit transfer programme for Bangladeshi students            | Secondary                | Informational               | H3 (Pathways), Main content `[Conditional: only if credit transfer is supported]`               | E           |
+| best universities abroad for Bangladeshi students             | Secondary                | Informational               | Meta Description, Main content                                                                  | S           |
+| affordable universities abroad for Bangladeshi students       | Secondary                | Informational               | H3 (Budget filter), Main content                                                                | S           |
+| universities accepting HSC students                           | Secondary                | Informational               | H3 (Qualification filter), Main content                                                         | S           |
+| postgraduate programmes abroad for Bangladeshi students       | Secondary                | Informational               | H3 (Study level filter), Main content                                                           | S           |
+| engineering universities abroad for Bangladeshi students      | Secondary                | Informational               | H3 / Subject tags, Main content                                                                 | S           |
+| business and BBA universities abroad for Bangladeshi students | Secondary                | Informational               | H3 / Subject tags, Main content                                                                 | S           |
+| computer science universities abroad for Bangladeshi students | Secondary                | Informational               | H3 / Subject tags, Main content                                                                 | S           |
+| foundation programme abroad after HSC                         | Secondary                | Informational               | H3 / Study level filter, Main content `[Conditional: only if foundation programmes are listed]` | S           |
+
+### Keyword Placement (University)
+
+- **SEO Title:** `universities abroad for Bangladeshi students`
+- **Meta Description:** `universities abroad for Bangladeshi students`, `best universities abroad for Bangladeshi students`, `university and course finder for Bangladeshi students`
+- **H1:** `universities abroad for Bangladeshi students`
+- **H2/H3 Headings:** `university and course finder for Bangladeshi students`, `English-taught universities for Bangladeshi students`, `university admission requirements for Bangladeshi students`, `universities with intakes for Bangladeshi students`, `scholarships at universities for Bangladeshi students` `[Conditional]`, `partner universities for study abroad` `[Conditional]`, `affordable universities abroad for Bangladeshi students`, `universities accepting HSC students`
+- **Main Content:** `English-taught bachelor's programmes abroad`, `bachelor's degree abroad for Bangladeshi students`, `postgraduate programmes abroad for Bangladeshi students`, `public universities abroad for international students`, `QS ranked universities for Bangladeshi students` `[Conditional]`, `credit transfer programme for Bangladeshi students` `[Conditional]`, `engineering universities abroad for Bangladeshi students`, `business and BBA universities abroad for Bangladeshi students`, `computer science universities abroad for Bangladeshi students`, `foundation programme abroad after HSC` `[Conditional]`
+
+### Excluded Keywords (University)
+
+- **Individual university-name keywords** (e.g., University of Malaya, UKM, UPM, USM, UTM, or any specific university name) -> Belong to individual **University detail pages**.
+- **Country head terms & destination-specific university queries** (`study in Malaysia from Bangladesh`, `Malaysia university requirements for Bangladeshi students`, `best countries to study abroad for Bangladeshi students`, `English-taught master's programmes in Europe`) -> Belong to **Destination** and **Destination detail pages**.
+- **Broad consultancy service keywords** (`study abroad consultancy in Bangladesh`, `student visa consultancy in Bangladesh`) -> Belong to **Home**.
+- **B2B university partnership keywords** (`student recruitment partner Bangladesh universities`, `agent network in Bangladesh for universities`) -> Belong to **Become a Partner**.
+
+---
+
+## 4. Destination
+
+- **Page Name:** Destination
+- **Primary Keyword:** `best countries to study abroad for Bangladeshi students`
+- **Secondary Keywords:** `top countries to study abroad from Bangladesh`, `which country is best for Bangladeshi students`, `study abroad destinations for Bangladeshi students`, `best country for bachelor's abroad for Bangladeshi students`, `best country for masters abroad for Bangladeshi students`, `countries where Bangladeshi students can work while studying`, `post-study work countries for Bangladeshi students`, `countries with scholarships for Bangladeshi students`, `tuition-free countries for Bangladeshi students`, `Malaysia vs UK for Bangladeshi students`, `country wise study abroad cost for Bangladeshi students`, `cheapest countries to study abroad for Bangladeshi students`, `study abroad countries comparison cost visa work`, `non-English countries with English-taught programmes`, `popular study destinations for Bangladeshi students 2027`, `study abroad destination guide`, `study abroad intake countries for Bangladeshi students`
+- **Dominant Search Intent:** Informational/Commercial (country-neutral comparison & destination selection)
+
+| Keyword                                                      | Role (Primary/Secondary) | Search Intent              | Recommended Placement                                                              | Basis (E/S) |
+| ------------------------------------------------------------ | ------------------------ | -------------------------- | ---------------------------------------------------------------------------------- | ----------- |
+| best countries to study abroad for Bangladeshi students      | Primary                  | Informational/Commercial   | SEO Title, Meta Description, H1, Intro paragraph                                   | E           |
+| top countries to study abroad from Bangladesh                | Secondary                | Informational              | H2 (Top destinations), Main content                                                | E           |
+| which country is best for Bangladeshi students               | Secondary                | Informational              | H2/H3 (How to choose a country), Main content                                      | E           |
+| best country for bachelor's abroad for Bangladeshi students  | Secondary                | Informational              | H3 (By study level), Main content                                                  | E           |
+| countries where Bangladeshi students can work while studying | Secondary                | Informational              | H2/H3 (Part-time work comparison), Main content                                    | E           |
+| post-study work countries for Bangladeshi students           | Secondary                | Informational              | H2/H3 (Post-study work rights), Main content                                       | E           |
+| countries with scholarships for Bangladeshi students         | Secondary                | Informational              | H3 (Scholarship availability), Main content                                        | E           |
+| tuition-free countries for Bangladeshi students              | Secondary                | Informational              | H3 / Cost filter `[Conditional: only if tuition-free countries are offered]`       | E           |
+| Malaysia vs UK for Bangladeshi students                      | Secondary                | Informational (comparison) | H3 (Country comparisons) `[Conditional: only if both Malaysia and UK are offered]` | E           |
+| study abroad destinations for Bangladeshi students           | Secondary                | Informational              | Meta Description, Main content                                                     | S           |
+| best country for masters abroad for Bangladeshi students     | Secondary                | Informational              | H3 (By study level), Main content                                                  | S           |
+| country wise study abroad cost for Bangladeshi students      | Secondary                | Informational              | H2/H3 (Cost comparison), Main content                                              | S           |
+| cheapest countries to study abroad for Bangladeshi students  | Secondary                | Informational              | H3 (Budget options), Main content                                                  | S           |
+| study abroad countries comparison cost visa work             | Secondary                | Informational (comparison) | H2 (Comparison matrix), Main content                                               | S           |
+| non-English countries with English-taught programmes         | Secondary                | Informational              | H3, Main content                                                                   | S           |
+| popular study destinations for Bangladeshi students 2027     | Secondary                | Informational              | H3 / Main content (update year annually)                                           | S           |
+| study abroad destination guide                               | Secondary                | Informational              | Main content                                                                       | S           |
+| study abroad intake countries for Bangladeshi students       | Secondary                | Informational              | H3 (Intakes by country), Main content                                              | S           |
+
+### Keyword Placement (Destination)
+
+- **SEO Title:** `best countries to study abroad for Bangladeshi students`
+- **Meta Description:** `best countries to study abroad for Bangladeshi students`, `study abroad destinations for Bangladeshi students`, `top countries to study abroad from Bangladesh`
+- **H1:** `best countries to study abroad for Bangladeshi students`
+- **H2/H3 Headings:** `top countries to study abroad from Bangladesh`, `which country is best for Bangladeshi students`, `study abroad countries comparison cost visa work`, `country wise study abroad cost for Bangladeshi students`, `countries where Bangladeshi students can work while studying`, `post-study work countries for Bangladeshi students`, `countries with scholarships for Bangladeshi students`, `best country for bachelor's abroad for Bangladeshi students`, `best country for masters abroad for Bangladeshi students`
+- **Main Content:** `cheapest countries to study abroad for Bangladeshi students`, `tuition-free countries for Bangladeshi students` `[Conditional]`, `Malaysia vs UK for Bangladeshi students` `[Conditional]`, `non-English countries with English-taught programmes`, `popular study destinations for Bangladeshi students 2027`, `study abroad destination guide`, `study abroad intake countries for Bangladeshi students`
+
+### Excluded Keywords (Destination)
+
+- **Reserved terms belonging to Destination detail pages (strictly excluded from Destination overview):**
+  - `study in Malaysia from Bangladesh`
+  - `cost of studying in Malaysia for Bangladeshi students`
+  - `Malaysia student visa from Bangladesh`
+  - `Malaysia university requirements for Bangladeshi students`
+  - `study in Spain from Bangladesh`
+  - `Spain student visa from Bangladesh`
+  - `study in France from Bangladesh`
+  - `Campus France Bangladesh`
+- **University listing & subject-filter terms** (`universities abroad for Bangladeshi students`, `engineering universities abroad for Bangladeshi students`, `university and course finder for Bangladeshi students`) -> Belong to **University**.
+- **Individual how-to blog post terms** (`can I work while studying abroad from Bangladesh`, `post-study work options for Bangladeshi graduates`, `study abroad intakes for Bangladeshi students`, `how much does it cost to study abroad from Bangladesh`) -> Belong to **Blogs** (individual blog posts).
+- **Country-specific local consultant queries** (`Malaysia education consultant in Dhaka`, `Spain education consultant in Bangladesh`, `France education consultant in Bangladesh`) -> Belong to **Contact** (if offered).
+
+---
+
+## 5. Recruiter
+
+- **Page Name:** Recruiter
+- **Primary Keyword:** `study abroad recruiter in Bangladesh`
+- **Secondary Keywords:** `become a study abroad recruiter in Bangladesh`, `study abroad recruitment partner Bangladesh`, `student recruitment business in Bangladesh`, `become an education agent in Bangladesh`, `recruitment agent requirements Bangladesh`, `education agent commission Bangladesh`, `fast commission payment education agent`, `student recruitment platform for agents`, `multi-country student recruitment partner`, `education agent training Bangladesh`, `education agent code of ethics`, `marketing support for education agents`, `authorised agent application Bangladesh`, `sub-agent for study abroad Bangladesh`, `study abroad sub agent partnership`, `referral partner for study abroad Bangladesh`, `education agent registration Bangladesh`
+- **Dominant Search Intent:** Commercial (B2B) / Transactional (B2B) — individual recruiters, sub-agents, and small agencies seeking to recruit students via Global Alliance
+
+| Keyword                                       | Role (Primary/Secondary) | Search Intent       | Recommended Placement                                                            | Basis (E/S) |
+| --------------------------------------------- | ------------------------ | ------------------- | -------------------------------------------------------------------------------- | ----------- |
+| study abroad recruiter in Bangladesh          | Primary                  | Commercial (B2B)    | SEO Title, Meta Description, H1, Intro paragraph                                 | E           |
+| become a study abroad recruiter in Bangladesh | Secondary                | Transactional (B2B) | Meta Description, H2 (CTA / Onboarding), Main content                            | E           |
+| study abroad recruitment partner Bangladesh   | Secondary                | Commercial (B2B)    | H2 (Value proposition), Main content                                             | E           |
+| student recruitment business in Bangladesh    | Secondary                | Commercial (B2B)    | Main content (Who this programme is for)                                         | E           |
+| become an education agent in Bangladesh       | Secondary                | Transactional (B2B) | H2 / CTA block, Main content                                                     | E           |
+| recruitment agent requirements Bangladesh     | Secondary                | Informational (B2B) | H2/H3 (Eligibility & onboarding requirements)                                    | E           |
+| education agent commission Bangladesh         | Secondary                | Commercial (B2B)    | H2/H3 (Benefits / Commission) `[Conditional: only if commission is paid]`        | E           |
+| fast commission payment education agent       | Secondary                | Commercial (B2B)    | H3 / Bullet list `[Conditional: only if fast payouts are guaranteed]`            | E           |
+| student recruitment platform for agents       | Secondary                | Commercial (B2B)    | H2/H3 (Platform & tools) `[Conditional: only if agent platform exists]`          | E           |
+| multi-country student recruitment partner     | Secondary                | Commercial (B2B)    | H3 (Destinations supported) `[Conditional: only if multiple countries are open]` | E           |
+| education agent training Bangladesh           | Secondary                | Informational (B2B) | H3 (Agent support) `[Conditional: only if training is provided]`                 | E           |
+| education agent code of ethics                | Secondary                | Informational (B2B) | H3 (Compliance & standards), Main content                                        | E           |
+| marketing support for education agents        | Secondary                | Commercial (B2B)    | H3 (Agent support) `[Conditional: only if marketing support is provided]`        | E           |
+| authorised agent application Bangladesh       | Secondary                | Transactional (B2B) | CTA / Form section `[Conditional: only if issuing authorised agent status]`      | E           |
+| sub-agent for study abroad Bangladesh         | Secondary                | Commercial (B2B)    | Main content (Sub-agent track)                                                   | S           |
+| study abroad sub agent partnership            | Secondary                | Commercial (B2B)    | H3, Main content                                                                 | S           |
+| referral partner for study abroad Bangladesh  | Secondary                | Commercial (B2B)    | Main content (Referral model) `[Conditional: only if referral model exists]`     | S           |
+| education agent registration Bangladesh       | Secondary                | Transactional (B2B) | CTA / Registration form heading                                                  | S           |
+
+### Keyword Placement (Recruiter)
+
+- **SEO Title:** `study abroad recruiter in Bangladesh`
+- **Meta Description:** `study abroad recruiter in Bangladesh`, `become a study abroad recruiter in Bangladesh`, `study abroad recruitment partner Bangladesh`
+- **H1:** `study abroad recruiter in Bangladesh`
+- **H2/H3 Headings:** `become a study abroad recruiter in Bangladesh`, `study abroad recruitment partner Bangladesh`, `become an education agent in Bangladesh`, `recruitment agent requirements Bangladesh`, `education agent commission Bangladesh` `[Conditional]`, `student recruitment platform for agents` `[Conditional]`, `education agent training Bangladesh` `[Conditional]`, `marketing support for education agents` `[Conditional]`, `education agent code of ethics`, `education agent registration Bangladesh`
+- **Main Content:** `student recruitment business in Bangladesh`, `sub-agent for study abroad Bangladesh`, `study abroad sub agent partnership`, `referral partner for study abroad Bangladesh` `[Conditional]`, `fast commission payment education agent` `[Conditional]`, `multi-country student recruitment partner` `[Conditional]`, `authorised agent application Bangladesh` `[Conditional]`
+
+### Excluded Keywords (Recruiter)
+
+- **Institutional / university-side partnership terms** (`international student recruitment in Bangladesh`, `university representative in Bangladesh`, `university agent in Bangladesh`, `agent partnership agreement university`, `agent network in Bangladesh for universities`, `school and college partnership for study abroad`, `IELTS centre partnership study abroad`) -> Belong to **Become a Partner**.
+- **Student-facing consultancy & trust terms** (`study abroad consultancy in Bangladesh`, `trusted study abroad consultancy in Bangladesh`, `authorised education agent in Bangladesh` [student-facing trust]) -> Belong to **Home** and **About Us**.
+- **Consultancy startup how-to guide** (`how to start a study abroad consultancy in Bangladesh`) -> Better suited to a dedicated **Blog post** if published (per research note).
+
+---
+
+## 6. Blogs
+
+- **Page Name:** Blogs
+- **Primary Keyword:** `study abroad guide for Bangladeshi students`
+- **Secondary Keywords:** `study abroad blog Bangladesh`, `study abroad tips for Bangladeshi students`, `study abroad news Bangladesh`, `study abroad fair Bangladesh 2026`
+- **Dominant Search Intent:** Informational (blog index / hub)
+
+> **Index Rule:** Per `SEO_KEYWORD_RESEARCH.md` (and task constraints), the **Blogs** index page targets **only rows 1–5**. Rows 6–30 are reserved strictly for individual future blog posts so the hub does not cannibalize its own articles.
+
+| Keyword                                     | Role (Primary/Secondary) | Search Intent | Recommended Placement                                                                       | Basis (E/S) |
+| ------------------------------------------- | ------------------------ | ------------- | ------------------------------------------------------------------------------------------- | ----------- |
+| study abroad guide for Bangladeshi students | Primary                  | Informational | SEO Title, Meta Description, H1, Intro paragraph                                            | E           |
+| study abroad news Bangladesh                | Secondary                | Informational | H2/H3 (News category / section) `[Conditional: only if news articles are published]`        | E           |
+| study abroad fair Bangladesh 2026           | Secondary                | Informational | H3 / Featured events tag `[Conditional: only if 2026 fair coverage exists; refresh yearly]` | E           |
+| study abroad blog Bangladesh                | Secondary                | Informational | SEO Title (or Meta Description), Main content                                               | S           |
+| study abroad tips for Bangladeshi students  | Secondary                | Informational | H2 (Tips & guides section), Main content                                                    | S           |
+
+### Keyword Placement (Blogs)
+
+- **SEO Title:** `study abroad guide for Bangladeshi students`, `study abroad blog Bangladesh`
+- **Meta Description:** `study abroad guide for Bangladeshi students`, `study abroad tips for Bangladeshi students`, `study abroad news Bangladesh` `[Conditional]`
+- **H1:** `study abroad guide for Bangladeshi students`
+- **H2/H3 Headings:** `study abroad tips for Bangladeshi students`, `study abroad news Bangladesh` `[Conditional]`, `study abroad fair Bangladesh 2026` `[Conditional]`
+- **Main Content:** `study abroad blog Bangladesh` (intro copy describing the resource hub)
+
+### Excluded Keywords (Blogs)
+
+- **Individual blog-topic keywords (Blogs rows 6–30)** -> Must be assigned to individual blog post URLs, **not** the Blogs index page:
+  - `how to choose a study abroad consultant`, `how to know if a study abroad consultancy is genuine`, `study abroad consultancy fraud Bangladesh`, `study abroad scholarships for Bangladeshi students`, `fully funded scholarships for Bangladeshi students`, `IELTS vs TOEFL for studying abroad`, `IELTS preparation for Bangladeshi students`, `how to write a SOP for higher studies`, `student visa documents checklist Bangladesh`, `student visa interview questions Bangladesh`, `bank solvency for student visa Bangladesh`, `study abroad intakes for Bangladeshi students`, `how much does it cost to study abroad from Bangladesh`, `study abroad cost in BDT`, `can I work while studying abroad from Bangladesh`, `post-study work options for Bangladeshi graduates`, `document attestation for study abroad Bangladesh`, `Campus France application process for Bangladeshi students`, `how to apply to a foreign university from Bangladesh`, `study abroad after honours`, `study abroad with low CGPA Bangladesh`, `study abroad after a study gap Bangladesh`, `student accommodation abroad for Bangladeshi students`, `study abroad checklist for parents`, `Spanish student visa requirements for Bangladeshis`.
+- **Commercial consultancy terms** (`study abroad consultancy in Bangladesh`, `study abroad consultants in Bangladesh`) -> Belong to **Home**.
+- **Destination head & comparison terms** (`best countries to study abroad for Bangladeshi students`, `study in Malaysia from Bangladesh`) -> Belong to **Destination** and destination detail pages.
+
+---
+
+## 7. Contact
+
+- **Page Name:** Contact
+- **Primary Keyword:** `study abroad consultancy near me`
+- **Secondary Keywords:** `study abroad consultants in Dhaka`, `education consultancy in Dhaka`, `student visa consultants in Dhaka`, `free student counselling Dhaka`, `free study abroad consultation`, `book study abroad counselling appointment`, `online study abroad counselling Bangladesh`, `talk to a study abroad counsellor`, `study abroad consultancy contact number`, `study abroad consultancy office address Dhaka`, `study abroad enquiry`, `study abroad consultancy hotline Bangladesh`, `study abroad consultancy WhatsApp`, `Global Alliance contact`, `Global Alliance office location`
+- **Dominant Search Intent:** Local / Transactional (ready to contact, book counselling, or visit an office)
+
+> **Office & Country Verification Warning:** Per `SEO_KEYWORD_RESEARCH.md` (Assumption 3), Dhaka/area/city keywords and country-specific consultant keywords must **only** be published for offices and service countries Global Alliance genuinely operates. Neighbourhood-level terms (`Gulshan`, `Dhanmondi`, `Uttara`, `Bashundhara`, `Baridhara`, `Banani`) and non-Dhaka city terms (`Chattogram`, `Chittagong`, `Sylhet`) are held out of active placement until exact branch addresses are verified (see **Conditional Keywords** and **Unused Keywords**).
+
+| Keyword                                       | Role (Primary/Secondary) | Search Intent              | Recommended Placement                                                                       | Basis (E/S) |
+| --------------------------------------------- | ------------------------ | -------------------------- | ------------------------------------------------------------------------------------------- | ----------- |
+| study abroad consultancy near me              | Primary                  | Local/Transactional        | SEO Title, Meta Description, H1, Intro paragraph                                            | E           |
+| study abroad consultants in Dhaka             | Secondary                | Local/Commercial           | H2 (Dhaka office section) `[Conditional: only if Dhaka office exists]`                      | E           |
+| education consultancy in Dhaka                | Secondary                | Local/Commercial           | Main content (Office overview) `[Conditional: only if Dhaka office exists]`                 | E           |
+| student visa consultants in Dhaka             | Secondary                | Local/Commercial           | H3 / Office services `[Conditional: only if Dhaka office exists]`                           | E           |
+| free student counselling Dhaka                | Secondary                | Local/Transactional        | H3 / Booking CTA `[Conditional: only if Dhaka office + free counselling]`                   | E           |
+| free study abroad consultation                | Secondary                | Transactional              | H2 (Book consultation / Enquiry form) `[Conditional: only if free consultation is offered]` | S           |
+| book study abroad counselling appointment     | Secondary                | Transactional              | H2/H3 (Appointment CTA), Form intro `[Conditional: only if appointment booking exists]`     | S           |
+| online study abroad counselling Bangladesh    | Secondary                | Transactional              | H3 (Online counselling option) `[Conditional: only if online counselling is offered]`       | S           |
+| talk to a study abroad counsellor             | Secondary                | Transactional              | CTA / Form subheading, Main content                                                         | S           |
+| study abroad consultancy contact number       | Secondary                | Navigational/Transactional | H3 (Phone / Direct contact block), Main content                                             | S           |
+| study abroad consultancy office address Dhaka | Secondary                | Local/Navigational         | H3 (Address & map block) `[Conditional: only if Dhaka office exists]`                       | S           |
+| study abroad enquiry                          | Secondary                | Transactional              | Form heading / CTA label                                                                    | S           |
+| study abroad consultancy hotline Bangladesh   | Secondary                | Transactional              | Contact details block `[Conditional: only if dedicated hotline exists]`                     | S           |
+| study abroad consultancy WhatsApp             | Secondary                | Transactional              | Contact details / WhatsApp CTA `[Conditional: only if WhatsApp support exists]`             | S           |
+| Global Alliance contact                       | Secondary                | Navigational               | SEO Title (brand context), Meta Description                                                 | S           |
+| Global Alliance office location               | Secondary                | Navigational               | H2/H3 (Offices & directions) `[Conditional: only if physical office exists]`                | S           |
+
+### Keyword Placement (Contact)
+
+- **SEO Title:** `study abroad consultancy near me`, `Global Alliance contact`
+- **Meta Description:** `study abroad consultancy near me`, `Global Alliance contact`, `free study abroad consultation` `[Conditional]`, `study abroad consultants in Dhaka` `[Conditional]`
+- **H1:** `study abroad consultancy near me`
+- **H2/H3 Headings:** `Global Alliance office location` `[Conditional]`, `study abroad consultants in Dhaka` `[Conditional]`, `book study abroad counselling appointment` `[Conditional]`, `free study abroad consultation` `[Conditional]`, `online study abroad counselling Bangladesh` `[Conditional]`, `study abroad consultancy office address Dhaka` `[Conditional]`, `study abroad consultancy contact number`, `study abroad enquiry`
+- **Main Content:** `education consultancy in Dhaka` `[Conditional]`, `student visa consultants in Dhaka` `[Conditional]`, `free student counselling Dhaka` `[Conditional]`, `talk to a study abroad counsellor`, `study abroad consultancy hotline Bangladesh` `[Conditional]`, `study abroad consultancy WhatsApp` `[Conditional]`
+
+### Excluded Keywords (Contact)
+
+- **National non-local broad service terms** (`study abroad consultancy in Bangladesh`, `study abroad consultants in Bangladesh`, `education consultancy firm in Bangladesh`) -> Belong to **Home**.
+- **Credibility & brand trust terms** (`trusted study abroad consultancy in Bangladesh`, `about Global Alliance education`, `Global Alliance team`) -> Belong to **About Us**.
+- **Country comparison & destination guide terms** (`best countries to study abroad for Bangladeshi students`, `study in Malaysia from Bangladesh`) -> Belong to **Destination** and destination detail pages.
+- **Informational blog/FAQ topics** (`how to choose a study abroad consultant`, `student visa documents checklist Bangladesh`) -> Belong to **Blogs** (individual posts).
+
+---
+
+## 8. Become a Partner
+
+- **Page Name:** Become a Partner
+- **Primary Keyword:** `international student recruitment in Bangladesh`
+- **Secondary Keywords:** `education partner in Bangladesh`, `regional recruitment partner Bangladesh`, `university representative in Bangladesh`, `university agent in Bangladesh`, `agent partnership agreement university`, `agent network in Bangladesh for universities`, `student recruitment strategy for Bangladesh`, `Bangladesh international student market`, `education fair partnership Bangladesh`, `recruit international students from Bangladesh`, `student recruitment partner Bangladesh universities`, `become a partner of a study abroad consultancy`, `pathway provider partnership Bangladesh`, `school and college partnership for study abroad`, `IELTS centre partnership study abroad`, `coaching centre partnership study abroad Bangladesh`, `B2B education consultancy Bangladesh`, `partnership enquiry study abroad consultancy`
+- **Dominant Search Intent:** Commercial (B2B) / Transactional (B2B) — institutions and organisations (universities, colleges, pathway providers, schools, coaching/IELTS centres, partner consultancies) seeking institutional partnership in Bangladesh
+
+| Keyword                                             | Role (Primary/Secondary) | Search Intent       | Recommended Placement                                                         | Basis (E/S) |
+| --------------------------------------------------- | ------------------------ | ------------------- | ----------------------------------------------------------------------------- | ----------- |
+| international student recruitment in Bangladesh     | Primary                  | Commercial (B2B)    | SEO Title, Meta Description, H1, Intro paragraph                              | E           |
+| education partner in Bangladesh                     | Secondary                | Commercial (B2B)    | Meta Description, H2 (Partnership overview)                                   | E           |
+| regional recruitment partner Bangladesh             | Secondary                | Commercial (B2B)    | H2/H3 (Who we partner with), Main content                                     | E           |
+| university representative in Bangladesh             | Secondary                | Commercial (B2B)    | H2/H3 (For universities & colleges), Main content                             | E           |
+| university agent in Bangladesh                      | Secondary                | Commercial (B2B)    | Main content (University partnerships)                                        | E           |
+| agent partnership agreement university              | Secondary                | Commercial (B2B)    | H3 (Onboarding & agreements), Main content                                    | E           |
+| agent network in Bangladesh for universities        | Secondary                | Commercial (B2B)    | H3 (Distribution reach), Main content                                         | E           |
+| student recruitment strategy for Bangladesh         | Secondary                | Informational (B2B) | H3 (Market insights / Approach), Main content                                 | E           |
+| Bangladesh international student market             | Secondary                | Informational (B2B) | H2/H3 (Market opportunity), Main content                                      | E           |
+| education fair partnership Bangladesh               | Secondary                | Commercial (B2B)    | H3 (Co-hosted events) `[Conditional: only if education fairs are co-hosted]`  | E           |
+| recruit international students from Bangladesh      | Secondary                | Commercial (B2B)    | Meta Description, Main content                                                | S           |
+| student recruitment partner Bangladesh universities | Secondary                | Commercial (B2B)    | Main content                                                                  | S           |
+| become a partner of a study abroad consultancy      | Secondary                | Transactional (B2B) | H2 / CTA section                                                              | S           |
+| pathway provider partnership Bangladesh             | Secondary                | Commercial (B2B)    | H3 (Partner types) `[Conditional: only if partnering with pathway providers]` | S           |
+| school and college partnership for study abroad     | Secondary                | Commercial (B2B)    | H3 (Local institution partners), Main content                                 | S           |
+| IELTS centre partnership study abroad               | Secondary                | Commercial (B2B)    | H3 (Test-prep & coaching partners), Main content                              | S           |
+| coaching centre partnership study abroad Bangladesh | Secondary                | Commercial (B2B)    | Main content (Test-prep & coaching partners)                                  | S           |
+| B2B education consultancy Bangladesh                | Secondary                | Commercial (B2B)    | Main content (B2B positioning)                                                | S           |
+| partnership enquiry study abroad consultancy        | Secondary                | Transactional (B2B) | H2/H3 (Partnership enquiry form)                                              | S           |
+
+### Keyword Placement (Become a Partner)
+
+- **SEO Title:** `international student recruitment in Bangladesh`, `education partner in Bangladesh`
+- **Meta Description:** `international student recruitment in Bangladesh`, `education partner in Bangladesh`, `recruit international students from Bangladesh`
+- **H1:** `international student recruitment in Bangladesh`
+- **H2/H3 Headings:** `education partner in Bangladesh`, `regional recruitment partner Bangladesh`, `university representative in Bangladesh`, `agent partnership agreement university`, `agent network in Bangladesh for universities`, `Bangladesh international student market`, `student recruitment strategy for Bangladesh`, `become a partner of a study abroad consultancy`, `school and college partnership for study abroad`, `IELTS centre partnership study abroad`, `pathway provider partnership Bangladesh` `[Conditional]`, `education fair partnership Bangladesh` `[Conditional]`, `partnership enquiry study abroad consultancy`
+- **Main Content:** `university agent in Bangladesh`, `recruit international students from Bangladesh`, `student recruitment partner Bangladesh universities`, `coaching centre partnership study abroad Bangladesh`, `B2B education consultancy Bangladesh`
+
+### Excluded Keywords (Become a Partner)
+
+- **Individual recruiter / sub-agent terms** (`study abroad recruiter in Bangladesh`, `become a study abroad recruiter in Bangladesh`, `sub-agent for study abroad Bangladesh`, `freelance education consultant Bangladesh`, `education agent commission Bangladesh`) -> Belong to **Recruiter**.
+- **Student-facing consultancy & trust terms** (`study abroad consultancy in Bangladesh`, `trusted study abroad consultancy in Bangladesh`, `authorised education agent in Bangladesh`) -> Belong to **Home** and **About Us**.
+- **Student-facing university directory terms** (`universities abroad for Bangladeshi students`, `partner universities for study abroad`) -> Belong to **University**.
+
+---
+
+## Post-Mapping Audits & Summaries
+
+### 1. Cannibalization Check
+
+1. **All 8 Primary Keywords are unique:** No primary keyword is duplicated or shared across any of the 8 pages.
+2. **Home vs. Contact (Service vs. Local/Action):**
+   - `free study abroad counselling Bangladesh` (Home, E) vs. `free student counselling Dhaka` (Contact, E) / `free study abroad consultation` (Contact, S): **Mitigation:** Keep Home focused on national service overview (`study abroad consultancy in Bangladesh` + service scope), and keep Contact focused on local offices (`Dhaka`) and direct booking/channel actions (`book study abroad counselling appointment`, `contact number`, `WhatsApp`).
+3. **Home vs. About Us (Broad Service vs. Credibility/Trust):**
+   - `top study abroad consultants in Bangladesh` (Home #3, E) and `best study abroad consultancy in Bangladesh` (Home #4, S) were excluded from active mapping on both Home and About Us to avoid listicle mismatch and tone overlap. Home owns `study abroad consultancy in Bangladesh`; About Us owns `trusted study abroad consultancy in Bangladesh`.
+4. **About Us vs. Become a Partner (`representative` / `agent` overlap):**
+   - Research doc lists `official university representative in Bangladesh` under About Us (#9, S) and `university representative in Bangladesh` under Become a Partner (#6, E), plus `authorised education agent in Bangladesh` (About Us #8, E) vs. `university agent in Bangladesh` (Become a Partner #7, E).
+   - **Resolution:** Assigned `university representative in Bangladesh` (E) and `university agent in Bangladesh` (E) strictly to **Become a Partner** (B2B institutional audience), left `official university representative in Bangladesh` (S) **unused** on About Us, and framed About Us around student-facing trust proof (`trusted study abroad consultancy in Bangladesh`, `authorised education agent in Bangladesh` [Conditional]).
+5. **Recruiter vs. Become a Partner (Individual Sub-Agents vs. Institutions):**
+   - Research doc lists `agent onboarding for universities in Bangladesh` (Recruiter #22, E) and `Bangladesh student recruitment market` (Recruiter #29, E), which closely overlap with Become a Partner's `agent network in Bangladesh for universities` (#10, E) and `Bangladesh international student market` (#12, E).
+   - **Resolution:** Left Recruiter #22 and #29 **unused** on Recruiter so **Become a Partner** exclusively owns institutional/university-side recruitment network and market terms, while **Recruiter** exclusively owns individual recruiter / sub-agent onboarding terms.
+6. **University vs. Destination (Programmes/Institutions vs. Countries):**
+   - Close thematic pairs: `scholarships at universities for Bangladeshi students` (University, E) vs. `countries with scholarships for Bangladeshi students` (Destination, E); `English-taught universities for Bangladeshi students` (University, E) vs. `non-English countries with English-taught programmes` (Destination, S); `universities with intakes for Bangladeshi students` (University, E) vs. `study abroad intake countries for Bangladeshi students` (Destination, S); `universities without IELTS for Bangladeshi students` (University, S) vs. `countries accepting Bangladeshi students without IELTS` (Destination, S).
+   - **Resolution:** Kept `English-taught master's programmes in Europe` (University #6, S) and regional Destination rows (`study in Europe from Bangladesh`, `Schengen countries...`, `Asian countries...`) **unused** on those index pages to maintain strict separation between country-neutral university filtering and country-level comparison.
+7. **Destination vs. Blogs (Country Comparison vs. General How-To):**
+   - `countries where Bangladeshi students can work while studying` (Destination, E) and `post-study work countries for Bangladeshi students` (Destination, E) stay on **Destination** as country-comparison axes, while `can I work while studying abroad from Bangladesh` (Blogs #20, E) and `post-study work options for Bangladeshi graduates` (Blogs #21, E) remain reserved for individual blog posts.
+8. **Static Overview Pages vs. Dynamic Detail Pages:**
+   - All 8 **Reserved terms** (`study in Malaysia from Bangladesh`, `cost of studying in Malaysia for Bangladeshi students`, `Malaysia student visa from Bangladesh`, `Malaysia university requirements for Bangladeshi students`, `study in Spain from Bangladesh`, `Spain student visa from Bangladesh`, `study in France from Bangladesh`, `Campus France Bangladesh`) are excluded from **Destination**.
+   - Specific university names are excluded from **University**.
+   - Blog topics (Blogs rows 6–30) are excluded from the **Blogs** index page.
+
+---
+
+### 2. Conditional Keywords
+
+These keywords from `SEO_KEYWORD_RESEARCH.md` **must not** be published unless Global Alliance verifies the corresponding business condition is true:
+
+#### A. Office Locations & Geographic Presence (Contact Page)
+
+- `study abroad consultants in Dhaka` (E) — only if Global Alliance operates a Dhaka office.
+- `best study abroad consultants in Dhaka` (E) — only if Dhaka office exists (and avoid unsubstantiated superlative claims).
+- `education consultancy in Dhaka` (E), `overseas education consultants in Dhaka` (S), `student visa consultants in Dhaka` (E), `study abroad consultancy office address Dhaka` (S), `free student counselling Dhaka` (E) — only if Dhaka office exists.
+- `study abroad consultants in Chattogram` (S), `study abroad consultants in Chittagong` (E) — only if Chattogram office exists.
+- `study abroad consultants in Sylhet` (E) — only if Sylhet office exists.
+- `study abroad consultants in Gulshan` (E), `study abroad consultants in Dhanmondi` (E), `study abroad consultants in Uttara` (E), `study abroad consultants in Bashundhara` (E), `study abroad consultants in Baridhara` (E), `study abroad consultants in Banani` (S) — only for exact Dhaka areas with a real office/counsellor.
+- `Global Alliance office location` (S) — only if Global Alliance maintains a public physical office for walk-ins/visitors.
+
+#### B. Authorisations, Accreditations & Proof Claims (About Us, University, Recruiter)
+
+- `authorised education agent in Bangladesh` (About Us, E) — only if holding written university agent authorisations.
+- `British Council certified education agent Bangladesh` (About Us, E) — only if holding active British Council agent certification.
+- `registered study abroad consultancy Bangladesh` (About Us, S) & `licensed education consultancy Bangladesh` (About Us, S) — only if holding relevant official registration/licensing (note: Financial Express source E highlights no mandatory government licensing system in Bangladesh).
+- `visa success rate of study abroad consultancy` (About Us, E) — only if Global Alliance can publish verifiable, accurate success rate figures.
+- `study abroad consultancy with global network` (About Us, E) — only if Global Alliance has a verifiable multi-country/global network.
+- `transparent study abroad consultancy fees` (About Us, S) — only if Global Alliance publishes or clearly states its fee policy.
+- `study abroad success stories Bangladeshi students` (About Us, S) & `student visa success stories Bangladesh` (About Us, S) — only if real, verifiable student testimonials/stories exist.
+- `partner universities for study abroad` (University, E) — only if listed universities are genuine partner institutions (do not label non-partner universities as partners).
+- `QS ranked universities for Bangladeshi students` (University, E) — only if verified QS-ranked institutions are listed.
+- `authorised agent application Bangladesh` (Recruiter, E) — only if Global Alliance grants sub-agents formal authorised agent status.
+
+#### C. Services, Platforms, Pathways & Programmes Offered (Home, University, Destination, Recruiter, Contact, Become a Partner)
+
+- `free study abroad counselling Bangladesh` (Home, E), `free student counselling Dhaka` (Contact, E), `free study abroad consultation` (Contact, S) — only if initial counselling/consultation is genuinely free.
+- `study abroad pre-departure support` (Home, E) — only if pre-departure briefings/support are actually provided.
+- `book study abroad counselling appointment` (Contact, S), `online study abroad counselling Bangladesh` (Contact, S), `study abroad consultancy hotline Bangladesh` (Contact, S), `study abroad consultancy WhatsApp` (Contact, S) — only for active contact/booking channels.
+- `Malaysia education consultant in Dhaka` (Contact, S), `Spain education consultant in Bangladesh` (Contact, S), `France education consultant in Bangladesh` (Contact, S), `Malaysia vs UK for Bangladeshi students` (Destination, E), `Spain vs France for Bangladeshi students` (Destination, S), `Malaysia vs Spain for Bangladeshi students` (Destination, S) — only for countries Global Alliance actually serves.
+- `tuition-free countries for Bangladeshi students` (Destination, E), `Schengen countries to study for Bangladeshi students` (Destination, S), `Asian countries to study for Bangladeshi students` (Destination, S), `English-speaking countries to study abroad` (Destination, S) — only if matching destinations are offered.
+- `IELTS waiver universities for Bangladeshi students` (University, S), `universities without IELTS for Bangladeshi students` (University, S), `countries accepting Bangladeshi students without IELTS` (Destination, S), `university fee waiver for Bangladeshi students` (University, E), `scholarships at universities for Bangladeshi students` (University, E) — only if verified waivers/scholarships actually apply to listed institutions.
+- `MBBS abroad for Bangladeshi students` (University, E), `foundation programme abroad after HSC` (University, S), `credit transfer programme for Bangladeshi students` (University, E), `twinning programme universities Bangladesh` (University, S) — only if these programme types are actually supported.
+- `education agent commission Bangladesh` (Recruiter, E), `study abroad agent commission structure` (Recruiter, S), `fast commission payment education agent` (Recruiter, E) — only if commission terms match actual B2B agreements.
+- `student recruitment platform for agents` (Recruiter, E), `online application platform for education agents` (Recruiter, S), `application tracking for education agents` (Recruiter, S), `institutional partnership study abroad platform` (Become a Partner, S) — only if Global Alliance provides an actual software/application portal.
+- `multi-country student recruitment partner` (Recruiter, E), `recruit students for Malaysian universities from Bangladesh` (Recruiter, S), `recruit students for European universities from Bangladesh` (Recruiter, S), `education agent training Bangladesh` (Recruiter, E), `marketing support for education agents` (Recruiter, E), `referral partner for study abroad Bangladesh` (Recruiter, S), `education fair for agents Bangladesh` (Recruiter, E) — only if these support programmes/countries are offered to recruiters.
+- `pathway provider partnership Bangladesh` (Become a Partner, S), `exclusive recruitment partner Bangladesh` (Become a Partner, S), `education fair partnership Bangladesh` (Become a Partner, E), `co-hosted education events Bangladesh` (Become a Partner, S), `edtech partner for international education` (Become a Partner, S), `corporate partnership study abroad` (Become a Partner, S) — only if these partnership models are offered.
+
+#### D. Editorial & Time-Sensitive Keywords (Blogs, Destination)
+
+- `study abroad news Bangladesh` (Blogs, E) — only if the blog publishes news updates.
+- `study abroad fair Bangladesh 2026` (Blogs, E) — only if publishing 2026 fair coverage (time-sensitive; current date is December 2026).
+- `popular study destinations for Bangladeshi students 2027` (Destination, S) — refresh the year annually.
+
+---
+
+### 3. Unused Keywords
+
+Relevant keywords from `SEO_KEYWORD_RESEARCH.md` that were **not** selected for the 8 static page mappings, with reasons:
+
+| Page Section in Research | Unused Keyword                                                | Basis | Reason Not Selected                                                                                                                          |
+| ------------------------ | ------------------------------------------------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Home                     | `top study abroad consultants in Bangladesh`                  | E     | Listicle-style phrasing (Source C); Cannibalization map avoids "best/top" listicle conflicts; covered by head cluster.                       |
+| Home                     | `best study abroad consultancy in Bangladesh`                 | S     | Unverified `[S]` superlative variant; primary head cluster already targets `study abroad consultancy in Bangladesh`.                         |
+| Home                     | `overseas education consultancy Bangladesh`                   | S     | Close synonym (`[S]`) of `international education consultancy Bangladesh` (`[E]`).                                                           |
+| Home                     | `abroad study consultancy`                                    | E     | Less natural phrasing without country qualifier; secondary priority vs `study abroad consultancy in Bangladesh`.                             |
+| Home                     | `study abroad agency Bangladesh`                              | E     | Close synonym of `education consultancy firm in Bangladesh` (`[E]`).                                                                         |
+| Home                     | `higher studies abroad for Bangladeshi students`              | S     | Close `[S]` synonym of `study abroad for Bangladeshi students` (`[E]`).                                                                      |
+| Home                     | `study abroad services Bangladesh`                            | S     | Generic `[S]` variant covered by `study abroad admission and visa assistance` (`[E]`).                                                       |
+| Home                     | `foreign university admission consultant`                     | S     | Unverified `[S]` variant; admission focus overlaps with University page.                                                                     |
+| Home                     | `apply to foreign universities from Bangladesh`               | S     | Overlaps with University page's `university application process for Bangladeshi students` and Blog #24.                                      |
+| Home                     | `undergraduate study abroad consultancy`                      | S     | Level-specific `[S]` term better addressed by University page (`bachelor's degree abroad for Bangladeshi students`).                         |
+| Home                     | `masters study abroad consultancy Bangladesh`                 | S     | Level-specific `[S]` term better addressed by University page (`postgraduate programmes abroad for Bangladeshi students`).                   |
+| Home                     | `overseas education for Bangladeshi students`                 | S     | Close `[S]` synonym of `study abroad for Bangladeshi students` (`[E]`).                                                                      |
+| Home                     | `international student admission consultancy`                 | S     | Unverified `[S]` synonym of primary/core consultancy cluster.                                                                                |
+| Home                     | `study abroad consultant for Bangladeshi students`            | S     | Close `[S]` synonym of `study abroad consultants in Bangladesh` (`[E]`).                                                                     |
+| About Us                 | `reputed study abroad consultancy Bangladesh`                 | S     | Redundant `[S]` synonym of `trusted study abroad consultancy in Bangladesh` (`[E]`).                                                         |
+| About Us                 | `genuine study abroad consultancy in Bangladesh`              | S     | Redundant `[S]` trust synonym; also overlaps with Blog #7 (`how to know if a study abroad consultancy is genuine`).                          |
+| About Us                 | `registered study abroad consultancy Bangladesh`              | S     | Unverified `[S]` credential claim; requires legal verification before use.                                                                   |
+| About Us                 | `licensed education consultancy Bangladesh`                   | S     | Unverified `[S]` credential claim (Source E notes no mandatory licensing exists in Bangladesh).                                              |
+| About Us                 | `official university representative in Bangladesh`            | S     | Overlaps with Become a Partner (`university representative in Bangladesh`, `[E]`); keep About Us student-facing.                             |
+| About Us                 | `study abroad consultancy reviews Bangladesh`                 | S     | Better served only if genuine third-party/verified review embeds exist.                                                                      |
+| About Us                 | `study abroad success stories Bangladeshi students`           | S     | Conditional `[S]` proof term; use only if real case studies are added to About Us.                                                           |
+| About Us                 | `student visa success stories Bangladesh`                     | S     | Conditional `[S]` proof term; use only if real visa case studies are added to About Us.                                                      |
+| About Us                 | `student-first education consultancy`                         | S     | Low-specificity `[S]` brand phrasing; secondary to evidenced trust keywords.                                                                 |
+| About Us                 | `established study abroad consultancy Bangladesh`             | S     | Redundant `[S]` trust modifier covered by `experienced study abroad consultants Bangladesh`.                                                 |
+| About Us                 | `study abroad consultancy team Bangladesh`                    | S     | Redundant `[S]` variant of `Global Alliance team`.                                                                                           |
+| About Us                 | `education consultancy mission and values`                    | S     | Low-demand `[S]` structural phrase; can be represented cleanly by `ethical study abroad consultancy`.                                        |
+| About Us                 | `education consultancy for parents of students`               | S     | Audience overlap with Home (`study abroad guidance for parents`).                                                                            |
+| University               | `English-taught master's programmes in Europe`                | S     | Contains region qualifier (`in Europe`); keep University page country-neutral.                                                               |
+| University               | `low tuition universities abroad`                             | S     | Close `[S]` synonym of `affordable universities abroad for Bangladeshi students`.                                                            |
+| University               | `IELTS waiver universities for Bangladeshi students`          | S     | Conditional `[S]` claim; depends on individual university policies and risks inaccuracy if generalised.                                      |
+| University               | `universities without IELTS for Bangladeshi students`         | S     | Conditional `[S]` claim; depends on individual university policies and risks inaccuracy if generalised.                                      |
+| University               | `university fee waiver for Bangladeshi students`              | E     | Closely overlaps with `scholarships at universities for Bangladeshi students` (`[E]`); conditional on actual fee waivers.                    |
+| University               | `private universities abroad for Bangladeshi students`        | S     | Optional `[S]` filter; add only if the directory explicitly filters by private vs. public universities.                                      |
+| University               | `university application process for Bangladeshi students`     | S     | Overlaps with Blog #24 (`how to apply to a foreign university from Bangladesh`).                                                             |
+| University               | `MBBS abroad for Bangladeshi students`                        | E     | Research doc recommends moving to a dedicated MBBS page if planned (also requires verifying Bangladeshi medical body rules).                 |
+| University               | `pharmacy universities abroad for Bangladeshi students`       | S     | Narrow subject filter `[S]`; add only if Pharmacy courses are prominently filterable.                                                        |
+| University               | `twinning programme universities Bangladesh`                  | S     | Conditional `[S]` term; use only if twinning programmes are actually offered.                                                                |
+| Destination              | `where to study abroad from Bangladesh`                       | S     | Close `[S]` synonym of `which country is best for Bangladeshi students` (`[E]`).                                                             |
+| Destination              | `affordable countries to study abroad`                        | S     | Close `[S]` synonym of `cheapest countries to study abroad for Bangladeshi students`.                                                        |
+| Destination              | `study in Europe from Bangladesh`                             | S     | Region-specific; better suited to a Europe hub/detail page than the global Destination index.                                                |
+| Destination              | `Schengen countries to study for Bangladeshi students`        | S     | Region-specific & conditional on Schengen offerings.                                                                                         |
+| Destination              | `Asian countries to study for Bangladeshi students`           | S     | Region-specific & conditional on Asian offerings.                                                                                            |
+| Destination              | `English-speaking countries to study abroad`                  | S     | Conditional on offering English-speaking destinations; lacks Bangladesh qualifier.                                                           |
+| Destination              | `Spain vs France for Bangladeshi students`                    | S     | Conditional `[S]` comparison; use only if both Spain and France are offered.                                                                 |
+| Destination              | `Malaysia vs Spain for Bangladeshi students`                  | S     | Conditional `[S]` comparison; use only if both Malaysia and Spain are offered.                                                               |
+| Destination              | `easiest student visa countries for Bangladeshi students`     | S     | Risk of overpromising visa outcomes; visa approvals depend on student profiles.                                                              |
+| Destination              | `countries accepting Bangladeshi students without IELTS`      | S     | Conditional `[S]` claim; depends heavily on specific universities/MOI policies.                                                              |
+| Destination              | `safe countries for Bangladeshi students abroad`              | S     | Secondary `[S]` topic; covered under comparison criteria rather than needing dedicated targeting.                                            |
+| Destination              | `which country to study abroad for low budget`                | S     | Close `[S]` synonym of `cheapest countries to study abroad for Bangladeshi students`.                                                        |
+| Recruiter                | `international student recruitment agent Bangladesh`          | S     | Close `[S]` synonym of `study abroad recruiter in Bangladesh` (`[E]`).                                                                       |
+| Recruiter                | `education recruitment agent Bangladesh`                      | S     | Close `[S]` synonym of `become an education agent in Bangladesh` (`[E]`).                                                                    |
+| Recruiter                | `freelance education consultant Bangladesh`                   | S     | Secondary `[S]` persona; use only if individual freelancers (non-agencies) are accepted.                                                     |
+| Recruiter                | `study abroad agent commission structure`                     | S     | Redundant `[S]` variant of `education agent commission Bangladesh` (`[E]`).                                                                  |
+| Recruiter                | `how to start a study abroad consultancy in Bangladesh`       | S     | Informational `[S]` query; research doc notes it fits a blog post better to avoid diluting the B2B landing page.                             |
+| Recruiter                | `online application platform for education agents`            | S     | Redundant `[S]` variant of `student recruitment platform for agents` (`[E]`).                                                                |
+| Recruiter                | `recruit students for Malaysian universities from Bangladesh` | S     | Destination-specific B2B `[S]` term; conditional on Malaysia recruitment access for sub-agents.                                              |
+| Recruiter                | `recruit students for European universities from Bangladesh`  | S     | Region-specific B2B `[S]` term; conditional on European recruitment access for sub-agents.                                                   |
+| Recruiter                | `agent onboarding for universities in Bangladesh`             | E     | Overlaps with **Become a Partner** (university-side partner onboarding); left unused on Recruiter to prevent B2B cannibalization.            |
+| Recruiter                | `application tracking for education agents`                   | S     | Conditional `[S]` feature term; only add if portal provides live tracking.                                                                   |
+| Recruiter                | `education fair for agents Bangladesh`                        | E     | Conditional `[E]` term; only use if Global Alliance hosts B2B agent fairs.                                                                   |
+| Recruiter                | `Bangladesh student recruitment market`                       | E     | Overlaps with **Become a Partner** (`Bangladesh international student market`, `[E]`).                                                       |
+| Blogs (6–30)             | Rows 6–30 (25 individual topic keywords)                      | E / S | **Not unused globally, but excluded from Blogs index:** explicitly reserved for 25 separate future blog posts per `SEO_KEYWORD_RESEARCH.md`. |
+| Contact                  | `best study abroad consultants in Dhaka`                      | E     | Conditional on Dhaka office; also avoids unsubstantiated "best" superlative claims.                                                          |
+| Contact                  | `overseas education consultants in Dhaka`                     | S     | Redundant `[S]` variant of `study abroad consultants in Dhaka` (`[E]`).                                                                      |
+| Contact                  | `study abroad consultants in Chattogram`                      | S     | Conditional on physical Chattogram office; unverified.                                                                                       |
+| Contact                  | `study abroad consultants in Chittagong`                      | E     | Conditional on physical Chittagong office; unverified.                                                                                       |
+| Contact                  | `study abroad consultants in Sylhet`                          | E     | Conditional on physical Sylhet office; unverified.                                                                                           |
+| Contact                  | `study abroad consultants in Gulshan`                         | E     | Conditional on physical Gulshan office; unverified.                                                                                          |
+| Contact                  | `study abroad consultants in Dhanmondi`                       | E     | Conditional on physical Dhanmondi office; unverified.                                                                                        |
+| Contact                  | `study abroad consultants in Uttara`                          | E     | Conditional on physical Uttara office; unverified.                                                                                           |
+| Contact                  | `study abroad consultants in Bashundhara`                     | E     | Conditional on physical Bashundhara office; unverified.                                                                                      |
+| Contact                  | `study abroad consultants in Baridhara`                       | E     | Conditional on physical Baridhara office; unverified.                                                                                        |
+| Contact                  | `study abroad consultants in Banani`                          | S     | Conditional on physical Banani office; unverified.                                                                                           |
+| Contact                  | `Malaysia education consultant in Dhaka`                      | S     | Conditional on both Dhaka office and Malaysia service offering.                                                                              |
+| Contact                  | `Spain education consultant in Bangladesh`                    | S     | Conditional on Spain service offering.                                                                                                       |
+| Contact                  | `France education consultant in Bangladesh`                   | S     | Conditional on France service offering.                                                                                                      |
+| Become a Partner         | `how universities find agents in Bangladesh`                  | S     | Informational `[S]` query better suited to a B2B resource/blog article if written.                                                           |
+| Become a Partner         | `market entry international education Bangladesh`             | S     | Redundant `[S]` variant of `Bangladesh international student market` (`[E]`) and `student recruitment strategy for Bangladesh` (`[E]`).      |
+| Become a Partner         | `education partnership Bangladesh`                            | S     | Overly broad `[S]` phrase covered by `education partner in Bangladesh` (`[E]`).                                                              |
+| Become a Partner         | `institutional partnership study abroad platform`             | S     | Conditional `[S]` term; only applicable if Global Alliance operates a B2B SaaS/platform.                                                     |
+| Become a Partner         | `college partnership for Bangladeshi student recruitment`     | S     | Redundant `[S]` variant of `university representative in Bangladesh` / `student recruitment partner Bangladesh universities`.                |
+| Become a Partner         | `exclusive recruitment partner Bangladesh`                    | S     | Conditional `[S]` term; only use if exclusive territorial agreements are offered.                                                            |
+| Become a Partner         | `Bangladeshi student enrolment partner`                       | S     | Redundant `[S]` synonym of `international student recruitment in Bangladesh`.                                                                |
+| Become a Partner         | `co-hosted education events Bangladesh`                       | S     | Conditional `[S]` variant covered by `education fair partnership Bangladesh` (`[E]`).                                                        |
+| Become a Partner         | `partner with an education consultancy for admissions`        | S     | Redundant `[S]` CTA phrasing covered by `become a partner of a study abroad consultancy`.                                                    |
+| Become a Partner         | `edtech partner for international education`                  | S     | Conditional `[S]` term; only valid if edtech integration/product exists.                                                                     |
+| Become a Partner         | `corporate partnership study abroad`                          | S     | Conditional `[S]` term; only valid if corporate partnerships are offered.                                                                    |
+
+---
+
+### 4. Final Mapping Summary
+
+| #   | Page                 | Primary Keyword                                           | Search Intent            | Basis (E/S) | Owned Scope / Boundary                                                           |
+| --- | -------------------- | --------------------------------------------------------- | ------------------------ | ----------- | -------------------------------------------------------------------------------- |
+| 1   | **Home**             | `study abroad consultancy in Bangladesh`                  | Commercial               | E           | Broad student-facing consultancy services & brand                                |
+| 2   | **About Us**         | `trusted study abroad consultancy in Bangladesh`          | Commercial (trust)       | E           | Credibility, verification, experience, and team                                  |
+| 3   | **University**       | `universities abroad for Bangladeshi students`            | Informational/Commercial | S           | Country-neutral university & programme discovery/filtering                       |
+| 4   | **Destination**      | `best countries to study abroad for Bangladeshi students` | Informational/Commercial | E           | Country-neutral destination comparison & selection                               |
+| 5   | **Recruiter**        | `study abroad recruiter in Bangladesh`                    | Commercial (B2B)         | E           | Individual recruiters, sub-agents, and small agencies                            |
+| 6   | **Blogs**            | `study abroad guide for Bangladeshi students`             | Informational            | E           | Blog index/hub only (rows 1–5)                                                   |
+| 7   | **Contact**          | `study abroad consultancy near me`                        | Local/Transactional      | E           | Local office locations, consultation booking & contact actions                   |
+| 8   | **Become a Partner** | `international student recruitment in Bangladesh`         | Commercial (B2B)         | E           | Institutional partners (universities, colleges, schools, IELTS/coaching centres) |
