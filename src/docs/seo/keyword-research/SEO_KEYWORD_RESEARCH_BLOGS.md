@@ -2,11 +2,11 @@
 
 Audience: students and parents in Bangladesh. Language: English queries. Research date: 8 December 2026.
 
-## Scope: what was provided and what is missing
+## Scope: what was provided
 
-- You asked for 6 blog pages but the page information contained **5 blog titles**. I did not invent a sixth. **Blog 6 is pending: send me its title and I will add it in the same format.**
-- No university names were included in the page information, and none of the 5 titles is about a specific university, so there is no university name to extract. Universities that appear below (UNSW, UOW, RMIT, Melbourne, Adelaide, Greenwich) appear only as **evidence sources**, not as blog topics.
-- I only had the **titles**, not the article text. Keywords are built from each title's actual topic. Where a keyword depends on the article covering a particular sub-topic (for example SOP tips in the application blog), I say so, and you should drop that row if the article does not cover it.
+- The research covers all **6 blog pages**. Blogs 1–6 were researched from their titles.
+- No university names were included as blog topics. Universities that appear below (UNSW, UOW, RMIT, Melbourne, Adelaide, Greenwich) appear only as **evidence sources**, not as blog topics.
+- I had the **titles**, not the full article text. Blog 6 also had an outline. Keywords are built from the confirmed topic and available outline. Where a keyword depends on the article covering a particular sub-topic (for example SOP tips in the application blog), keep that row only if the article actually covers it.
 
 ## Read this first: evidence limits
 
@@ -23,7 +23,7 @@ Audience: students and parents in Bangladesh. Language: English queries. Researc
 
 **Validate before publishing:** put the rows into Google Keyword Planner (location Bangladesh) and send me the export; I will fill the Volume column and re-rank.
 
-## Cannibalization map across the 5 blogs and the rest of the site
+## Cannibalization map across the 6 blogs and the rest of the site
 
 | Blog | Owns this intent | Keep out of this blog |
 |---|---|---|
@@ -32,6 +32,7 @@ Audience: students and parents in Bangladesh. Language: English queries. Researc
 | 3. 5 ways to improve the application process | Application quality, mistakes, timing, documents, SOP | Visa-stage topics (Blogs 1 and 4) |
 | 4. UK student visa preparation | UK student visa documents, funds, CAS, TB test, refusal risk | Australia terms; general application tips |
 | 5. Why study in Malaysia | Reasons and benefits, "is Malaysia good for me", comparisons | Malaysia cost, visa and requirements head terms (these belong to the Malaysia destination detail page: "study in Malaysia from Bangladesh", "cost of studying in Malaysia for Bangladeshi students", "Malaysia student visa from Bangladesh") |
+| 6. Comparing affordable study destinations in Europe | Cross-country comparison of affordable European study destinations, tuition vs. living costs, language trade-offs and budget planning (especially Germany, Ireland and France) | Single-country head terms such as "study in [country] from Bangladesh", "cost of studying in [country] for Bangladeshi students", country-specific student visa and admission requirements (these belong to the relevant destination detail pages) |
 
 ## Source list
 
@@ -102,6 +103,22 @@ Audience: students and parents in Bangladesh. Language: English queries. Researc
 | M10 | Edumentor: study in Malaysia for Bangladeshi students | https://edumentor.com.bd/?p=1668 |
 | M11 | GMC Studies: Malaysia student visa page (safety wording) | https://gmc-studies.com/malaysia-student-visa-from-bangladesh/ |
 | M12 | UCSI: credit transfer for Bangladesh | https://www.bangladesh.ucsiuniversity.edu.my/credit-transfer-facilities/study-in-malaysia |
+
+**Affordable European study destinations (Blog 6)**
+
+| Code | Source | URL / Reference |
+|---|---|---|
+| E1 | European Commission — Study in Europe (official portal & country profiles: Germany, France, Ireland) | https://education.ec.europa.eu/study-in-europe ; https://education.ec.europa.eu/country-profiles/germany ; https://education.ec.europa.eu/country-profiles/france ; https://education.ec.europa.eu/country-profiles/ireland |
+| E2 | DAAD (official) — Costs of Education and Living in Germany | https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/costs-of-education-and-living/ |
+| E3 | Campus France (official) — Tuition Fees in France & Cost of Living | https://www.campusfrance.org/en/tuition-fees-in-france |
+| E4 | Education in Ireland (official) & IDP Bangladesh — Study in Ireland (tuition costs, scholarships, Dublin living costs) | `educationinireland.com` (Undergraduate Tuition Fees / Scholarships pages via search grounding); https://www.idp.com/bangladesh/study-abroad/study-in-ireland/ |
+| E5 | Campus France Bangladesh (official) & UNB — Study in France costs, scholarships, and regional living costs | https://www.bangladesh.campusfrance.org/en/node/261 ; https://unb.com.bd/category/Business/study-in-france-costs-scholarships-and-opportunities-for-bangladeshi-students/140113 |
+| E6 | Study.eu — Cheapest / Affordable countries to study in Europe | `study.eu` (Cheapest countries / tuition & living cost comparisons via search grounding) |
+| E7 | Mastersportal — Affordable European countries & Master's in Europe guides | `mastersportal.com` (*Affordable Master's in Europe* / *7 Affordable EU Countries to Study a Masters Abroad* via search grounding) |
+| E8 | Bangladeshi news & education coverage (The Daily Star, Dhaka Tribune, TBS News, and BD study-abroad guides) | https://www.thedailystar.net/world-bound-study-abroad/educationhub ; `dhakatribune.com` & `tbsnews.net` Europe study-abroad cost/blocked-account coverage via search grounding |
+| E9 | UNB Bangladesh — Higher studies in Finland costs and scholarships | https://unb.com.bd/category/Lifestyle/higher-studies-in-finland-for-bangladeshi-students-admission-visa-scholarship-and-costs/157133 |
+
+> **Source URL note:** Search results for `E4` (`educationinireland.com`), `E6` (`study.eu`), `E7` (`mastersportal.com`), and `E8` (`dhakatribune.com` / `tbsnews.net`) returned Google grounding redirect links rather than raw canonical URLs; only exact canonical URLs observed directly in tool output or workspace research are listed verbatim above.
 
 Intent labels: **Informational** = learning; **Commercial** = comparing options or providers; **Transactional** = ready to act.
 
@@ -319,15 +336,53 @@ Intent labels: **Informational** = learning; **Commercial** = comparing options 
 
 ---
 
-## Blog 6
+## Blog 6. Comparing Affordable Study Destinations in Europe
 
-**Pending.** Not provided, not researched. Send the title (and, if you can, the article's headings) and I will add it in this same format.
+**Topic confirmed from title:** comparing affordable study destinations in Europe (tuition fees, living expenses, language options, visa proof of funds, and post-study considerations).
+**Primary keyword:** `affordable study destinations in Europe`
+
+| # | Keyword | Intent | Basis | Volume (BD) | Source |
+|---|---|---|---|---|---|
+| 1 (primary) | affordable study destinations in Europe | Informational/Commercial | E | Not available | E1, E7 |
+| 2 | affordable European countries to study for Bangladeshi students | Informational/Commercial | S | Not available | (related: E7, E8) |
+| 3 | affordable countries to study in Europe | Informational/Commercial | E | Not available | E7 |
+| 4 | cheapest countries to study in Europe | Informational/Commercial | E | Not available | E6, E7 |
+| 5 | cheapest European countries to study for international students | Informational/Commercial | E | Not available | E6, E7 |
+| 6 | low tuition European countries for international students | Informational/Commercial | E | Not available | E1, E8 |
+| 7 | study in Europe on a budget for Bangladeshi students | Informational | S | Not available | (related: E6, E8) |
+| 8 | cost of studying in Europe for Bangladeshi students | Informational/Commercial | S | Not available | (related: E1, E9) |
+| 9 | tuition fees vs living costs in Europe | Informational | E | Not available | E1, E6, E7 |
+| 10 | monthly living cost in Europe for international students | Informational | E | Not available | E1, E2, E3, E4 |
+| 11 | tuition-free public universities in Europe | Informational | E | Not available | E1, E2, E6 |
+| 12 | English-taught programmes in Europe for international students | Informational | E | Not available | E1, E4, E8 |
+| 13 | English-taught master's in Europe affordable | Informational | S | Not available | (related: E7, E8) |
+| 14 | affordable European countries with English-taught degrees | Informational | S | Not available | (related: E1, E8) |
+| 15 | budget friendly European study destinations | Informational/Commercial | E | Not available | E6, E7 |
+| 16 | Germany vs France vs Ireland for international students | Informational/Commercial | S | Not available | (related: E1, E2, E3, E4) |
+| 17 | Germany vs France cost of studying for international students | Informational/Commercial | S | Not available | (related: E2, E3) |
+| 18 | France vs Ireland tuition fees and living costs | Informational/Commercial | S | Not available | (related: E3, E4) |
+| 19 | Ireland vs continental Europe tuition fees | Informational/Commercial | S | Not available | (related: E1, E4) |
+| 20 | Germany public university semester fee vs tuition | Informational | E | Not available | E2 |
+| 21 | France differentiated tuition fees non-EU students | Informational | E | Not available | E3 |
+| 22 | living costs in Paris vs regional cities in France | Informational | E | Not available | E3, E5 |
+| 23 | living costs in Dublin vs smaller Irish cities | Informational | E | Not available | E4, E5 |
+| 24 | hidden costs of studying in Europe | Informational | S | Not available | (related: E1, E2, E3, E4) |
+| 25 | blocked account vs bank statement Europe student visa | Informational | S | Not available | (related: E2, E8) |
+| 26 | proof of financial resources student visa Europe | Informational | E | Not available | E2 |
+| 27 | part-time work while studying in Europe | Informational | E | Not available | E1, E2, E8 |
+| 28 | post-study work options in Europe for international students | Informational | E | Not available | E1, E8 |
+| 29 | European countries with post-study job search visa | Informational | S | Not available | (related: E1, E8) |
+| 30 | how to compare European study destinations | Informational | S | Not available | none |
+
+**Why these fit:**
+- International portals (*Study in Europe*, *Study.eu*, *Mastersportal*) and official agencies (DAAD, Campus France, Education in Ireland) frame European affordability around **total cost** (public tuition vs. semester contributions/differentiated fees combined with monthly living costs, rent differences between capitals like Paris/Dublin vs. regional towns, health insurance, and mandatory visa proof of funds such as Germany's blocked account).
+- Rows 16–23 reflect the three countries compared in the article outline (**Germany, Ireland, and France**) without targeting country-level head terms (`study in France from Bangladesh`, `cost of studying in Ireland for Bangladeshi students`) reserved for individual destination detail pages.
+- **Caution on tuition-free wording (Row 11):** Several European systems (such as Baden-Württemberg in Germany, France's *frais différenciés* for non-EU students, and Ireland's non-EU fees) charge non-EU tuition or semester contributions. Keep copy accurate and avoid claiming Europe-wide "free" tuition.
 
 ---
 
 ## Next steps
 
-1. Send the sixth blog title.
-2. Run all rows through Google Keyword Planner (location Bangladesh) and share the export so I can fill the Volume column and re-rank.
-3. Share each article's headings (or draft text) if you want me to confirm which tip-specific rows to keep, mainly for Blogs 2 and 3.
-4. Re-check UK and Australia facts on official government pages immediately before publishing, as both change quickly.
+1. Run all rows through Google Keyword Planner (location Bangladesh) and share the export so I can fill the Volume column and re-rank.
+2. Share each article's headings (or draft text) if you want me to confirm which tip-specific rows to keep, mainly for Blogs 2 and 3.
+3. Re-check UK and Australia facts on official government pages immediately before publishing, as both change quickly.
