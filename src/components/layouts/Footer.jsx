@@ -116,17 +116,17 @@ const Footer = () => {
                   <FaFacebookF className="text-white group-hover:text-primary transition duration-300" />
                 </div>
               </NavLink>
-              <NavLink to={"/"} target="_blank" aria-label="Youtube Channel">
+              <NavLink to={"https://www.youtube.com"} target="_blank" aria-label="Youtube Channel">
                 <div className="group hover:bg-gray-300 hover:-translate-y-1 transition duration-300 py-3 px-3 bg-secondary rounded-full ">
                   <IoLogoYoutube className="text-white group-hover:text-primary transition duration-300" />
                 </div>
               </NavLink>
-              <NavLink to={"/"} target="_blank" aria-label="Instagram Account">
+              <NavLink to={"https://www.instagram.com"} target="_blank" aria-label="Instagram Account">
                 <div className="group hover:bg-gray-300 hover:-translate-y-1 transition duration-300 py-3 px-3 bg-secondary rounded-full ">
                   <FaInstagram className="text-white group-hover:text-primary transition duration-300" />
                 </div>
               </NavLink>
-              <NavLink to={"/"} target="_blank" aria-label="Linkedin Account">
+              <NavLink to={"https://www.linkedin.com"} target="_blank" aria-label="Linkedin Account">
                 <div className="group hover:bg-gray-300 hover:-translate-y-1 transition duration-300 py-3 px-3 bg-secondary rounded-full ">
                   <FaLinkedin className="text-white group-hover:text-primary transition duration-300" />
                 </div>

@@ -65,7 +65,7 @@ const Root = () => {
             {/* WhatsApp Icon Widget */}
             <div className="relative w-12 h-12 md:w-15 md:h-15 bg-green-600 rounded-full flex items-center justify-center shadow-xl">
               <a
-                href="https://wa.me/1234567890"
+                href="https://wa.me/01913754152"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="z-10 w-full h-full p-2 flex items-center justify-center transition-transform hover:scale-110"
