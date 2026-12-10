@@ -5,6 +5,7 @@ import PBase from "../PBase";
 import Heading from "../Heading";
 import partnerImage from "/src/assets/become-a-partner/become-partner.svg";
 import SEO from "../layouts/SEO";
+import Breadcrumb from "../layouts/Breadcrumb";
 
 // ====Apps Script=======
 const convertFileToBase64 = (file) =>
@@ -182,12 +183,19 @@ const BecomeAPartner = () => {
       setLoading(false);
     }
   };
+
+  const breadcrumbItems = [
+    { to: "/", label: "Home" },
+    { to: "/become-a-partner", label: "Become our partner" },
+  ];
+
   return (
     <>
       <SEO
         title="Become a Partner | Global Alliance – Education Recruitment"
         description="Join Global Alliance as an international education recruitment partner. Submit your agency details and explore opportunities to collaborate with universities and expand your student recruitment network."
       />
+      <Breadcrumb items={breadcrumbItems} />
       <section className="py-5 lg:py-10 ">
         <Container>
           <div className="flex flex-col gap-y-5 md:flex-row justify-between">

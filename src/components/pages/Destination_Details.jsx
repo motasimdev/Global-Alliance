@@ -67,7 +67,7 @@ const Destination_Details = () => {
         description={`Explore study opportunities in ${destination.name} with Global Alliance. Discover tuition fees, universities, admission requirements, scholarships, student visa options, work rights and post-study opportunities.`}
       />
       <Breadcrumb items={breadcrumbItems} />
-      <FloatingBackButton top={128} showAfter={560}/>
+      <FloatingBackButton top={130} showAfter={560}/>
       <Destinaion_Details_Banner destination={destination} />
       <Destination_Details_Menu />
       <Destination_Details_AtAGlance destination={destination} />
