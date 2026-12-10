@@ -5,6 +5,7 @@ import Container from "../../Container";
 import Breadcrumb from "../Breadcrumb";
 import { useInView } from "/src/hooks/useInView";
 import SEO from "../SEO";
+import FloatingBackButton from "../../FloatingBackButton";
 
 const BlogDetails = () => {
   // .... animation
@@ -95,6 +96,7 @@ const BlogDetails = () => {
         schema={blogPostingSchema}
       />
       <Breadcrumb items={breadcrumbItems} />
+      <FloatingBackButton top={80} />
 
       <section className="lg:pt-5 lg:pb-10">
         <Container>

@@ -5,8 +5,8 @@ import Heading from "../Heading";
 import Breadcrumb from "../layouts/Breadcrumb";
 import destinations from "../../data/destinations.json";
 import Destinaion_Details_Banner from "../layouts/destinationDetails/Destinaion_Details_Banner";
-import Destination_Details_AtAGlance from "../layouts/destinationDetails/Destination_Details_AtAGlance";
 import Destination_Details_Menu from "../layouts/destinationDetails/Destination_Details_Menu";
+import Destination_Details_AtAGlance from "../layouts/destinationDetails/Destination_Details_AtAGlance";
 import Destination_Details_WhyStudy from "../layouts/destinationDetails/Destination_Details_WhyStudy";
 import Destination_Details_ProsCons from "../layouts/destinationDetails/Destination_Details_ProsCons";
 import Destination_Details_SuitsBest from "../layouts/destinationDetails/Destination_Details_SuitsBest";
@@ -29,6 +29,7 @@ import Destination_Details_PartnerOperatingGuide from "../layouts/destinationDet
 import Destination_Details_HowWeHelpStudents from "../layouts/destinationDetails/Destination_Details_HowWeHelpStudents";
 import Destination_Details_PracticalTips from "../layouts/destinationDetails/Destination_Details_PracticalTips";
 import SEO from "../layouts/SEO";
+import FloatingBackButton from "../FloatingBackButton";
 
 const Destination_Details = () => {
   const { slug } = useParams();
@@ -66,6 +67,7 @@ const Destination_Details = () => {
         description={`Explore study opportunities in ${destination.name} with Global Alliance. Discover tuition fees, universities, admission requirements, scholarships, student visa options, work rights and post-study opportunities.`}
       />
       <Breadcrumb items={breadcrumbItems} />
+      <FloatingBackButton top={128} showAfter={560}/>
       <Destinaion_Details_Banner destination={destination} />
       <Destination_Details_Menu />
       <Destination_Details_AtAGlance destination={destination} />

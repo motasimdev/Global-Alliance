@@ -10,6 +10,7 @@ import UniversityDetails_Intakes from "./UniversityDetails_Intakes";
 import UniversityDetails_Scholarships from "./UniversityDetails_Scholarships";
 import UniversityDetails_Courses from "./UniversityDetails_Courses";
 import SEO from "../SEO";
+import FloatingBackButton from "../../FloatingBackButton";
 
 const UniversityDetails = () => {
   const { slug } = useParams();
@@ -49,6 +50,7 @@ const UniversityDetails = () => {
         schema={universitySchema}
       />
       <Breadcrumb items={breadcrumbItems} />
+      <FloatingBackButton top={80} />
       <UniversityDetails_Banner university={universities} />
       <UniversityDetails_About university={universities} />
       <UniversityDetails_Accreditation university={universities} />
