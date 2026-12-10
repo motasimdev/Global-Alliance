@@ -408,10 +408,232 @@ Consultancy 29. **Malta study consultants Dhaka** · T · \[S\] · Lead keyword
 
 ---
 
-## Next steps to turn this into a validated plan
+## 10. Latvia
 
-1. Paste all 270 keywords into Google Keyword Planner (location: Bangladesh) to fill in the "Not available" volume and competition fields. Treat \[S\] keywords as lowest confidence until they show volume.
-2. Check each primary keyword in Google Search Console once the pages are live, and look at Google autocomplete and People Also Ask in Bangladesh for new phrasing.
-3. Test Bangla-language versions of the primary and visa keywords, which this research did not cover.
-4. Fix the time-sensitive items first: the UK Graduate Route change (31 Dec 2026 cutoff), Canada's post-SDS process, and Finland's fee wording.
-5. Before publishing any fee, fund, or processing-time number, replace consultancy figures with the official source (IRCC, EMGS, Migri, Home Office, Identità, the Irish Immigration Service, Campus France).
+Primary keyword: study in Latvia from Bangladesh · I/C · [E: LV8, LV9, LV10] · Titles of a consultancy page, an article and a Bangladeshi consultancy's guide use this phrasing. Bangladesh volume: Not available.
+
+Secondary keywords (29)
+
+Visa and residence permit
+
+Latvia student visa from Bangladesh · I · [E: LV1, LV9] · Core process topic; Latvia uses a national D visa
+Latvia residence permit for study Bangladeshi nationals · I · [E: LV1, LV2] · Bangladeshis apply for the residence permit first, then the visa
+Embassy of Latvia New Delhi Bangladeshi students · N · [E: LV1] · Latvia has no student visa service in Dhaka
+Latvia D visa VFS Global student checklist · I · [E: LV3, LV4] · Document checklists are published through VFS
+Hello Verify Latvia visa appointment · N/I · [E: LV3] · Appointment at VFS requires a Hello Verify transaction number
+Latvia student visa additional examination Bangladesh · I · [E: LV1] · Bangladesh is on Latvia's list of nationalities that get an additional check
+OCMA Latvia residence permit after arrival · I · [E: LV2, LV6] · Residence permit card is collected at the migration office in Latvia
+Latvia student visa fee for Bangladeshi students · I · [E: LV4, LV6] · Sources show EUR 60 and EUR 90; verify with the Embassy
+Latvia health insurance requirement student visa · I · [E: LV4] · Insurance is a checklist item
+Latvia student visa processing time from Bangladesh · I · [S] · Only India timings were found (10 to 15 business days), not Bangladesh
+Latvia student visa refused Bangladeshi students · I · [S] · Refusal intent; fits the additional-examination rule
+
+Cost and scholarships
+
+Cost of studying in Latvia for Bangladeshi students · I/C · [E: LV5, LV8, LV9] · Cost sections on guides
+Latvia tuition fees for international students · I · [E: LV5, LV8] · Fees vary by university and programme
+Cost of living in Riga for international students · I · [E: LV5, LV9] · Monthly cost estimates appear
+Latvian State scholarship for international students · I · [E: LV5, LV12] · Government scholarship named on official pages
+Latvia scholarships for Bangladeshi students · I · [E: LV8] · Scholarship section on a Bangladeshi consultancy page
+RTU scholarship application deadline international students · I · [E: LV12] · University-level scholarship page; the dates on it are old, so check
+
+Admission and courses
+
+Latvia university admission requirements for Bangladeshi students · I · [E: LV8, LV9] · Requirements sections
+Latvia IELTS requirement for international students · I · [E: LV8, LV14] · About 5.5 to 6.5 depending on source
+Study in Latvia without IELTS · I · [S] · LV14 says IELTS is not legally mandatory; the exact wording was not found
+Latvia September and February intake · I · [E: LV8, LV15] · Main and smaller intakes
+Best universities in Latvia for international students · C · [E: LV5, LV9] · RTU, RSU, University of Latvia, LLU
+Riga Stradiņš University medicine for international students · I/C · [E: LV13] · Official intake numbers; "MBBS" and Bangladesh wording is mine
+Master's in Latvia for Bangladeshi students · I · [S] · Main inbound level
+Bachelor's in Latvia after HSC · I · [S] · Parents and HSC leavers
+
+Work and settlement
+
+Part-time job in Latvia for international students · I · [E: LV6, LV7] · 20 hours a week for bachelor's students in term time
+Latvia post-study residence permit job search · I · [E: LV6, LV17, LV18] · Stay-on period is 4 to 9 months depending on level and source
+
+Student life and consultancy
+
+Liepāja University for Bangladeshi students · C · [E: LV16] · A Bangladeshi student's story on the university site
+Latvia education consultant Dhaka · T · [S] · Lead-generation keyword
+
+Sources
+
+LV1: Embassy of Latvia in India, Bangladeshi nationals (official): https://www2.mfa.gov.lv/en/newdelhi/consular-section/applying-for-a-long-stay-visa/students/bangladeshi-nationals
+LV2: Embassy of Latvia in India, applying for a residence permit (official): https://www2.mfa.gov.lv/en/newdelhi/consular-section/applying-for-a-residence-permit
+LV3: Embassy of Latvia in India, students (official): https://www2.mfa.gov.lv/en/newdelhi/consular-section/applying-for-a-long-stay-visa/students
+LV4: VFS Global Latvia, long-term D visa student checklist (official partner; Sri Lanka version, no Bangladesh-specific checklist retrieved): https://www.vfsglobal.com/one-pager/latvia/srilanka/english/pdf/Latvia_Long_Term_D_Visa_Student_Checklist.pdf
+LV5: Study in Europe, Latvia (official): https://education.ec.europa.eu/study-in-europe/country-profiles/latvia
+LV6: EU Immigration Portal, Student in Latvia (official): https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-latvia_en?prefLang=hu
+LV7: Study in Latvia (VIAA), working in Latvia (official): https://studyinlatvia.lv/survival-guide/working-in-latvia-2
+LV8: Edu Mentor, Study in Latvia for Bangladeshi Students: https://edumentor.com.bd/?p=1127
+LV9: Talkpal, Study in Latvia from Bangladesh: https://talkpal.ai/?p=1333175
+LV10: Fast Consultancy (Bangladesh), LinkedIn post on its Latvia guide: https://bd.linkedin.com/in/wise-light-12656b233
+LV12: Riga Technical University, scholarships: https://www.rtu.lv/en/studies/scolarships
+LV13: Riga Stradiņš University, international intake numbers (official): https://www.rsu.lv/en/node/4937
+LV14: Times Consultant, Latvia study guide (IELTS not legally mandatory): https://timesconsultant.com/?p=10827
+LV15: Turība/TSI, intakes: https://tsi.lv/?p=4660
+LV16: Liepāja University, Bangladeshi student interview: https://liepu.lv/en/news/222/student-from-bangladesh-reveals-insights-about-her-studies-at-liepu
+LV17: OECD, International Migration Outlook 2019, Latvia: https://oecd.org/en/publications/international-migration-outlook-2019_c3e35eec-en/full-report/component-29
+LV18: Study in Latvia (VIAA), student leaflet: https://latvia.eu/uploads/2024/10/unlock-your-future-success-sil.pdf
+
+Strategy. Latvia's distinctive, trust-building detail is the visa route: Bangladeshi students must apply for the residence permit in person in New Delhi before the long-stay visa, and Bangladesh sits on Latvia's additional-examination list. Competitor pages mostly skip this, so lead the visa section with it and use the exact terms (residence permit, OCMA, D visa, Hello Verify). Evidence for Latvia is thin and mostly from two or three consultancy pages, so treat the secondary set as hypotheses to validate. Give cost, State scholarship and intake content its own sections. Be careful on work and stay-back: sources disagree on master's work hours and on 4 versus 9 months, so link to VIAA or OCMA and don't hard-code numbers. The Embassy site was being migrated when I checked, so re-verify the visa page before publishing. Medicine (RSU) can be a sub-page, but I found no Bangladesh-specific MBBS evidence.
+
+## 11. Hungary
+
+Primary keyword: study in Hungary from Bangladesh · I/C · [E: H7, H9] · Used in the titles of AIMS and Edu Mentor guides. Bangladesh volume: Not available.
+
+Secondary keywords (29)
+
+Scholarship
+
+Stipendium Hungaricum Bangladesh · N/I · [E: H4, H6] · Bangladesh is a listed partner country
+Stipendium Hungaricum scholarship for Bangladeshi students · I · [E: H4, H25] · University of Debrecen's South Asia office has a Bangladesh-specific guide
+Stipendium Hungaricum application deadline 2027/2028 · I · [E: H5, H25] · 2027/28 call due on the portal in November 2026; the previous cycle closed 15 January 2026, so confirm the new date
+Stipendium Hungaricum eligibility and documents Bangladesh · I · [E: H4] · Step-by-step guide structure
+Stipendium Hungaricum IELTS requirement · I · [E: H26] · Language proof is a common question
+Stipendium Hungaricum nomination Ministry of Education Bangladesh · I · [E: H25] · Applicants also need a nomination from the partner authority
+
+Visa
+
+Hungary student visa from Bangladesh · I · [E: H1, H21] · Core process topic
+Hungary residence permit for study VFS Global Dhaka · N/I · [E: H1] · Study permits go through VFS in Gulshan, Dhaka
+Hungary student visa processing time Bangladesh · I · [E: H21] · One low-authority source says 15 to 45 days; verify
+Hungary student visa documents checklist Bangladesh · I · [E: H2, H7] · Embassy and VFS publish a study checklist
+Hungary student visa bank statement requirement · I · [E: H2] · Checklist mentions proof of funds and healthcare cover
+Hungary student visa refused Bangladeshi students · I · [S] · Refusal intent
+
+Cost
+
+Cost of studying in Hungary from Bangladesh · I/C · [E: H7, H12] · Cost sections on guides
+Hungary tuition fees for Bangladeshi students · I · [E: H3, H19] · University pages publish fees and payment rules
+University of Debrecen tuition deposit Bangladeshi students · I · [E: H3] · Extra deposit rule for Bangladeshi applicants since September 2025
+Cost of living in Hungary for international students · I · [E: H14, H16] · EUR 500 to 600 (EU) vs EUR 700 to 900 (one university); verify
+Hungary student dormitory cost · I · [E: H16] · University FAQ gives dorm price ranges
+
+Admission and courses
+
+Study in Hungary without IELTS · I · [E: H7, H10] · Medium-of-instruction certificate or interview often accepted
+Hungary university admission requirements after HSC · I · [E: H8] · HSC minimum shown for foundation entry; "after HSC" wording is mine
+Hungary foundation year pre-medicine course Bangladeshi students · I · [E: H8, H17] · Bridging routes
+Hungary September intake Bangladeshi students · I · [E: H8] · Intake guide for Bangladeshi students
+Best universities in Hungary for Bangladeshi students · C · [E: H8, H11] · Debrecen, Szeged, Pécs, Budapest options
+University of Debrecen Bangladeshi students · N/C · [E: H3, H4] · Debrecen runs a South Asia regional office with Bangladesh content
+MBBS in Hungary for Bangladeshi students · I · [E: H17] · "MBBS in Hungary" is used; Hungary awards an MD, and the Bangladesh wording is mine
+Hungary medical entrance exam Debrecen Semmelweis Pécs · I · [E: H18, H22, H23] · Entrance exam plus interview
+Master's in Hungary for Bangladeshi students · I · [S] · Main inbound level
+
+Work and settlement
+
+Part-time job in Hungary for international students · I · [E: H13, H16] · 30 hours a week in term time
+Hungary job seeking residence permit after graduation · I · [E: H15, H16] · 9-month stay-on permit
+Hungary education consultant Dhaka · T · [S] · Lead-generation keyword
+
+Sources
+
+H1: Embassy of Hungary (New Delhi), visa and residence permit information, Dhaka office and VFS (official): https://delhi.mfa.gov.hu/en/2-visa-and-residence-permit-information
+H2: Hungary study residence permit checklist, Dhaka (official partner; the file names BLS, while the Embassy page now names VFS, so check which applies): https://hungary.blsinternational.com/bangladesh/assets/pdf/Cheklist-Residence-permit-for-STUDY-purpose.pdf
+H3: University of Debrecen, visa and residence permit, extra deposit for Bangladeshi citizens (official): https://edu.unideb.hu/p/visa-and-residence-permit
+H4: University of Debrecen South Asia, Stipendium Hungaricum process for Bangladeshi students: https://southasia.edu.unideb.hu/blog/blog-details/Stipendium-Hungaricum-Scholarship-Process-for-Bangladeshi-Students
+H5: Óbuda University, Stipendium Hungaricum (2027/2028 call): https://uni-obuda.hu/stipendium-hungaricum/
+H6: Stipendium Hungaricum, sending partners (official): https://stipendiumhungaricum.hu/partners/
+H7: AIMS Education, Study in Hungary from Bangladesh in 2026: https://aimseducation.co.uk/bd/?p=1726
+H8: AIMS Education, September intake in Hungary: https://aimseducation.co.uk/bd/?p=2338
+H9: Edu Mentor, Study in Hungary for Bangladeshi Students: https://edumentor.com.bd/?p=1115
+H10: Banglay IELTS, Hungary IELTS requirement for Bangladeshi students: https://admin.banglayielts.com/?p=45573
+H11: The Daily Star, undergraduate degree in Hungary: https://www.thedailystar.net/campus/news/pursuing-undergraduate-degree-hungary-what-you-should-know-3804041
+H12: UNB, bachelor's in Hungary for Bangladeshi students: https://unb.com.bd/category/Business/studying-for-bachelors-degree-in-hungary-cost-scholarships-opportunities-for-bangladeshi-students/140369
+H13: EU Immigration Portal, Student in Hungary (official): https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en?prefLang=pl
+H14: Study in Europe, Hungary (official): https://education.ec.europa.eu/study-in-europe/country-profiles/hungary
+H15: University of Pécs, study-to-work residence permit: https://international.pte.hu/faq/study-work-residence-permit
+H16: Hungarian University of Agriculture and Life Sciences, visa and student FAQ: https://en.uni-mate.hu/faq-visa-application
+H17: University of Debrecen South Asia, MBBS in Hungary: https://southasia.edu.unideb.hu/blog/blog-details/mbbs-in-hungary-for-international-students-eligibility-fees-and-how-to-apply/
+H18: University of Debrecen South Asia, medical exam guidelines: https://southasia.edu.unideb.hu/blog/blog-details/university-of-debrecen-medical-exam-guidelines/
+H19: University of Debrecen South Asia, tuition fees and total cost: https://southasia.edu.unideb.hu/blog/blog-details/university-of-debrecen-tuition-fees-and-total-cost-of-study-for-international-students/
+H21: Degreeola, Hungary student visa (low authority): https://degreeola.com/hungary-student-visa/
+H22: Semmelweis University, admission rules 2026/27 (official): https://semmelweis.hu/registrar/admission-rules
+H23: University of Pécs Medical School, entrance exam guide (official): https://admissions.medschool.pte.hu/news/article/17918/entrance-exam-guide-what-to-expect
+H25: Scholarship Info Center, scholarships for Bangladeshi students: https://scholarshipinfocenter.com/scholarships-for-bangladeshi-students/
+H26: Kompass, Stipendium Hungaricum 2026 guide for Bangladeshi students: https://kompass.helpsite.com/articles/136764-stipendium-hungaricum-scholarship-2026-complete-guide-for-bangladeshi-students
+
+Strategy. Hungary's search energy clusters around Stipendium Hungaricum, so make it the headline hook but be honest: it needs both an online application and a nomination from Bangladesh's partner authority, and the next call details should be linked, not hard-coded. Build a separate self-funded section for students who won't win it, with the Debrecen extra-deposit rule explained clearly, because it is a Bangladesh-specific surprise. Visa content should say that applications are lodged through VFS in Dhaka but decided in New Delhi, and should link to the Embassy page, since one checklist still names BLS. Keep "without IELTS" careful: MOI or interview routes depend on the university. Treat "MBBS in Hungary" as a sub-page candidate (entrance exam, MD degree, pre-medicine route) and verify recognition rules for Bangladeshi graduates separately, since I did not retrieve that. Living-cost and work-hour numbers differ between sources, so link to official pages.
+
+## 12. Greece
+
+Primary keyword: study in Greece from Bangladesh · I/C · [E: G11, G26] · Used on a Dhaka/Sylhet consultancy page and another Bangladesh study-abroad page. Bangladesh volume: Not available.
+
+Secondary keywords (29)
+
+Visa
+
+Greece student visa from Bangladesh · I · [E: G2, G12] · Core process topic
+Greece national D visa for study Bangladesh · I · [E: G2, G4, G5] · Long-stay visa is the correct term
+GVCW Greece visa application centre Dhaka · N · [E: G1, G3] · Applications are lodged at the GVCW centre in Banani, Dhaka
+Greek Embassy New Delhi Bangladeshi students visa · N · [E: G3, G23] · Applications are assessed by the Embassy in New Delhi
+Greece student visa documents checklist Bangladesh · I · [E: G2, G4, G12] · Admission letter, funds, insurance, accommodation
+Greece student visa processing time Bangladesh · I · [E: G1, G19] · Dhaka centre adds about 7 working days for the passport to return; ACE says 4 to 6 weeks
+Greece student visa bank statement financial proof · I · [E: G12, G19] · Proof of funds is a core concern
+Police clearance certificate attestation Greece Bangladesh · I · [E: G2, G27] · Attestation steps are published for Bangladesh
+Greece student residence permit after arrival · I · [E: G7, G10] · Permit is applied for after entering on the D visa
+Greece student visa refused Bangladeshi students · I · [S] · Refusal intent
+
+Cost
+
+Cost of studying in Greece for Bangladeshi students · I/C · [E: G11, G19] · Tuition plus living cost guides
+Greece tuition fees for non-EU students · I · [E: G6, G16, G25] · Fees range widely by university and level
+Cost of living in Greece for international students · I · [E: G19, G25] · EUR 450 to 800 a month in one source
+English-taught programmes in Greece · I · [E: G6, G11] · More than 200 English-taught programmes per the EU portal
+
+Admission and courses
+
+Study in Greece without IELTS · I · [E: G12, G13] · MOI certificate mentioned
+Greece IELTS requirement for international students · I · [E: G28] · About 6.0 to 6.5 in one low-authority source
+Greece scholarships for Bangladeshi students · I · [E: G11, G12] · Scholarship sections
+Greek State Scholarships Foundation IKY scholarship · I · [E: G11] · Named scheme; not guaranteed
+Erasmus Mundus Greece Bangladeshi students · I · [E: G12] · Third-country applicants can apply
+Public universities in Greece for international students · C · [E: G6, G16] · Public vs private choice
+Private universities and colleges in Greece fees · C · [E: G15, G16] · Private fees are higher
+International Hellenic University English-taught programmes · I · [E: G24] · Described as the one public university fully in English at postgraduate level
+Master's in Greece for Bangladeshi students · I · [E: G12, G17] · English-taught options are mostly postgraduate
+Bachelor's in Greece after HSC · I · [S] · Most bachelor's degrees are Greek-taught, so this needs a careful answer
+Greece September intake for Bangladeshi students · I · [E: G13] · Consultancy intake promotion
+Do I need Greek to study in Greece · I · [E: G25] · Most bachelor's programmes are taught in Greek
+
+Work and settlement
+
+Part-time job in Greece for international students · I · [E: G9, G10] · 20 hours a week under the current rules
+Greece post-study stay to find a job · I · [E: G8, G9, G20] · One-year post-study permit per Law 5275/2026
+
+Consultancy
+
+Greece study consultancy Dhaka · T · [E: G11] · Consultancy offers Dhaka and Sylhet counselling
+
+Sources
+
+G1: GVCW Visa Application Center for Greece in Dhaka (official provider): https://bd-gr.gvcworld.eu/en/node/262
+G2: GVCW Greece, Bangladesh long-stay D visa page (official provider): https://bd-gr.gvcworld.eu/en/node/293
+G3: Greek MFA, Embassy in New Delhi visas, Bangladesh (official): https://www.mfa.gr/missionsabroad/en/india-en/visas
+G4: Greek MFA, general supporting documents for national D visas (official): https://www.mfa.gr/media/2025/08/General-Supporting-Documents-procedure-for-Granting-National-D-type-visas.docx
+G5: Study in Greece (official), before arrival: https://studyingreece.edu.gr/before-arrival
+G6: Study in Europe, Greece (official): https://education.ec.europa.eu/study-in-europe/country-profiles/greece
+G7: EU Immigration Portal, Student in Greece (official; its "return home after studies" line looks outdated): https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-greece_en
+G8: EY Greece, Law 5275/2026: https://www.ey.com/en_gr/technical/tax/tax-alerts/law-5275-2026-immigration-policies
+G9: Bernitsas Law via Mondaq, overview of Law 5275/2026: https://www.mondaq.com/work-visas/1754328/overview-of-greeces-new-immigration-legislation-law-52752026
+G10: PwC Greece, new immigration law (20 hours a week for students): https://www.pwc.com/gr/en/Legalflash_NewImmigrationLaw_EN.pdf
+G11: BHE UNI, Study in Greece (Dhaka and Sylhet offices): https://bheuni.io/study-in-greece
+G12: ScholarshipsAds, scholarships in Greece for Bangladeshi students: https://www.scholarshipsads.com/scholarships-for-bangladeshi-students-in-greece
+G13: GSI Global Study & Immigration (Bangladesh), social post (low authority, marketing claims): https://www.schoolandcollegelistings.com/BD/Dhaka/113227745036701/GSI-Global-Study-%26-Immigration
+G15: Mastersportal, tuition fees and living costs in Greece: https://www.mastersportal.com/articles/2904/tuition-fees-and-living-costs-in-greece-in-2022.html
+G16: Times Higher Education, guide to studying in Greece: https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/guide-studying-greece
+G17: TopUniversities, Study in Greece guide: https://www.topuniversities.com/where-to-study/europe/greece/guide
+G19: ACE Money Transfer, education in Greece for Bangladeshi students (low authority): https://acemoneytransfer.com/en/blog/education-opportunities-in-greece-for-bangladeshi-students-what-you-need-to-know
+G20: Global Law Experts, student vs work visa in Greece (cites Law 5038/2023 Article 119): https://globallawexperts.com/student-visa-vs-work-visa-greece/
+G23: Greek MFA, Bangladesh page (official): https://www.mfa.gr/en/missions/bangladesh
+G24: TopUniversities, places to study in English under USD 5,000: https://topuniversities.com/student-info/studying-abroad/10-places-where-you-can-study-english-under-5000-year
+G25: Mastersportal, how to apply to a university in Greece: https://www.mastersportal.com/articles/2571/how-to-apply-to-a-university-in-greece.html
+G26: Study abroad opportunities for Bangladeshi students (Google Sites, low authority): https://sites.google.com/view/study-abroad-opportunities-for/home
+G27: Greek Embassy New Delhi, attestation of documents from Bangladesh (official): https://www.mfa.gr/missionsabroad/en/india-en/visas/procedure-for-attestation-of-documents-issued-by-the-authorities-of-bangladeshnepalsri-lanka.html
+G28: Study-Abroad.org, Study in Greece (low authority): https://www.study-abroad.org/study-in-greece/
+
+Strategy. Greece has the thinnest Bangladesh-specific evidence of the three, mostly one consultancy, one scholarship page and a few promotional posts, so treat many secondary terms as hypotheses to validate. Win on the visa details others get wrong: the D visa is lodged at the GVCW centre in Dhaka and assessed in New Delhi, with Bangladeshi documents (such as police clearance) attested through the Embassy. Be upfront about the language reality: most bachelor's degrees at public universities are taught in Greek, English-taught options are mainly postgraduate, and private colleges charge more. Build cost, scholarship (IKY, Erasmus Mundus) and master's content as separate sections. Work and post-study rules changed under Law 5275/2026 (20 hours a week; one-year job-search permit), but older pages still say 15 hours or "return home", so link to the Greek ministry or the EU portal and re-check before publishing. Avoid copying consultancy promises such as "study gap accepted" or low-mark entry, which I could not verify.
