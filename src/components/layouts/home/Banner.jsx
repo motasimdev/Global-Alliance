@@ -123,10 +123,10 @@ const Banner = () => {
                         ? `reveal 700ms ease-out 0ms both`
                         : "none",
                     }}
-                    className="lg:flex justify-center py-4 md:py-5 md:px-8 bg-secondary rounded-xl"
+                    className="group lg:flex justify-center py-4 md:py-5 md:px-8 bg-secondary rounded-xl"
                   >
                     <div className="size-9 md:size-14 rounded-full bg-white flex items-center justify-center shrink-0 mx-auto">
-                      <PiGraduationCapFill className="text-secondary text-2xl md:text-4xl " />
+                      <PiGraduationCapFill className="text-secondary text-2xl md:text-4xl group-hover:-translate-y-1 group-hover:text-primary transition duration-400" />
                     </div>
                     <div className="relative lg:ml-5 text-center lg:text-left mt-3 lg:mt-0">
                       <P18
@@ -173,12 +173,12 @@ const Banner = () => {
                           ? `reveal 700ms ease-out 80ms both`
                           : "none",
                       }}
-                      className="lg:flex justify-center py-4 md:py-5 md:px-5 lg:px-8 text-center lg:text-left bg-primary rounded-xl shadow-[0px_5px_8px_-2px_rgba(0,0,0,0.3)]"
+                      className="group lg:flex justify-center py-4 md:py-5 md:px-5 lg:px-8 text-center lg:text-left bg-primary rounded-xl shadow-[0px_5px_8px_-2px_rgba(0,0,0,0.3)]"
                     >
                       <div className="size-9 md:size-11 lg:size-14 rounded-full bg-white grid place-items-center shrink-0 mx-auto">
                         <SiOrganicmaps
                           aria-hidden="true"
-                          className="text-secondary text-2xl md:text-3xl lg:text-4xl"
+                          className="text-secondary text-2xl md:text-3xl lg:text-4xl group-hover:-translate-y-1 group-hover:text-primary transition duration-400"
                         />
                       </div>
                       <div className="lg:ml-5 mt-3 lg:mt-0">
@@ -228,10 +228,10 @@ const Banner = () => {
                         ? `reveal 700ms ease-out 80ms both`
                         : "none",
                     }}
-                    className="lg:flex justify-center py-4 md:py-5 md:px-5 lg:px-8 text-center bg-primary rounded-xl shadow-[0px_5px_8px_-2px_rgba(0,0,0,0.3)]"
+                    className="group lg:flex justify-center py-4 md:py-5 md:px-5 lg:px-8 text-center bg-primary rounded-xl shadow-[0px_5px_8px_-2px_rgba(0,0,0,0.3)]"
                   >
                     <div className="size-9 md:size-11 lg:size-14 rounded-full bg-white grid place-items-center shrink-0 mx-auto">
-                      <GiTiedScroll className="text-secondary text-2xl md:text-3xl lg:text-4xl" />
+                      <GiTiedScroll className="text-secondary text-2xl md:text-3xl lg:text-4xl group-hover:-translate-y-1 group-hover:text-primary transition duration-400" />
                     </div>
                     <div className="lg:ml-5 mt-3 lg:mt-0">
                       <P18
