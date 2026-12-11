@@ -43,7 +43,7 @@ const Footer = () => {
                 </NavLink>
               </li>
               <li>
-                <NavLink to="about-us">
+                <NavLink to="/about-us">
                   <PBase
                     text={"About Us"}
                     className={
@@ -53,7 +53,7 @@ const Footer = () => {
                 </NavLink>
               </li>
               <li>
-                <NavLink to="destination">
+                <NavLink to="/destination">
                   <PBase
                     text={"Destination"}
                     className={
@@ -63,7 +63,7 @@ const Footer = () => {
                 </NavLink>
               </li>
               <li>
-                <NavLink to="university">
+                <NavLink to="/university">
                   <PBase
                     text={"Universities"}
                     className={
@@ -73,7 +73,7 @@ const Footer = () => {
                 </NavLink>
               </li>
               <li>
-                <NavLink to="recruiter">
+                <NavLink to="/recruiter">
                   <PBase
                     text={"Recruiter"}
                     className={
@@ -83,7 +83,7 @@ const Footer = () => {
                 </NavLink>
               </li>
               <li>
-                <NavLink to="blogs">
+                <NavLink to="/blogs">
                   <PBase
                     text={"Blog"}
                     className={
@@ -93,7 +93,7 @@ const Footer = () => {
                 </NavLink>
               </li>
               <li>
-                <NavLink to="contact">
+                <NavLink to="/contact">
                   <PBase
                     text={"Contact"}
                     className={
