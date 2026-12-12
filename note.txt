@@ -169,3 +169,156 @@ SEO Roadmap — পরবর্তী ধাপ
    - Clicks
    - Average position
    - Queries ও pages performance
+
+   maintanence==========
+   Step 4: Indexing Status Monitor
+Request করার পর প্রতিদিন বারবার request করবে না।
+
+কিছুদিন পর Google Search Console-এর:
+
+Indexing → Pages
+
+এ গিয়ে দেখবে:
+- Indexed
+- Not indexed
+- Crawled - currently not indexed
+- Discovered - currently not indexed
+- Duplicate
+- Redirect error
+যেসব page index হচ্ছে না, সেগুলোর কারণ অনুযায়ী সমাধান করবে।
+Step 5: Structured Data / Schema Audit
+এরপর website-এর structured data যাচাই করব।
+
+বিশেষ করে:
+- Organization Schema
+- Website Schema
+- Breadcrumb Schema
+- Blog Article Schema
+Google-এর ফ্রি টুল: Rich Results Test।
+
+এতে বুঝতে পারবে Google তোমার structured data পড়তে পারছে কি না।
+Step 6: Broken Link & 404 Audit
+- Internal broken links
+- Missing destination pages
+- Missing blog pages
+- 404 responses
+- Redirect chains
+- Redirect loops
+এসব পরীক্ষা করব।
+Step 7: Google Search Performance Monitoring
+সবশেষে GSC-এর Performance report ব্যবহার করে পর্যবেক্ষণ করবে:
+- Total Clicks
+- Total Impressions
+- Average CTR
+- Average Position
+- কোন keyword থেকে visitor আসছে
+- কোন page ভালো perform করছে
+
+
+indexing links.. 
+Destination Details — ১২টি URL
+প্রতিটি Destination-এর আলাদা পেজ Google-এ Index হওয়া গুরুত্বপূর্ণ।
+Destination	URL
+Malaysia	/destination/malaysia
+Spain	/destination/spain
+France	/destination/france
+Ireland	/destination/ireland
+South Korea	/destination/south-korea
+Canada	/destination/canada
+UK	/destination/uk
+Finland	/destination/finland
+Malta	/destination/malta
+Latvia	/destination/latvia
+Hungary	/destination/hungary
+Greece	/destination/greece
+
+প্রতিটি URL-এর শেষে https://www.globalalliance.my যোগ করে Inspection করবে।
+২. Blog Details — ৬টি URL
+এই ৬টি Blog-ও Request Indexing দাও।
+Blog	URL
+Study in Malaysia	/blog/why-study-in-malaysia-2026
+UK Student Visa	/blog/navigating-uk-student-visas-2026
+Australia Student Visa	/blog/australia-genuine-student-test-guide
+Affordable Europe	/blog/affordable-study-destinations-europe
+Agency Conversion	/blog/boosting-agency-conversion-rates-2026
+In-demand Courses	/blog/in-demand-courses-stem-business-2026
+
+৩. University Details
+এগুলোও গুরুত্বপূর্ণ:
+- প্রতিটি University-এর নিজস্ব Details Page।
+- বিশেষ করে যেসব University-এর নিজস্ব Description, Courses, Tuition Fees এবং Admission Information আছে।
+তবে এখানে আগে নিশ্চিত হওয়া দরকার কোন কোন University URL বাস্তবে তৈরি হয়েছে। যেসব URL নেই বা একই ধরনের Duplicate Content রয়েছে, সেগুলো Request করবে না।
+৪. কোনগুলো Request করবে না?
+- 404 বা Error Page
+- Duplicate URL
+- Search/Filter-এর Generated URL
+- অপ্রয়োজনীয় Query Parameter URL
+- যেসব পেজ ইতিমধ্যে Indexed
+
+======= Indexing Request-এর পরবর্তী ধাপগুলো=============
+১. Google-এর Crawl ও Indexing-এর জন্য অপেক্ষা
+- Request দেওয়ার পর Google পেজটি আবার Crawl করার চেষ্টা করবে।
+- সঙ্গে সঙ্গে Index হবে না।
+- কয়েক দিন থেকে কয়েক সপ্তাহও লাগতে পারে।
+২. GSC → Pages রিপোর্ট Monitor করা
+Google Search Console → Indexing → Pages
+
+এখানে মূলত দেখবে:
+Status	অর্থ
+Indexed	Google-এ Index হয়েছে
+Discovered – currently not indexed	Google URL জানে, কিন্তু Crawl করেনি
+Crawled – currently not indexed	Crawl করেছে, কিন্তু Index করেনি
+Duplicate	অন্য URL-কে Canonical হিসেবে নির্বাচন করেছে
+Page with redirect	URL Redirect হচ্ছে
+
+বিশেষ করে Crawled – currently not indexed এবং Duplicate পেলে কারণ খুঁজে দেখতে হবে।
+৩. Sitemap Monitor করা
+Google Search Console → Sitemaps
+- Status: Success থাকা উচিত।
+- Discovered Pages: 83 দেখাচ্ছে।
+- Sitemap-এ নতুন URL যোগ হলে Google-কে সেগুলো Discover করার সুযোগ দিতে হবে।
+৪. Canonical ও Internal Linking যাচাই
+- সব পেজে সঠিক www Canonical আছে কি না।
+- Destination List থেকে Destination Details-এ Link আছে কি না।
+- Blog List থেকে Blog Details-এ Link আছে কি না।
+- Homepage থেকে গুরুত্বপূর্ণ পেজগুলোতে Link আছে কি না।
+৫. Technical SEO Audit
+এরপর যাচাই করব:
+- Broken Links (404)
+- Redirect Issues
+- Mobile Usability
+- HTTPS
+- Core Web Vitals
+- Structured Data / Schema
+- robots.txt
+- Sitemap consistency
+৬. Search Performance Monitor
+GSC → Performance → Search Results
+
+এখানে দেখবে:
+- Total Clicks
+- Total Impressions
+- Average CTR
+- Average Position
+- কোন Keyword থেকে Traffic আসছে
+- কোন Page Google-এ বেশি Impression পাচ্ছে
+
+Global Alliance-এর SEO Roadmap
+1. Indexing Request
+   চলমান
+   গুরুত্বপূর্ণ URL-গুলো Request করা।
+2. Indexing Monitoring
+   
+   Request করা URL-গুলো Google Index করছে কি না দেখা।
+3. Technical SEO Audit
+   
+   Redirect, Broken Link, Schema, Core Web Vitals ইত্যাদি।
+4. On-page SEO Review
+   
+   Title, Meta Description, Heading, Content ও Internal Linking।
+5. Content SEO
+   
+   Keyword অনুযায়ী Blog ও Destination Content উন্নত করা।
+6. Performance Tracking
+   
+   Impressions, Clicks, CTR ও Ranking পর্যবেক্ষণ
