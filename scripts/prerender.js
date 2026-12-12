@@ -151,12 +151,35 @@ async function runPrerender() {
       console.warn("Warning: Destination missing slug:", dest);
       return;
     }
+    const breadcrumbSchema = {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": `${SITE_URL}/`,
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Destinations",
+      "item": `${SITE_URL}/destination`,
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": dest.name,
+    },
+  ],
+};
     routes.push({
       path: `/destination/${dest.slug}`,
       title: `Study in ${dest.name} | Tuition Fees, Visa & Work Rights | Global Alliance`,
       description: `Explore study opportunities in ${dest.name} with Global Alliance. Discover tuition fees, universities, admission requirements, scholarships, student visa options, work rights and post-study opportunities.`,
       image: dest.image || dest.banner || DEFAULT_IMAGE,
       type: "website",
+      schema: breadcrumbSchema,
     });
   });
 
@@ -182,6 +205,28 @@ async function runPrerender() {
         },
       }),
     };
+    const breadcrumbSchema = {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.globalalliance.my/",
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "University",
+      "item": "https://www.globalalliance.my/university",
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": universities.name,
+    },
+  ],
+};
 
     routes.push({
       path: `/university-details/${uni.slug}`,
@@ -192,7 +237,7 @@ async function runPrerender() {
           .trim(),
       image: uni.image || uni.logo || DEFAULT_IMAGE,
       type: "website",
-      schema: uniSchema,
+      schema: [uniSchema, breadcrumbSchema],
     });
   });
 
@@ -212,7 +257,7 @@ async function runPrerender() {
       headline: blog.title,
       description: blog.description,
       image: blog.image || DEFAULT_IMAGE,
-      ...(parsedDate && { datePublished: parsedDate }),
+      datePublished: "2026-03-05",
       author: {
         "@type": "Organization",
         "@id": `${SITE_URL}/#organization`,
@@ -222,6 +267,28 @@ async function runPrerender() {
         "@id": `${SITE_URL}/#organization`,
       },
     };
+    const breadcrumbSchema = {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": `${SITE_URL}/`,
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blogs",
+      "item": `${SITE_URL}/blogs`,
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": blog.title,
+    },
+  ],
+};
 
     routes.push({
       path: `/blog/${blog.slug}`,
@@ -229,7 +296,7 @@ async function runPrerender() {
       description: blog.description,
       image: blog.image || DEFAULT_IMAGE,
       type: "article",
-      schema: blogSchema,
+      schema: [blogSchema, breadcrumbSchema],
     });
   });
 
@@ -258,6 +325,8 @@ async function runPrerender() {
       name: "Global Alliance",
       url: SITE_URL,
       logo: `${SITE_URL}/logo.png`,
+      // description: "YOUR_ORGANIZATION_DESCRIPTION",
+      // sameAs: ["YOUR_FACEBOOK_URL", "YOUR_LINKEDIN_URL", "YOUR_INSTAGRAM_URL"],
     },
     {
       "@type": "WebSite",

@@ -50,12 +50,35 @@ const UniversityDetails = () => {
     }),
   };
 
+  const breadcrumbSchema = {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.globalalliance.my/",
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "University",
+      "item": "https://www.globalalliance.my/university",
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": universities.name,
+    },
+  ],
+};
+
   return (
     <>
       <SEO
         title={`${universities.name} | Courses, Fees & Admissions | Global Alliance`}
         description={`Explore ${universities.name} in ${universities.city}, ${universities.country}. Discover courses, admission requirements, tuition fees, intakes and scholarships with Global Alliance.`}
-        schema={universitySchema}
+        schema={[universitySchema, breadcrumbSchema]}
       />
       <Breadcrumb items={breadcrumbItems} />
       <FloatingBackButton top={80} />

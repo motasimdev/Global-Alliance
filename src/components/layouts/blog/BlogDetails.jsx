@@ -37,49 +37,6 @@ const BlogDetails = () => {
     { to: "", label: blog.title },
   ];
 
-  // Safely parse date string like "20 Feb 2026" to "2026-02-20"
-  let parsedDatePublished;
-
-  if (blog.date) {
-    const months = {
-      Jan: "01",
-      Feb: "02",
-      Mar: "03",
-      Apr: "04",
-      May: "05",
-      Jun: "06",
-      Jul: "07",
-      Aug: "08",
-      Sep: "09",
-      Oct: "10",
-      Nov: "11",
-      Dec: "12",
-    };
-
-    const match = blog.date
-      .trim()
-      .match(/^(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})$/);
-
-    if (match) {
-      const [, day, month, year] = match;
-      const monthNumber = months[month];
-
-      if (monthNumber) {
-        const date = new Date(
-          Date.UTC(Number(year), Number(monthNumber) - 1, Number(day)),
-        );
-
-        if (
-          date.getUTCFullYear() === Number(year) &&
-          date.getUTCMonth() === Number(monthNumber) - 1 &&
-          date.getUTCDate() === Number(day)
-        ) {
-          parsedDatePublished = `${year}-${monthNumber}-${day.padStart(2, "0")}`;
-        }
-      }
-    }
-  }
-
   const blogPostingSchema = {
     "@type": "BlogPosting",
     mainEntityOfPage: {
@@ -89,7 +46,7 @@ const BlogDetails = () => {
     headline: blog.title,
     description: blog.description,
     image: blog.image,
-    ...(parsedDatePublished && { datePublished: parsedDatePublished }),
+    datePublished: "2026-03-05",
     author: {
       "@type": "Organization",
       "@id": "https://www.globalalliance.my/#organization",
@@ -100,12 +57,35 @@ const BlogDetails = () => {
     },
   };
 
+  const breadcrumbSchema = {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.globalalliance.my/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Blogs",
+        item: "https://www.globalalliance.my/blogs",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: blog.title,
+      },
+    ],
+  };
+
   return (
     <>
       <SEO
         title={`${blog.title} | Global Alliance`}
         description={blog.description}
-        schema={blogPostingSchema}
+        schema={[blogPostingSchema, breadcrumbSchema]}
       />
       <Breadcrumb items={breadcrumbItems} />
       <FloatingBackButton top={80} />

@@ -23,9 +23,7 @@ const SEO = ({
 
     // Helper: Create or update meta tags
     const setMeta = (attribute, key, content) => {
-      let element = document.querySelector(
-        `meta[${attribute}="${key}"]`
-      );
+      let element = document.querySelector(`meta[${attribute}="${key}"]`);
 
       if (!element) {
         element = document.createElement("meta");
@@ -40,11 +38,7 @@ const SEO = ({
     setMeta("name", "description", description);
 
     // Robots
-    setMeta(
-      "name",
-      "robots",
-      noindex ? "noindex, nofollow" : "index, follow"
-    );
+    setMeta("name", "robots", noindex ? "noindex, nofollow" : "index, follow");
 
     // Canonical URL
     let canonical = document.querySelector('link[rel="canonical"]');
@@ -79,19 +73,25 @@ const SEO = ({
       {
         "@type": "Organization",
         "@id": `${SITE_URL}/#organization`,
-        "name": "Global Alliance",
-        "url": SITE_URL,
-        "logo": `${SITE_URL}/logo.png`
+        name: "Global Alliance",
+        url: SITE_URL,
+        logo: `${SITE_URL}/logo.png`,
+        // description: "YOUR_ORGANIZATION_DESCRIPTION",
+        // sameAs: [
+        //   "YOUR_FACEBOOK_URL",
+        //   "YOUR_LINKEDIN_URL",
+        //   "YOUR_INSTAGRAM_URL",
+        // ],
       },
       {
         "@type": "WebSite",
         "@id": `${SITE_URL}/#website`,
-        "url": SITE_URL,
-        "name": "Global Alliance",
-        "publisher": {
-          "@id": `${SITE_URL}/#organization`
-        }
-      }
+        url: SITE_URL,
+        name: "Global Alliance",
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+      },
     ];
 
     let finalSchema = null;
@@ -100,13 +100,13 @@ const SEO = ({
         "@context": "https://schema.org",
         "@graph": [
           ...baseGraph,
-          ...(Array.isArray(schema) ? schema : [schema])
-        ]
+          ...(Array.isArray(schema) ? schema : [schema]),
+        ],
       };
     } else {
       finalSchema = {
         "@context": "https://schema.org",
-        "@graph": baseGraph
+        "@graph": baseGraph,
       };
     }
 

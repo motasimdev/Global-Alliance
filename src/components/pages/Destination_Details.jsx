@@ -62,12 +62,35 @@ const Destination_Details = () => {
     { to: "/destination", label: "Destinations" },
     { to: "", label: destination.name },
   ];
+  const breadcrumbSchema = {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.globalalliance.my/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Destinations",
+        item: "https://www.globalalliance.my/destination",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: destination.name,
+      },
+    ],
+  };
 
   return (
     <>
       <SEO
         title={`Study in ${destination.name} | Tuition Fees, Visa & Work Rights | Global Alliance`}
         description={`Explore study opportunities in ${destination.name} with Global Alliance. Discover tuition fees, universities, admission requirements, scholarships, student visa options, work rights and post-study opportunities.`}
+        schema={breadcrumbSchema}
       />
       <Breadcrumb items={breadcrumbItems} />
       <FloatingBackButton top={130} showAfter={560} />
