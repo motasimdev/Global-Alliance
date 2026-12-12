@@ -38,19 +38,22 @@ const Destination_Details = () => {
 
   if (!destination) {
     return (
-      <section className="py-20">
-        <Container>
-          <div className="text-center">
-            <Heading
-              text={"Destination Not Found"}
-              className={"text-secondary"}
-            />
-            <p className="text-secondary/60 mt-4">
-              The destination you are looking for does not exist.
-            </p>
-          </div>
-        </Container>
-      </section>
+      <>
+        <SEO noindex={true} />
+        <section className="py-20">
+          <Container>
+            <div className="text-center">
+              <Heading
+                text={"Destination Not Found"}
+                className={"text-secondary"}
+              />
+              <p className="text-secondary/60 mt-4">
+                The destination you are looking for does not exist.
+              </p>
+            </div>
+          </Container>
+        </section>
+      </>
     );
   }
 
@@ -67,7 +70,7 @@ const Destination_Details = () => {
         description={`Explore study opportunities in ${destination.name} with Global Alliance. Discover tuition fees, universities, admission requirements, scholarships, student visa options, work rights and post-study opportunities.`}
       />
       <Breadcrumb items={breadcrumbItems} />
-      <FloatingBackButton top={130} showAfter={560}/>
+      <FloatingBackButton top={130} showAfter={560} />
       <Destinaion_Details_Banner destination={destination} />
       <Destination_Details_Menu />
       <Destination_Details_AtAGlance destination={destination} />

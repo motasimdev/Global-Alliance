@@ -18,7 +18,14 @@ const UniversityDetails = () => {
     (b) => b.slug === slug,
   );
 
-  if (!universities) return <p>University not found</p>;
+  if (!universities) {
+    return (
+      <>
+        <SEO noindex={true} />
+        <p>University not found</p>
+      </>
+    );
+  }
 
   const breadcrumbItems = [
     { to: "/", label: "Home" },
@@ -28,18 +35,19 @@ const UniversityDetails = () => {
 
   const universitySchema = {
     "@type": "CollegeOrUniversity",
-    ...(universities.name && { "name": universities.name }),
-    ...(universities.website && { "url": universities.website }),
-    ...(universities.description && { "description": universities.description }),
-    ...(universities.logo && { "logo": universities.logo }),
-    ...(universities.image && { "image": universities.image }),
+    "@id": `https://www.globalalliance.my/university-details/${universities.slug}#university`,
+    ...(universities.name && { name: universities.name }),
+    ...(universities.website && { url: universities.website }),
+    ...(universities.description && { description: universities.description }),
+    ...(universities.logo && { logo: universities.logo }),
+    ...(universities.image && { image: universities.image }),
     ...((universities.city || universities.country) && {
-      "address": {
+      address: {
         "@type": "PostalAddress",
-        ...(universities.city && { "addressLocality": universities.city }),
-        ...(universities.country && { "addressCountry": universities.country })
-      }
-    })
+        ...(universities.city && { addressLocality: universities.city }),
+        ...(universities.country && { addressCountry: universities.country }),
+      },
+    }),
   };
 
   return (

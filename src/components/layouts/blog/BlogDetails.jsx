@@ -22,7 +22,14 @@ const BlogDetails = () => {
   const blog = blogs.find((b) => b.slug === slug);
   const relatedBlogs = blogs.filter((b) => b.slug !== slug);
 
-  if (!blog) return <p>Blog not found</p>;
+  if (!blog) {
+    return (
+      <>
+        <SEO noindex={true} />
+        <p>Blog not found</p>
+      </>
+    );
+  }
 
   const breadcrumbItems = [
     { to: "/", label: "Home" },
@@ -77,14 +84,19 @@ const BlogDetails = () => {
     "@type": "BlogPosting",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://globalalliance.my/blog/${blog.slug}`,
+      "@id": `https://www.globalalliance.my/blog/${blog.slug}`,
     },
     headline: blog.title,
     description: blog.description,
     image: blog.image,
     ...(parsedDatePublished && { datePublished: parsedDatePublished }),
+    author: {
+      "@type": "Organization",
+      "@id": "https://www.globalalliance.my/#organization",
+      name: "Global Alliance",
+    },
     publisher: {
-      "@id": "https://globalalliance.my/#organization",
+      "@id": "https://www.globalalliance.my/#organization",
     },
   };
 
