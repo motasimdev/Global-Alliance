@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://globalalliance.my/sitemap.xml
+Sitemap: https://www.globalalliance.my/sitemap.xml

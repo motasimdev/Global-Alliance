@@ -7,7 +7,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const SITE_URL = 'https://globalalliance.my';
+const SITE_URL = 'https://www.globalalliance.my';
 const DEFAULT_IMAGE = `${SITE_URL}/logo.png`;
 
 // HTML escaping utility

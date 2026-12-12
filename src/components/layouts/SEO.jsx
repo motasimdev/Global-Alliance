@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router";
 
-const SITE_URL = "https://globalalliance.my";
+const SITE_URL = "https://www.globalalliance.my";
 
 const DEFAULT_IMAGE = `${SITE_URL}/logo.png`;
 
