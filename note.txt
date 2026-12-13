@@ -1,26 +1,6 @@
-(done)=> service page bad jabe, Recruiter page jog hbe. applyuni theke info nibo. 
-=> partner university er jygy Destination name hbe,, https://gaeabroad.com/destinations/ ekhan the destination page hbe. copy hbe. 
-
-(done)=> Trusted partner replace hbe, (ss neya ase assets e) , Grow your business with Global Alliance, key feature of GA, These are our core strengths that make us stand out in the market and worthy of your attention. 
-
-(done)=> current step bad jabe. gae website thke step ashbe. design hbe box. (step er ss assets e ase)
-(done)=> home page e section add hbe (ss ase assets e)
-(done)=> about us e section add hbe. (ss ase assets e`) 
-
 countries -- malaysia, south corea, canada, +france, +ireland, +uk, +finland, +malta, +latvia, +spain, +hungary, +greece
 
-Section 03 — Our University Network
-তুমি Global Alliance homepage-এর জন্য যে university information card বানানোর পরিকল্পনা করছ, সেই existing component-টাই এখানে reuse করা যেতে পারে।
 
-
-প্রতিটি card-এ রাখতে পারো:
-- University logo ও নাম
-- Country এবং location
-- University-এর ছোট description
-- Available study levels বা programs, যদি data থাকে
-- View University link
-নিচে Explore All Universities button থাকবে।
-গুরুত্বপূর্ণ: কেবল বাস্তবে partner বা অনুমোদিত institution হলে সেই পরিচয় ব্যবহার করবে। অন্য university-র তথ্য দেখালে সেটিকে partner university বলে উপস্থাপন করবে না। Network-এর আকার ছোট হলে অল্প কয়েকটি card দেখিয়ে directory-তে link দেওয়াই ভালো।
 
 ==form==
 আমার মতে, প্রথম version-এ এই field-গুলো রাখা যায়:
@@ -36,25 +16,26 @@ Message	Textarea
 Organisation Type-এর উদাহরণ: Education Agency, Independent Recruiter, Institutional Partner, Other।
 Submit button-এর text হতে পারে Submit Partnership Enquiry।
 
-
+====== important checks ===========
 #Google Apps Script URL ও form submission production-এ কাজ করছে কি না।
 #কোনো API key, password বা secret frontend code-এ আছে কি না।
 #External links ও social media links সঠিক কি না।
 #Privacy Policy এবং Terms & Conditions page আছে কি না।
 #Website-এর contact information সঠিক কি না।
+====== important checks ===========
 
-#product vercel e hosted ase
 
-#Live হওয়ার পর
-- Google Search Console-এ domain verify করবে।
+==================== Live হওয়ার পর maintanence =======================
+- Google Search Console-এ domain verify করবে। (motabillah311@gmail.com)
+- Homepage ও গুরুত্বপূর্ণ page URL Inspection দিয়ে check করবে।
 - Sitemap submit করবে।
 - robots.txt পরীক্ষা করবে।
-- Homepage ও গুরুত্বপূর্ণ page URL Inspection দিয়ে check করবে।
 - Google Analytics 4 চাইলে setup করবে।
 - Bing Webmaster Tools-এও site submit করতে পারো।
+==================== Live হওয়ার পর maintanence =======================
+
 
 =========future e kono kisu add krle ei part kheal krte hbe=======
-
 Final Summary & Report
 
 1. Exact file created: public/sitemap.xml
@@ -77,33 +58,6 @@ Final Summary & Report
 
 =========future e kono kisu add krle ei part kheal krte hbe=======
 
-SEO Roadmap — পরবর্তী ধাপ
-1. এখন করব
-    Keyword Research
-   
-   কোন Search Term দিয়ে বাংলাদেশের শিক্ষার্থীরা Study Abroad Consultancy, University ও Admission Information খোঁজে, সেগুলো বের করব।
-2. On-Page SEO Audit
-   
-   Homepage, Destination, University ও Blog পেজের Title, Description, H1/H2 এবং Content পরীক্ষা করব।
-3. Internal Linking
-   
-   এক পেজ থেকে অন্য প্রাসঙ্গিক পেজে Link তৈরি করব।
-4. Content Optimization
-   
-   বিদ্যমান ৯টি Destination, ৬০টি University এবং Blog Content SEO-friendly করব।
-5. Google Search Console
-   
-   Hostinger Login ঠিক হলে Domain Verification ও Sitemap Submit করব।
-
-
-   1	Keyword Research	প্রায় শেষ
-2	Keyword Mapping	এখন
-3	On-Page SEO	Mapping-এর পর
-4	Content Optimization	On-Page-এর সঙ্গে
-5	Internal Linking	এরপর
-6	Technical SEO Audit	এরপর
-7	Search Console & Indexing	Domain live হলে
-8	Monitoring	নিয়মিত
 
 
 2. URL & Page Structure Verification
