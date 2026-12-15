@@ -398,6 +398,13 @@ async function runPrerender() {
       html = html + `\n${seoTags}`;
     }
 
+    // Inject homepage body content inside #root for the root route only
+    if (r.path === "/") {
+      const homepageContent = `<h1 class="text-secondary font-extrabold text-[40px] lg:text-[58px] leading-11 md:leading-13 lg:leading-16 lg:pr-23">Gateway to <span class="text-primary">Global Student </span>Recruitment</h1>
+      <p class="text-[22px] text-secondary lg:pr-26 pt-5 pb-3 lg:text-justify">We simplify everything, from selecting the perfect university to obtaining your student visa.</p>`;
+      html = html.replace('<div id="root"></div>', `<div id="root">${homepageContent}</div>`);
+    }
+
     // Determine output file path
     let outFilePath;
     if (r.path === "/") {
