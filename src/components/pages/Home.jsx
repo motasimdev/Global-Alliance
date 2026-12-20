@@ -11,8 +11,8 @@ const Home = () => {
   return (
     <>
      <SEO
-        title="Global Alliance | International Education Consultancy & Student Recruitment agency in Bangladesh"
-        description="Global Alliance is a trusted student recruitment agency in Bangladesh, connecting international universities with local education company while helping students find the right study abroad opportunities through expert student consultancy services."
+        title="Your Gateway to Higher Education | Global Alliance"
+        description="Global Alliance is one of the best and most trusted study abroad consultancy agencies in Bangladesh, helping students find the right universities and study abroad opportunities through expert guidance."
       />
       <Banner />
       <KeyFeatures/>

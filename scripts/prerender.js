@@ -87,9 +87,9 @@ async function runPrerender() {
   const staticPages = [
     {
       path: "/",
-      title: "Global Alliance | International Education & Recruitment",
+      title: "Your Gateway to Higher Education | Global Alliance",
       description:
-        "Explore global study opportunities with Global Alliance. We connect students, universities and trusted international education recruitment partners.",
+        "Global Alliance is one of the best and most trusted study abroad consultancy agencies in Bangladesh, helping students find the right universities and study abroad opportunities through expert guidance.",
       type: "website",
     },
     {

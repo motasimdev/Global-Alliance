@@ -314,3 +314,62 @@ Google Ads	বিজ্ঞাপনের Conversion
 Facebook Pixel	Facebook Ads-এর Visitor ও Conversion
    ########## Google Tag Manager (GTM) #############
 
+
+
+
+=======keywords======
+Priority	Target Keyword
+High	Best Study Abroad Agency in Bangladesh
+High	Study Abroad Consultancy in Bangladesh
+High	Best Study Abroad Consultant in Bangladesh
+High	Education Consultancy in Bangladesh
+High	Student Visa Consultant in Bangladesh
+Medium	Top 10 Education Consultants in Bangladesh
+Medium	Overseas Education Consultant in Bangladesh
+Medium	Trusted Study Abroad Agency in Bangladesh
+Medium	Study Abroad Agency Near Me
+Medium	Higher Education Consultancy in Bangladesh
+
+Homepage
+Primary Keywords
+- Study Abroad Consultancy in Bangladesh
+- Best Study Abroad Agency in Bangladesh
+- Trusted Education Consultant in Bangladesh
+
+About Us
+- Who We Are
+- Why Choose Global Alliance
+- Our Consultancy Expertise
+- Our Student Support Approach
+
+Destination Pages
+- Study in UK from Bangladesh
+- Study in Finland from Bangladesh
+- Study in Malaysia from Bangladesh
+- Country-specific Admission & Visa Guidance
+
+Blog Pages
+- How to Choose the Best Study Abroad Consultant in Bangladesh
+- Best Countries to Study Abroad for Bangladeshi Students
+- Student Visa Application Guide from Bangladesh
+
+First Page-এ যাওয়ার জন্য কী কী লাগবে?
+1. Keyword Research
+   
+   কোন keyword মানুষ বেশি সার্চ করে এবং কোন keyword-এ Competition কম, সেটা বের করা।
+2. On-Page SEO
+   
+   Title, Description, H1, H2, Image Alt এবং Internal Linking ঠিক করা।
+3. Content SEO
+   
+   প্রতিটি Destination ও Blog-এ বাস্তবসম্মত, বিস্তারিত ও Helpful Content রাখা।
+4. Technical SEO
+   
+   Sitemap, Indexing, Mobile Performance, Canonical এবং Structured Data ঠিক রাখা।
+5. Authority Building
+   
+   বিশ্ববিদ্যালয়ের Official Agent Listing, প্রাসঙ্গিক Education Websites এবং বিশ্বাসযোগ্য Mentions থেকে Authority তৈরি করা।
+6. Performance Tracking
+   
+   Google Search Console দিয়ে কোন Keyword-এ Impression, Click ও Ranking বাড়ছে তা পর্যবেক্ষণ করা।
+=======keywords======
